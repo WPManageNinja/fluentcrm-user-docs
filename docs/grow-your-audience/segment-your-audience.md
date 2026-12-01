@@ -53,18 +53,21 @@ Dynamic Segments are advanced, real-time filters. Unlike Lists, Tags, or Compani
 
 In FluentCRM v3, **Dynamic Segments** has its own dedicated menu item under **Contacts → Segments** alongside Lists, Tags, and Companies, making it easier to find and manage.
 
+>[!Note]
+> Dynamic Segments, both Custom Segments and the built-in types, require **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) Without Pro, the **Segments** screen shows an upgrade prompt.
+
 ### Built-in Dynamic Segment types (Pro)
 
 In addition to **Custom Segments** (which you build with the filter UI), FluentCRM Pro adds purpose-built segment types that update automatically as integration data changes:
 
--   **WordPress Users** – any WordPress user who matches a role/criteria.
--   **WooCommerce Customers** – customers based on order history, status, or product.
--   **WooCommerce Active Subscribers** – members of an active WooCommerce subscription.
--   **EDD Active Customers** – customers with a current Easy Digital Downloads license/subscription.
--   **PMPro Members** – members of one or more Paid Memberships Pro levels.
--   **AffiliateWP Affiliates** – affiliates filtered by status (Active, Pending, etc.).
+-   **WordPress Users** – subscribed contacts who are also WordPress users.
+-   **WooCommerce Customers** – subscribed contacts who are WooCommerce customers.
+-   **WooCommerce Active Subscription Customers** – subscribed contacts with an active WooCommerce subscription.
+-   **Easy Digital Downloads Customers** – subscribed contacts who are Easy Digital Downloads customers with a purchase.
+-   **Paid Memberships Pro Members** – subscribed contacts who are Paid Memberships Pro members.
+-   **Active Affiliates (AffiliateWP)** – subscribed contacts who are active AffiliateWP affiliates.
 
-These types come with sensible defaults so you can spin up a useful audience in seconds.
+These types have no settings to configure. Each one lists only contacts with the **Subscribed** status.
 
 #### Creating a Dynamic Segment
 
@@ -72,10 +75,10 @@ Go to **Contacts ➜ Segments** and click **+ Create Custom Segment** (or pick o
 
 ![dynamic segments fluentcrm](/grow-your-audience/segment-your-audience/Dynamic-Segments-FluentCRM.webp)
 
-1. **Segment Name:** Give your segment a descriptive title.
+1. **Name This Custom Segment:** Give your segment a descriptive title.
 2. **Filter Logic:** Use AND/OR logic to build complex rules.
 3. **Available Filtering Categories:** Contact Data: Filter by email, status, date added, or last activity.
-  * **Company Data:** Filter based on company properties like Industry or Location.
+  * **Company Data:** Filter by **Company**, **Company - Industry** or **Company - Type**.
   * **Custom Fields:** Use any custom data points you have created.
   * **Email Activities:** Target contacts who opened or clicked specific links.
   * **WooCommerce/LMS Integrations:** Filter by purchase history, total spend, or course progress.

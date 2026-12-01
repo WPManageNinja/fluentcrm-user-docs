@@ -9,7 +9,8 @@ order: 0
 
 It is an essential feature of any platform that imports and works with data. FluentCRM also provides easy and customizable export options to Export Contacts along with their data from the dashboard.
 
-> This feature is only available in the [Pro Version](https://fluentcrm.com/#pricing).
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 To Export All Contacts please go to the **FluentCRM Dashboard** ➜ **Contacts** and then click on the **More Actions > Export** button from the top right corner dropdown option.
 
@@ -22,6 +23,8 @@ This will open a modal with numerous data fields to choose from and you will be 
 -   **Contact Export Limit:** If you want to export a certain amount of contacts, you need to give the value here. If you want to export all contacts, you can leave it blank.
 -   **Contact Export Offset:** If you want to exclude several contacts, you can give the amount here. If you provide 5 as the value then 5 contacts from your contact list (From the top in your All Contacts List) will be excluded while exporting.
 
-After providing/selecting all the values, just click on the **Export Contacts** button and your contacts will be exported into a CSV (**Comma Separated Values**) file.
+After providing/selecting all the values, just click on the **Export contacts** button and your contacts will be exported into a CSV (**Comma Separated Values**) file.
 
 The above method will be applied to all of the contacts of the FluentCRM. Now if you want to export only specific contacts from specific criteria then please follow the [**Basic Filtering**](/contacts-dashboard/#Basic-Filters-Pagination) and **[Advanced Filtering](/advanced-filter)** guidelines and filter them out first, then you can follow the exact above method to export the filtered contacts into a CSV file.
+
+You can also select contacts on the Contacts page and click **Export** in the floating bulk bar. The dialog is then titled **Export Selected Contacts (n)**, or **Export All Filtered Contacts** when you select every match. In both cases the limit and offset fields are disabled.

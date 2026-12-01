@@ -34,6 +34,6 @@ When submitting your ticket, please include as much detail as possible. This hel
 - **Your WordPress Version.**
 - **Your FluentCRM Plugin Version** (and FluentCRM Pro version, if applicable).
 
-> **Tip:** You can find the FluentCRM version under **FluentCRM → Settings → License Management** and your WordPress version under **Dashboard → Updates**.
+> **Tip:** You can find the FluentCRM version next to the plugin name under **Plugins → Installed Plugins**, and your WordPress version under **Dashboard → Updates**.
 
 We are committed to helping you succeed with **FluentCRM**!

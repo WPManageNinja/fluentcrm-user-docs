@@ -34,11 +34,11 @@ This will open a modal and you will see a few options and select the **CSV file*
 
 ![contacts fluentcrm 14](/grow-your-audience/import-contacts-into-fluentcrm/Contacts-FluentCRM-14.webp)
 
-On the next screen, you will be asked to select the **Separator Operator** of the **CSV file**. The most common format is **Comma Separated** and we strongly recommend this format.
+On the next screen, use the **Select Your CSV Delimiter** field to choose **Comma Separated (,)** or **Semicolon Separated (;)**. The most common format is comma separated and we strongly recommend it. The file upload sits on the same screen.
 
 ![contacts fluentcrm 1 4](/grow-your-audience/import-contacts-into-fluentcrm/Contacts-FluentCRM-1-4.webp)
 
-Now **choose a file or drag and drop it here** that you want to use to import contacts.
+Then **choose a file or drag and drop it here** that you want to use to import contacts.
 
 ![contacts fluentcrm 2 3](/grow-your-audience/import-contacts-into-fluentcrm/Contacts-FluentCRM-2-3.webp)
 
@@ -64,6 +64,8 @@ On the next screen, you will be asked to map the CSV fields into FluentCRM field
 14.  Phone.
 15.  Source.
 16.  Date of Birth (Y-m-d format)
+17.  Contact Type.
+18.  Primary Company (only when the [Company module](/company-module) is on).
 
 You will also see a few other additional Custom Fields if you added them to the [**Custom Contact Fields.**](/global-custom-contact-fields)
 
@@ -71,19 +73,21 @@ The Other Options are:
 
 1.  **Lists:** Assign the Lists you want to the contacts.
 2.  **Tags:** Attache Tags to the contact by choosing them from the dropdown.
-3.  **Update Subscribers:** If any contact is already present you can update new data for them. Otherwise, existing contacts will be skipped.
-4.  **New Subscriber Status:** Give a status for the contacts.
-5.  **Do Not Trigger Automations (Tag & List Related Events):** This option asks you if you want the new contacts to be added to automation if the Lists, Tags, or other conditions are triggered.
-6.  **Force update contact status**. This will update all imported contact statuses regardless of their previous status: If you want to force the Contact Subscription Status to be updated to the one you select now.
-7.  **Update existing contacts only:** Use this when your CSV should only refresh contacts already in FluentCRM. Rows that don't match an existing contact are not added as new contacts.
-8.  **Preserve existing contact data:** Keeps the data already saved on a contact from being overwritten by the values in your CSV.
+3.  **Import Mode:** Choose how to treat contacts that already exist:
+    - **Add new contacts and update existing ones:** New contacts are added and existing ones are updated.
+    - **Add new contacts only, skip existing ones:** The default. Existing contacts are skipped entirely, and the selected tags and lists are not applied to them.
+    - **Update existing contacts only, don't add new ones:** Use this when your CSV should only refresh contacts already in FluentCRM. Rows that don't match an existing contact are not added.
+4.  **Keep existing contact data:** Only fills in fields that are empty on the existing contact, so saved data is not overwritten by your CSV. This checkbox is hidden in **Add new contacts only** mode.
+5.  **New Contact Status:** Give a status for the contacts. It is hidden in **Update existing contacts only** mode. When you pick **Pending**, a **Send double opt-in email to new contacts** checkbox appears.
+6.  **Do Not Trigger Automations (Tag and List Events):** This option asks you if you want the new contacts to be added to automation if the Lists, Tags, or other conditions are triggered.
+7.  **Force update contact status:** This will update all imported contact statuses regardless of their previous status, if you want to force the Contact Subscription Status to be updated to the one you select now. It appears only in **Add new contacts and update existing ones** mode.
 
 >[!Tip]
-> Use **Update existing contacts only** when you're syncing fresh data from a spreadsheet and don't want to grow your contact list by accident.
+> Use **Update existing contacts only, don't add new ones** when you're syncing fresh data from a spreadsheet and don't want to grow your contact list by accident.
 
 ## Importing WordPress Users as Contacts
 
-Same as the **CSV Method** selection to import WordPress users this time select **WordPress Users**. This will provide a modal to select the available User Roles to be imported. You can either select **All User Roles** or **Select Specific User Roles** by checking them.
+Same as the **CSV Method** selection to import WordPress users this time select **WordPress Users**. This will provide a modal with a **Select User Roles** checkbox group. Tick **All** or check the specific roles you want to import.
 
 ![contacts fluentcrm 4 2](/grow-your-audience/import-contacts-into-fluentcrm/Contacts-FluentCRM-4-2.webp)
 
@@ -95,9 +99,9 @@ The options available here to be selected are:
 
 1.  **Apply Lists:** Assign the Lists you want to the contacts.
 2.  **Apply Tags:** Attache Tags to the contact by choosing them from the dropdown.
-3.  **Update Subscribers:** If any contact is already present you can update new data for them. Otherwise, existing contacts will be skipped.
-4.  **New Subscriber Status:** Give a status for the contacts.
-5.  **Do Not Trigger Automations (Tag & List Related Events):** This option asks you if you want the new contacts to be added to automation if the Lists, Tags, or other conditions are triggered.
+3.  **Update Contacts:** A **Yes** / **No** choice. If a contact is already present you can update new data for them. Otherwise, existing contacts will be skipped.
+4.  **New Contact Status:** Give a status for the contacts. When you pick **Pending**, a **Send double opt-in email to new contacts** checkbox appears.
+5.  **Do Not Trigger Automations (Tag and List Events):** This option asks you if you want the new contacts to be added to automation if the Lists, Tags, or other conditions are triggered.
 
 ## Importing Contacts from Other Integrations
 
@@ -117,10 +121,10 @@ FluentCRM allows you to import users from other WordPress plugins into FluentCRM
 
 ![contacts fluentcrm 6 1](/grow-your-audience/import-contacts-into-fluentcrm/Contacts-FluentCRM-6-1.webp)
 
-FluentCRM also provides an easy way to import Contacts from Other CRM Services like Mailchimp, ConvertKit, Mailerlite, Drip, and ActiveCampaign.
+FluentCRM also provides an easy way to import Contacts from Other CRM Services like Mailchimp, Kit (formerly ConvertKit), Mailerlite, Drip, and ActiveCampaign.
 
 1.  **[Importing guidelines for Mailchimp.](/migrating-into-fluentcrm-from-mailchimp)**
-2.  **[Importing guidelines for ConvertKit.](/migrating-into-fluentcrm-from-convertkit)**
+2.  **[Importing guidelines for Kit (formerly ConvertKit).](/migrating-into-fluentcrm-from-convertkit)**
 3.  **[Importing guidelines for Mailerlite.](/migrating-into-fluentcrm-from-mailerlite)**
 4.  **[Importing guidelines for Drip.](/migrating-into-fluentcrm-from-drip)**
 5.  **[Importing guidelines for ActiveCampaign](/migrating-into-fluentcrm-from-activecampaign).**

@@ -23,21 +23,21 @@ Now, click on the **\+ Add Contact** button on the top right corner of the dashb
 
 A panel slides open on the right with the following sections:
 
--   **Basic Info:** Prefix, First Name, Last Name, Email, Phone, Date of Birth, and **Company**.
--   **Address Info:** Address Line 1, Address Line 2, City, State, Postal Code, and Country.
--   **Custom Data:** Any custom contact fields you have configured in FluentCRM. See [Custom Contact Fields](/global-custom-contact-fields).
--   **Identifiers:** Lists, Tags, and [Subscription Status](/fluentcrm-contacts-status) for this contact.
+-   **Basic Info:** Prefix, First Name, Last Name, Email, Phone, Date of Birth, and **Company / Business** (shown only when the [Company module](/company-module) is on).
+-   **Add Address Info:** Tick this checkbox to show Address Line 1, Address Line 2, City, State, Postal Code, and Country.
+-   **Add Custom Data:** Tick this checkbox to show the custom contact fields you have configured in FluentCRM. It appears only when custom fields exist. See [Custom Contact Fields](/global-custom-contact-fields).
+-   **Identifiers:** Lists, Tags, and the required **Customer Status** field. See [contact statuses](/fluentcrm-contacts-status). When you pick **Pending**, an **Enable double opt-in email confirmation** checkbox appears.
 
 Once you have filled in the details, click **Create Contact** to save, or **Create & Add Another** to save and immediately open a blank form for the next contact.
 
 ### Assigning or Creating a Company
 
-The **Company** field in Basic Info is a live-search selector. Type to find an existing company from your Companies list.
+The **Company / Business** field in Basic Info is a live-search selector. Type to find an existing company from your Companies list.
 
-If the company doesn't exist yet, click the **+ Create New** button that appears in the dropdown. A slide-in drawer opens with the full company creation form. Fill in the company details and save — the new company is created and automatically selected for the contact you are adding, without leaving the form.
+If the company doesn't exist yet, click the plus button beside the selector (titled **Create Company**). A **Create Company** drawer slides in with the full company creation form. Fill in the company details and save — the new company is created and automatically selected for the contact you are adding, without leaving the form.
 
 >[!Note]
-> The **+ Create New** button is visible only to users with permission to manage companies in FluentCRM.
+> The **Create Company** button is visible only to users with permission to manage companies in FluentCRM.
 
 ![add new contact page](/grow-your-audience/manage-contacts/Add-new-contact-page.webp)
 
@@ -47,23 +47,29 @@ FluentCRM also provides an easy way to apply various actions against single or m
 
 > **New in v3:** When one or more contacts are selected, a **bulk-action floating bar** appears at the bottom of the screen with the most-used actions ready to apply – it stays in view as you scroll, so you don't need to return to the top of the page after picking your contacts. You can also paginate up to **600 contacts per page** from the pagination dropdown for very large lists.
 
-First, **select** the **desired contact/s** you want to manage, a **Select Action** dropdown field will appear click on it and you will get all the **Actions** for managing your contact/s.
+First, **select** the contact or contacts you want to manage. A floating bar appears at the bottom of the screen with **Tags**, **Lists** and **Status** buttons (keyboard shortcuts **T**, **L** and **S**), plus **Export**, **More** and **Delete selected**.
 
-**All the available Actions for Managing your Contact/s mentioned below are briefly explained below:**
+The actions are explained below:
 
--   **Add to Tags:** Attach a Tag or multiple Tags to the contact/s.
--   **Add to Lists:** Assign a List or multiple Lists to the contact/s.
--   **Remove From Tags:** Remove the contact/s from a Tag or multiple Tags.
--   **Remove From Lists:** Remove the contact/s from a List or multiple Lists.
--   **Change Contact Status:** Change the contact subscription status for contact/s.
--   **Change Contact Type**: Change the type (e.g., lead, customer, etc.) for the contact/s.
--   **Add to Email Sequence:** Add the contact/s to an Email Sequence.
--   **Add to Automation Funnel:** Add the contact/s to an Automation Funnel.
--   **Add to Company**: Add the contact/s to a selected company.
--   **Remove from Company**: Remove the contact/s from any company.
--   **Send Double Opt-in Confirmation:** Once you select contact/s, can send a Double Opt-in Confirmation Email to the pending status contact/s.
--   **Delete Contact:** You can also delete a single contact or multiple contacts based on your selection.
+-   **Tags:** Open the panel and use the **Add** / **Remove** toggle to attach tags to, or remove them from, the selected contacts.
+-   **Lists:** Same panel and toggle, for lists.
+-   **Status:** Pick a status and apply it to the selected contacts.
+-   **Export:** Export the selected contacts. Requires **FluentCRM Pro**. See [Export Contacts](/export-contacts-from-fluentcrm).
+-   **Delete selected:** Delete the selected contacts.
 
-> Additionally, you can also [Import](/import-contacts-into-fluentcrm) or [Export](/export-contacts-from-fluentcrm) your FluentCRM contact/s based on your selection.
+The **More** menu holds these actions:
 
+-   **Add to email sequence:** Add the contacts to an email sequence.
+-   **Add to automation:** Add the contacts to an automation.
+-   **Add to company** and **Remove from company:** Assign contacts to a company or remove them. These appear when the Company module is on.
+-   **Change contact type:** Change the type (for example, lead or customer).
+-   **Update custom field:** Set a custom field value for all selected contacts.
+-   **Send double opt-in email:** Send the double opt-in confirmation email to the selected contacts.
+
+>[!Note]
+> **Add to email sequence** and **Add to automation** require **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) Without Pro they carry a **Pro** badge and show *This action needs FluentCRM Pro.*
+
+> You can also [Import](/import-contacts-into-fluentcrm) contacts from the Contacts page.
+
+<!-- TODO(screenshots): Select-Bulk-Action-dropdown-field-scaled.webp is outdated: it shows the old Select Action dropdown; retake the floating bulk bar with the More menu open. Update later. -->
 ![select bulk action dropdown field](/grow-your-audience/manage-contacts/Select-Bulk-Action-dropdown-field-scaled.webp)

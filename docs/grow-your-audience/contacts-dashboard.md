@@ -46,13 +46,19 @@ With this option, you can import contacts from different sources like CSV files,
 
 To Export all or specific contacts by limits along with data properties selected you can use this FluentCRM option. More on exporting contacts are discussed in [Export Contacts.](/manage-contacts/#Export-Contacts)
 
+>[!Note]
+> Exporting contacts requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) Without Pro, **Export**, including the one in the floating bulk bar, opens a **Pro Feature** prompt.
+
 ### 7\. Advanced Filter:
 
 This is a very advanced filter that provides numerous data types and also puts logical conditions like AND & OR to filter your contacts based on advanced data conditions. More on Advanced Filter are discussed in [Advanced Filter.](/advanced-filter)
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) Without Pro, the switch has no label, and turning it on opens a **Pro Feature** dialog.
+
 ### 8\. Searchbox:
 
-A search box where you will be able to search for contacts by email address or name.
+A search box with the placeholder *Search name, email, phone or #ID. Type / for fields*. Type `/` to search a specific field, such as email, name, phone, address, city, state, postal code, country, source, contact IDs or a custom field.
 
 ### 9\. Columns:
 
