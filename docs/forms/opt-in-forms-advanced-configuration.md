@@ -29,7 +29,7 @@ Access the **Edit Form** interface to drag and drop new components, such as **Ad
 
 Navigate to the **Settings & Integrations** tab to configure deep-level form behavior.
 
-* **Double Opt-in Confirmation:** This ensures submissions are from legitimate users rather than bots. Fluent Forms can send a confirmation email; once the user confirms, the FluentCRM feed is processed and the contact is subscribed without a second confirmation email from FluentCRM.
+* **Double Opt-in Confirmation:** (Requires **Fluent Forms Pro**.) This ensures submissions are from legitimate users rather than bots. Fluent Forms can send a confirmation email; once the user confirms, the FluentCRM feed is processed and the contact is subscribed without a second confirmation email from FluentCRM.
 
 You can choose to **Disable Double Optin for Logged in users** or if the contact is already subscribed in FluentCRM.
 
@@ -59,7 +59,7 @@ After selecting the FluentCRM integration, you need to configure the feed settin
 * **E. Contact Tags:** Select one or multiple tags to assign to the contact in FluentCRM.
   * **Enable Dynamic Tag Selection:** Turn this on if you want to assign tags dynamically based on conditions.
   * **Skip if contact already exists:** Prevents duplicate contacts in FluentCRM.
-  * **Skip name update if contact has old data:** Keeps existing contact names unchanged even if new data is submitted.
+  * **Keep existing first and last names:** Keeps existing contact names unchanged even if new data is submitted. If the existing contact already has a first name, the form updates neither the first nor the last name.
   * **Enable Double Opt-in:** Sends a confirmation email to new contacts before marking them as subscribed.
   * **Enable Force Subscribe:** Automatically subscribes existing contacts who are not currently subscribed.
 

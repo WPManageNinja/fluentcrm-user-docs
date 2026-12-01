@@ -21,7 +21,7 @@ Wait for the confirmation message; FluentCRM will automatically install the Flue
 
 ## Creating Your First Subscription Form
 
-Once activated, you can initiate form creation. Click **Create Your First Form** or **Create a New Form**.
+Once activated, you can initiate form creation. Click **Create a New Form** in the top-right corner.
 
 ![Create a Form](/forms/opt-in-forms-fluent-forms-basic-configuration/create-a-new-form-2.webp)
 
@@ -35,10 +35,10 @@ A popup will display several ready-to-use **Templates**.
 Mapping ensures that every person who fills out your form is correctly categorized in your CRM.
 
 * **Form Title:** Enter a clear name for your form.
-* **List & Tag Selection:** Select the specific **[Lists](/segment-your-audience)** and **[Tags](/segment-your-audience)** you want to apply to contacts who submit this form. 
+* **Add to List** and **Apply Tags:** Select the **[List](/segment-your-audience)** and the **[Tags](/segment-your-audience)** you want to apply to contacts who submit this form. **Add to List** takes a single list. Both fields are required, and FluentCRM rejects the form with "Please select an existing tag and list" if you leave either empty. 
 
 >[!Note]
->Tag and List must be created in FluentCRM before setting up the form.
+> You can create a new list or tag right from the **Add to List** and **Apply Tags** dropdowns without leaving the dialog.
 
 * **Double Opt-in:** Enable the **[Double Opt-in Confirmation](/global-double-opt-in-settings#double-opt-in-settings)** checkbox to ensure new contacts confirm their subscription via email before being marked as "Subscribed".
 
