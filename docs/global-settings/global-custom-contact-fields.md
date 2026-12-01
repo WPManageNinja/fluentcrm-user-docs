@@ -9,11 +9,11 @@ order: 0
 
 When you need additional fields to gather specific information for your business, you can create new Custom Fields. This allows you to store specialized data that goes beyond standard name and email fields.
 
-To manage these, go to the **Settings** in the top right corner of the main navigation bar. From the left sidebar menu, navigate to **Custom Contact Fields**.
+To manage these, go to the **Settings** in the top right corner of the main navigation bar. From the left sidebar menu, open **Custom Fields**.
 
 ## Adding Custom Contact Field
 
-To create a new data point, click the **+ Add Field** button. 
+To create a new data point, click the **Add Field** button. The dialog is titled **Add New Custom Field**. 
 
 ![FluentCRM Custom Contact Fields](/global-settings/global-custom-contact-fields/crm_custom_contact_field-1.webp)
 
@@ -42,9 +42,9 @@ After choosing the field type, you must provide a **Label**.
 
 ## Rearranging Custom Contact Fields
 
-When you add multiple Custom Contact Fields, they will appear in the **Custom Profile Data** section in the same order they were created. If you want to change the order, click the **three-dot** menu and use the **Up and Down** arrows to rearrange them. From the same menu, you can also **Edit or Delete** the fields.
+When you add multiple Custom Contact Fields, they will appear in the **Custom Profile Data** section in the same order they were created. If you want to change the order, drag a row by its handle at the start of the row to rearrange them. The drag handle is hidden while you search or sort the list. Each row also has inline **Edit** and **Delete** icon buttons.
 
-You can also sort the fields by going to Custom Contact Fields and clicking on the column labels to arrange them in ascending or descending order.
+You can also sort the fields by clicking the column labels (**Label**, **Slug**, **Group**, **Type**) to arrange them in ascending or descending order.
 
 ![custom fields fluentcrm 02 24 2025 06 24 pm](/global-settings/global-custom-contact-fields/Custom-Fields-FluentCRM-02-24-2025_06_24_PM-scaled.webp)
 

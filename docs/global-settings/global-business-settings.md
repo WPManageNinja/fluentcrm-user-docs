@@ -9,7 +9,9 @@ order: 0
 
 Business Settings is where you add your company name, address, and logo. FluentCRM uses these details across your emails, unsubscribe pages, and other communications — so you only need to enter them once.
 
-Set your **Business Name**, **Business Full Address**, and **Logo** here. These will appear automatically in your emails and unsubscribe pages.
+Set your **Business Name**, **Logo**, and **Full business address** here. These will appear automatically in your emails and unsubscribe pages.
+
+The **Admin Email Addresses** field is for internal use only and is hidden from customers. Separate several addresses with commas.
 
 ![Business settings fluentcrm](/global-settings/global-business-settings/Settings-FluentCRM.webp)
 

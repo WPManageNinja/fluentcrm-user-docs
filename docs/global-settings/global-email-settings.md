@@ -19,11 +19,11 @@ At the top of the page, a notice explains that this block sets the **default sen
 
 * **From Email Address:** The sender address shown in the inbox. It should match an address your domain and **SMTP** setup actually send from; mismatches can hurt deliverability. If you use a plugin such as **FluentSMTP**, this field may appear as a dropdown so you can pick a configured connection. The number of choices depends on how many sending identities you have set up there.
 
-* **Reply to Name:** The display name used for replies (for example, a support or team name).
+* **Reply-to name:** The display name used for replies (for example, a support or team name).
 
-* **Reply to Email:** The address that receives replies when a recipient hits “Reply.”
+* **Reply-to email:** The address that receives replies when a recipient hits “Reply.”
 
-* **Maximum Emails Per Second:** A rate limit for how many messages FluentCRM attempts to send per second. Lower it if your host, firewall, or mail provider enforces stricter limits; raising it without headroom can overload the server or trigger SMTP throttling.
+* **Maximum Emails Per Second:** A rate limit for how many messages FluentCRM attempts to send per second. Lower it if your host, firewall, or mail provider enforces stricter limits; raising it without headroom can overload the server or trigger SMTP throttling. The value must be between 4 and 100, and the default is 11. It is a maximum, not a guaranteed speed: actual sending also depends on your cron frequency, server resources, and email service provider.
 
 ![Global Email Settings — default sender fields](/global-settings/global-email-settings/settings.webp)
 
@@ -73,7 +73,7 @@ Keep footer text in the default alignment when possible — your email template 
 
 ### Disabling the Footer Per Template
 
-Individual email templates can disable the global footer. Open the template editor and toggle the **Disable Footer** option in the template settings. This setting now persists correctly across saves.
+Individual email templates can disable the global footer. Open the template editor and tick the **Disable Default Email Footer** checkbox in the template's style settings.
 
 >[!Tip]
 > Disabling the footer removes your unsubscribe link from that template. Only use this for transactional emails where you have a legal basis to omit it.
@@ -135,15 +135,20 @@ Example:
 | Business Name | <code>&#123;&#123;crm.business_name&#125;&#125;</code> |
 | Business Address | <code>&#123;&#123;crm.business_address&#125;&#125;</code> |
 | Admin Email | <code>&#123;&#123;wp.admin_email&#125;&#125;</code> |
-| Site URL | <code>&#123;&#123;wp.url&#125;&#125;</code> |
+| Site URL | <code>##wp.url##</code> |
 | Dynamic Date (example: +2 days from now) | <code>&#123;&#123;other.date.+2 days&#125;&#125;</code> |
+| Custom Date Format (Any PHP Date Format) | <code>&#123;&#123;other.date_format.D, d M, Y&#125;&#125;</code> |
+| Latest Post Title (Published) | <code>&#123;&#123;other.latest_post.title&#125;&#125;</code> |
 | Unsubscribe URL | <code>##crm.unsubscribe_url##</code> |
 | Manage Subscription URL | <code>##crm.manage_subscription_url##</code> |
-| View on Browser URL | <code>##web_preview_url##</code> |
+| View in Browser URL | <code>##web_preview_url##</code> |
 | Unsubscribe Hyperlink HTML | <code>&#123;&#123;crm.unsubscribe_html\|Unsubscribe&#125;&#125;</code> |
 | Manage Subscription Hyperlink HTML | <code>&#123;&#123;crm.manage_subscription_html\|Manage Preference&#125;&#125;</code> |
 
 ### WP User SmartCodes
+
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 The following SmartCodes are available for WordPress user-related data:
 
@@ -165,27 +170,31 @@ The **`##crm.manage_subscription_url##`** token (or the HTML hyperlink variants 
 
 ### List Subscription Management
 
-This controls whether subscribers can view and manage lists from the preference page:
+The question **Can contacts manage their list subscriptions?** controls whether subscribers can view and manage lists from the preference page. It has three options:
+
+* **No:** Contacts cannot manage list subscriptions. This is the default.
 
 * **Selected Lists:** They only see and manage the lists you allow (useful when you want to expose a subset of lists).
 
 * **All Lists:** They can view and manage every list available in FluentCRM.
 
-### Enable Preference From Shortcode
+### Enable Preference Form Shortcode
 
-When **Enable Preference From Shortcode** is turned on, opening the preference flow from the shortcode-based form requires an extra verification step (for example, a code sent to the contact’s email) before they can access or change preferences.
+Tick **Enable Preference Form Shortcode** to let contacts view and update their own details through a preference form, using the `[fluentcrm_pref]` shortcode on any page. With the checkbox off, or with no primary field ticked below, the shortcode renders nothing.
 
-### Primary Fields That Can Be Editable
+The fields and options in the next sections appear only after you tick this checkbox.
+
+### Editable Primary Fields
 
 Standard contact fields appear with checkboxes. Check each field you want subscribers to be able to update on the preference form—for example **Name Prefix**, **First Name**, and **Last Name**. Leave **Phone**, **Date of Birth**, or **Address** unchecked if those should remain admin-only.
 
-### Custom Fields That Can Be Editable
+### Editable Custom Fields
 
 Any custom field types you have created (multiline, numeric, choice, multi-select, radio, checkbox, date, expiration, UTM, and similar) can be enabled here so subscribers may edit them on the preference page. Only enable fields you are comfortable having contacts maintain themselves.
 
-### Show Preference Form on a Page
+### Show Preference Form on a Page?
 
-Toggle **Use Standard Page for Email Preference Form** when you want FluentCRM to use its built-in preference page behavior versus embedding the form yourself with the shortcode on a normal WordPress page.
+Tick **Use Standard Page for Email Preference Form** to pick the page that shows the preference form. A **Select Preference Page** field appears so you can choose that page.
 
 ### Preference Form Shortcode
 
