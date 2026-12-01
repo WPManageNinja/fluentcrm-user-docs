@@ -6,7 +6,7 @@ order: 0
 ---
 
 # Bounce Handling with Amazon SES
-Using Amazon SES, you can track the invalid email and mark them as Bounced. Amazon will track the delivery status of the email and if it failed to reach the recipient's mail server, it will be marked as Bounced in your audience status so that you can exclude them in the future campaign.
+Using Amazon SES, you can track invalid emails and mark them as **Bounced**. Amazon tracks the delivery status of each email. If it fails permanently, the contact is marked **Bounced** so you can exclude them from future campaigns. If a recipient reports your email as spam, the contact is marked **Complained**.
 
 \***Tutorial**: [How to Configure Amazon SES with FluentCRM](https://fluentcrm.com/set-up-amazon-ses-with-fluentcrm/)
 
@@ -32,7 +32,7 @@ Using Amazon SES, you can track the invalid email and mark them as Bounced. Amaz
 
 ![Protocol selection screen for SNS subscription](/bounce-handlers/bounce-handler-with-amazon-ses/5-subscription-screen-1024x661.jpg)
 
-In the **Endpoint** field, enter your FluentCRM bounce handler URL. You can find this URL in **FluentCRM → Settings → Email Service Settings**.
+In the **Endpoint** field, enter your FluentCRM bounce handler URL. You can find this URL in **FluentCRM > Settings > Email Settings > Email Service**.
 
 ![FluentCRM bounce handler URL location in settings](/bounce-handlers/bounce-handler-with-amazon-ses/6.5-Bounce-Handler-URL-1024x391.png)
 
@@ -64,6 +64,7 @@ You have to repeat the above two steps of adding the SNS topic for both the veri
 
 ### Viewing Bounced Contacts
 
-If you want to view bounced contacts, go to FluentCRM **Contacts**. Then click **Filter By Statuses** and enable the **Bounced** checkbox.
+If you want to view bounced contacts, go to FluentCRM **Contacts**. Click the **Filters** icon, choose **Status**, and tick **Bounced**.
 
+<!-- TODO(screenshots): Screenshot-2023-08-12-at-3.31.52-PM-1024x529.png is outdated: it shows the old Filtered by Statuses dropdown. Retake the Filters icon > Status > Bounced view. Update later. -->
 ![view bounced contacts in fluentcrm](/bounce-handlers/bounce-handler-with-amazon-ses/Screenshot-2023-08-12-at-3.31.52-PM-1024x529.png)

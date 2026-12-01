@@ -9,24 +9,26 @@ order: 0
 
 If you use [PepiPost](https://pepipost.com) email service then use this documentation to set up Bounce handling with FluentCRM.
 
-First copy the **Webhook URL** at **FluentCRM -> Settings ->  Email Service** and Select **Pepipost** from the dropdown
+First copy the **Webhook URL** at **FluentCRM > Settings > Email Settings > Email Service** and Select **Pepipost** from the dropdown
 
 ![Select Pepipost ](/bounce-handlers/bounce-handling-with-pepipost/select-pepipost.webp)
 
 Login to your **PepiPost** account and then navigate to **Settings > Webhook -> Custom API** then paste the webhook URL to the following inputs and click "**Add Webhook*" Button
 
 -   Unsubscribes
--   Drops
 -   Bounces
 -   Spam Reports
 -   Invalids
 
 ![PepiPost](/bounce-handlers/bounce-handling-with-pepipost/PepiPost.webp)
 
-If you set up these two webhook correctly, so whenever an email mark as a complaint or Detected as a permanent Failure, Then FluentCRM will change the contact status accordingly.
+If you set up the webhook correctly, FluentCRM updates the contact status for bounces and invalid addresses (**Bounced**), spam reports (**Complained**), and unsubscribes (**Unsubscribed**). FluentCRM ignores Drops events, so you don't need to select them.
 
 ### Viewing Bounced Contacts
 
-To view bounced contacts, go to **FluentCRM → Contacts**. Then enable the **Advanced Filter** option. Click **Add Property → Contact Segment → Status**, and select **Bounce**.
+To view bounced contacts, go to **FluentCRM > Contacts**, click the **Filters** icon, choose **Status**, and tick **Bounced**.
 
+With FluentCRM Pro, you can also turn on **Advanced Filter**, click **Add Property > Contact Segment > Status**, and select **Bounced**.
+
+<!-- TODO(screenshots): bounce-filter.webp is outdated: it shows the Pro Advanced Filter with the old Bounce label. Retake the Filters > Status > Bounced view. Update later. -->
 ![view bounced contacts in fluentcrm](/bounce-handlers/bounce-handling-with-pepipost/bounce-filter.webp)

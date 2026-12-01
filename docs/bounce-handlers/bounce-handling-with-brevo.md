@@ -13,8 +13,7 @@ From FluentCRM you can enable Bounce Handling for the Brevo Mailer system to ide
 
 ## FluentCRM Settings Configuring
 
-First, go to your FluentCRM and then click on **Settings** from the navbar. Now select the **Email Service** from the left sidebar. 
-
+First, go to your FluentCRM and then click on **Settings** from the navbar. In the left sidebar, open **Email Settings** and select **Email Service**.
 Here from **Bounce Handling Settings** select the **Brevo** as your **Email Service Provider** from the dropdown menu. 
 
 Now you will get the **Brevo Bounce Handler Webhook URL** copy this Webhook URL in your clipboard for later use. 
@@ -80,6 +79,6 @@ Click the **Save** button to save your changes. You will then be able to see the
 
 ## Viewing Bounced Contacts
 
-To view bounced contacts in your **FluentCRM**, go to **Contacts**. Then, click on **Filter by Statuses** and check the **Bounced** checkbox.
+To view bounced contacts in your **FluentCRM**, go to **Contacts**. Then, click the **Filters** icon, choose **Status**, and tick **Bounced**.
 
 You will now see all the bounced contacts.

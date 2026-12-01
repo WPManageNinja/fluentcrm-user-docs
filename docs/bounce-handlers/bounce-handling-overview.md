@@ -17,9 +17,22 @@ Without bounce handling, FluentCRM has no way to know that an email failed after
 
 1. You configure your email sending service (e.g., Amazon SES, Mailgun, SendGrid) to forward bounce notifications to a webhook URL provided by FluentCRM.
 2. When a bounce occurs, the sending service calls that URL.
-3. FluentCRM receives the notification and marks the contact as **Bounced**, removing them from future sends.
+3. FluentCRM receives the notification and updates the contact's status based on the event type.
 
-The webhook URL is found in FluentCRM under **Settings → Email Service (SMTP & Bounce Handlers)**.
+The webhook URL is in FluentCRM under **Settings > Email Settings > Email Service**, in the **Bounce Handling Settings** card. Pick your provider from the **Select Your Email Service Provider** dropdown and the URL for that provider appears.
+
+## What Each Event Does
+
+| Event from your provider | Contact status |
+|----------|-------|
+| Hard bounce (permanent failure, invalid address) | **Bounced** |
+| Spam complaint | **Complained** |
+| Unsubscribe | **Unsubscribed** |
+| Soft bounce (temporary failure) | No immediate change. FluentCRM counts it. |
+
+A soft bounce only adds to a counter on the contact. After 5 soft bounces, the next one changes the status to **Bounced**. This applies only to contacts that are **Subscribed**, **Pending**, or **Transactional**, so an unsubscribed or complained contact keeps its status. The counter resets when the contact is set back to **Subscribed** or confirms double opt-in. Developers can change the limit with the `fluent_crm/soft_bounce_limit` filter.
+
+If a hard bounce, complaint, or unsubscribe comes in for an email address that isn't in FluentCRM yet, FluentCRM creates a contact with that status. Developers can turn this off with the `fluent_crm/bounced_email_store` filter.
 
 ## Choose Your Provider
 
@@ -40,4 +53,4 @@ Find the guide for the email service you use to send campaigns:
 | toSend | [Bounce Handling with toSend](/bounce-handling-with-tosend) |
 
 >[!Tip]
-> If your sending service is not listed above but supports webhooks, you can use the **Incoming Webhooks** feature under **Settings → Incoming Webhooks** to receive bounce events from any provider that supports HTTP callbacks.
+> **Incoming Webhooks** (**Settings > Incoming Webhooks**) can't stand in for a bounce handler. They only create contacts, and the status you can assign is **Pending**, **Subscribed**, or **Unsubscribed**. They don't read provider bounce payloads. If your sending service isn't listed above, a developer can add a custom bounce handler with the `fluent_crm/bounce_handlers` filter.

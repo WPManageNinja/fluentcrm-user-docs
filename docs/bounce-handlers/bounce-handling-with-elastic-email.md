@@ -9,7 +9,7 @@ order: 0
 
 If you use [ElasticEmail](https://elasticemail.com/) email service then use this documentation to set up Bounce handling with FluentCRM.
 
-First copy the Webhook URL at **FluentCRM -> Settings -> Email Service** and Select **Elastic Email** from the dropdown and copy the webhook URL.
+First copy the Webhook URL at **FluentCRM > Settings > Email Settings > Email Service** and Select **Elastic Email** from the dropdown and copy the webhook URL.
 
 ![Elastic Email](/bounce-handlers/bounce-handling-with-elastic-email/image-1024x569.webp)
 
