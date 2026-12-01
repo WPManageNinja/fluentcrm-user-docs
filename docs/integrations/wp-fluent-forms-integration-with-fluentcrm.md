@@ -42,14 +42,14 @@ Each letter below matches the label in the screenshot.
  * **E. Company Fields (Optional):** Appears when the [Company Module](/company-module) is enabled. Map a form field to **Company Name** to attach new contacts to a company.
  * **F. Contact Tags:** Select one or more tags to apply to the contact. Check **Enable Dynamic Tag Selection** to apply tags based on submission values instead.
  * **G. Skip if contact already exists in FluentCRM:** Check this to skip the feed when the email already belongs to a contact, so no existing contact is touched.
- * **H. Skip name update if an existing contact has old data (per primary field):** Check this to keep the names already stored on an existing contact, even when the submission contains new ones.
- * **I. Enable Double opt-in for new contacts:** Check this to send a double opt-in confirmation email to new contacts.
- * **J. Enable Force Subscribe if contact is not in subscribed status (Existing contact only):** Check this to subscribe an existing contact regardless of their current status.
- * **K. Conditional Logics:** Check **Enable conditional logic** to run the feed only when the submission meets your conditions. Learn more in the [Fluent Forms conditional logic guide](https://wpmanageninja.com/docs/fluent-form/advanced-features-functionalities-in-wp-fluent-form/conditional-logic-fluent-form/).
+ * **H. Keep existing first and last names:** Check this to keep the names already stored on an existing contact, even when the submission contains new ones. If the existing contact already has a first name, the form updates neither the first nor the last name.
+ * **I. Enable double opt-in for new contacts:** Check this to send a double opt-in confirmation email to new contacts.
+ * **J. Enable force subscribe if the contact is not subscribed (existing contacts only):** Check this to subscribe an existing contact regardless of their current status.
+ * **K. Conditional Logic:** Check **Enable conditional logic** to run the feed only when the submission meets your conditions. Learn more in the [Fluent Forms conditional logic guide](https://wpmanageninja.com/docs/fluent-form/advanced-features-functionalities-in-wp-fluent-form/conditional-logic-fluent-form/).
  * **L. Remove Contact Tags:** Select the tags to remove from the contact when the feed runs.
  * **M. Status:** Check **Enable This feed** to activate the integration.
 
-On a form with a subscription field, a **Run Only on Events** option also appears. Select an event to run the feed only when it occurs:
+On a form with a payment field, a **Run only on events** option also appears. Select an event to run the feed only when it occurs. **On Payment Refund** is always available. The two subscription events appear only when the form has a subscription field:
 
 -   **On Subscription Active**
 -   **On Subscription Cancel**
@@ -107,6 +107,9 @@ Now choose a form from the **Select Your Form** dropdown if you want this automa
 ![fluentfroms integation with fluentcrm 7](/integrations/wp-fluent-forms-integration-with-fluentcrm/FluentFroms-Integation-with-FluentCRM-7.webp)
 
 ## FluentForm Subscriptions Widget in Contact Profile
+
+>[!Note]
+> This widget appears only when **Fluent Forms Pro** is active.
 
 A widget will appear in the FluentCRM contact’s profile for users who have subscribed via Fluent Forms.
 
