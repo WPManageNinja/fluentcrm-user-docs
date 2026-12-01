@@ -12,8 +12,8 @@ order: 0
 
 To use FluentCRM, you’ll need -
 
--   WordPress version 5.0 or higher
--   PHP version 5.6 or higher
+-   WordPress version 6.0 or higher
+-   PHP version 7.4 or higher
 
 https://www.youtube.com/watch?v=8LO6NuL9Bhg&t=16s
 

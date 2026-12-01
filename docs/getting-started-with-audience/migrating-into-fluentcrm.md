@@ -48,7 +48,7 @@ In the third step, you will need to configure the field mapping from your CSV fi
 
 ![](/getting-started-with-audience/migrating-into-fluentcrm/fluentcrm-map-csvfeed-contacts-6.webp)
 
-Select the List & Tags for the imported contacts(Create the lists and tags first). You can also Update a Subscriber with new data from CSV if the contact is already existing. The email is a unique field and based on email FluentCRM determines if a contact is already existing. Lastly, you need to give the subscribers a status. You can select “subscribed” as the status but make sure that you have permission to send them marketing.
+Select the List & Tags for the imported contacts(Create the lists and tags first). Under **Import Mode**, choose whether to add new contacts and update existing ones, add new contacts only (the default, which skips existing ones), or update existing contacts only. The email is a unique field and based on email FluentCRM determines if a contact is already existing. Lastly, you need to give the subscribers a status. You can select “subscribed” as the status but make sure that you have permission to send them marketing.
 
 Now click next and that’s it. Your contacts are successfully imported into FluentCRM.
 
@@ -63,11 +63,11 @@ You can easily export all your lists into a single CSV file and re-import them i
 
 From your WordPress dashboard, navigate to **FluentCRM → Contacts** and select the **Lists** tab.
 
-Locate the vertical three-dots menu **icon (⋮)** on the right side of the page, next to the **\+ Create List** button. Click the icon to open the dropdown menu.
+Locate the **More actions** dropdown button on the right side of the page, next to the **\+ Create List** button. Click it to open the menu.
 
-**To Export:** Choose **Export All Lists**. This will download a CSV file containing all your existing contact lists to your computer.
+**To Export:** Choose **Export**. This exports all lists and downloads a CSV file containing all your existing contact lists to your computer.
 
-**To Import:** Click the **Import** button. A pop-up will appear, allowing you to upload your contact list CSV file. FluentCRM will then automatically recreate your contact list structure.
+**To Import:** Choose **Import** from the same menu. A pop-up will appear, allowing you to upload your contact list CSV file. FluentCRM will then automatically recreate your contact list structure.
 
 ![export contact list](/getting-started-with-audience/migrating-into-fluentcrm/list.webp)
 
@@ -76,7 +76,7 @@ Locate the vertical three-dots menu **icon (⋮)** on the right side of the page
 Currently, we support migrating from other CRM via API, the list of supported CRM with migration process is as follows:
 
 1.  **[MailChimp](/migrating-into-fluentcrm-from-mailchimp)**
-2.  **[ConvertKit](/migrating-into-fluentcrm-from-convertkit)**
+2.  **[Kit (formerly ConvertKit)](/migrating-into-fluentcrm-from-convertkit)**
 3.  **[MailerLite](/migrating-into-fluentcrm-from-mailerlite)**
 4.  **[Drip](/migrating-into-fluentcrm-from-drip)**
 5.  **[ActiveCampaign](/migrating-into-fluentcrm-from-activecampaign)**

@@ -10,7 +10,7 @@ order: 0
 
 ## My scheduled email/email sequence isn't being sent correctly, what should I do?
 
-The most common case we found for a few reported issues is CRON is not running for some reason (go to **FluentCRM → Settings → System Admin Tools** and check when your CRON last ran). This happens because WordPress CRON is quite unreliable. Check out [this doc](/replace-wordpress-cron-with-a-real-cron-job) to replace WordPress CRON with a real CRON job.
+The most common case we found for a few reported issues is CRON is not running for some reason (go to **Settings → System Admin Tools → Cron Job Monitor** and check whether a task shows **Overdue by …**). This happens because WordPress CRON is quite unreliable. Check out [this doc](/replace-wordpress-cron-with-a-real-cron-job) to replace WordPress CRON with a real CRON job.
 
 ## Both FluentCRM and Fluent Forms have double opt-in, which one should I use?
 
@@ -36,7 +36,7 @@ This also works within double opt-in emails, subject lines and anywhere you can 
 
 ## How can I connect other WordPress form plugins with FluentCRM?
 
-FluentCRM supports incoming webhooks. So if your form supports sending webhooks, you can integrate any form plugin with FluentCRM.
+FluentCRM Pro supports incoming webhooks. So if your form supports sending webhooks, you can integrate any form plugin with FluentCRM.
 
 \***Tutorial:** [How to Connect Any WordPress Forms with FluentCRM](https://fluentcrm.com/connect-wp-forms-ninja-forms-gravity-forms-or-any-forms-with-fluentcrm/)
 

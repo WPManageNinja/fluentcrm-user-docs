@@ -13,7 +13,7 @@ First, you need to deactivate your existing license. This can be done in the fol
 
 ## Deactivate FluentCRM License from WordPress
 
-The first way is to go to your FluentCRM dashboard's **Settings** tab. Then click the **License Management** tab and deactivate your license by clicking the deactivation link.
+The first way is to go to your FluentCRM dashboard's **Settings** tab. Then click the **License Management** tab and click **Deactivate**. A **Deactivate this license?** confirmation appears, explaining that the site stops receiving plugin updates until a license is activated again. Click **Yes, Deactivate** to confirm, or **Cancel** to keep the license active.
 
 ![](/getting-started-with-audience/transfer-license-from-one-domain-to-another/license-management-1.webp)
 
