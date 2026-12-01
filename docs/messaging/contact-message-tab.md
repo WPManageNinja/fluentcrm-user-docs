@@ -60,14 +60,25 @@ Switch to **History** for the same messages as a table — easier to scan when y
 
 ![Contact profile Message tab in History view showing a table of messages with direction, status, and date columns](/messaging/contact-message-tab/message-tab-history-2.webp)
 
-Each row shows:
+The columns depend on the channel.
+
+On **WhatsApp**, each row shows:
 
 - **Message:** The message body, with a **Template** tag when it came from one.
-- **Direction:** **Out** for messages you sent, **In** for the contact's replies.
-- **Status:** `SENT`, `DELIVERED`, `READ`, `FAILED`, or `PENDING`.
-- **Date:** When it was sent.
+- **Direction:** **Outbound** for messages you sent, **Inbound** for the contact's replies.
+- **Status:** The message's stored status in capitals, such as `SENT`, `DELIVERED`, `READ`, `FAILED`, `PENDING`, or `RECEIVED` for a contact's reply. Messages that are still queued can also show `SCHEDULED` or `PROCESSING`, and a stopped one shows `CANCELLED`.
+- **Date:** When it was created.
 
-Use the dropdown above the table to narrow the list to **Campaign** messages or **Custom** ones — a quick way to separate broadcasts from one-to-one conversations.
+On **SMS**, the table has more columns:
+
+- **Message:** The message body.
+- **Type:** What kind of message it is, such as a campaign or an automation send.
+- **Direction:** **Outbound** or **Inbound**.
+- **Source:** The campaign title when the message came from one, otherwise a dash.
+- **Status:** A status badge.
+- **Sending Time:** When it went out, shown as a relative time.
+
+Use the dropdown above the table to narrow the list. On WhatsApp the options are **All Types**, **Campaign**, and **Custom**. On SMS they are **All Types**, **Campaign**, **Automation**, **Custom SMS**, and **Incoming**. It's a quick way to separate broadcasts from one-to-one conversations.
 
 ## What's Next?
 

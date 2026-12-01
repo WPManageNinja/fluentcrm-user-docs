@@ -20,8 +20,9 @@ Both channels live in the same module and share the same inbox and activity log.
 
 ## Enabling the Messaging Module
 
-Go to **FluentCRM → Settings → Messaging** and turn on **Enable Message Module**.
+Go to **FluentCRM → Settings → Messaging** and turn on **Enable Messaging Module**.
 
+<!-- TODO(screenshots): enable-message-module-1.webp is outdated: the switch label now reads "Enable Messaging Module"; retake. Update later. -->
 ![FluentCRM Settings Messaging page with the Enable Message Module toggle switched off](/messaging/messaging-overview/enable-message-module-1.webp)
 
 There's a second door to the same switch, if you happen to be in the add-ons screen already. Go to **FluentCRM → Addons**, find **Message Module** under **Advanced Features**, click **Settings**, tick **Enable Message Module**, and save. It's one setting behind both — turning it on in either place turns it on everywhere. The **Configure** button on that same row takes you straight to the Messaging settings.

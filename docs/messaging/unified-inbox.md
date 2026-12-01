@@ -85,7 +85,7 @@ The usual rules still apply: consent is checked, and a WhatsApp message to someo
 
 ## Messages From Numbers You Don't Know
 
-Someone can message your business number without being in your CRM. FluentCRM keeps those messages instead of discarding them: the conversation opens as normal and the contact panel reads **Not in your contacts**.
+Someone can message your business number without being in your CRM. FluentCRM keeps those messages instead of discarding them: the conversation opens as normal, the thread header reads **Not in your contacts**, and the contact panel shows a **Not a contact** badge.
 
 When it's someone worth keeping, click **Create contact** in that panel. FluentCRM prefills the phone number, creates the contact, and links the existing conversation to them — the history you've already exchanged stays attached.
 
