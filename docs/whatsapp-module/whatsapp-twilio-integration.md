@@ -46,7 +46,7 @@ For production, register your own WhatsApp sender in the Twilio Console under **
 
 In WordPress, go to **FluentCRM → Settings → Messaging**.
 
-1. Turn on **Enable Message Module**.
+1. Turn on **Enable Messaging Module**.
 2. Open the **WhatsApp** tab and turn on **Enable WhatsApp Module**.
 3. Set **Choose your WhatsApp provider** to **Twilio WhatsApp**.
 4. Fill in the fields:
@@ -62,4 +62,4 @@ In WordPress, go to **FluentCRM → Settings → Messaging**.
 
 After saving, copy the **Webhook URL** from the bottom of the WhatsApp tab and paste it into your Twilio WhatsApp sender's incoming message webhook field.
 
-Without it, messages still send, but delivery statuses and contact replies never make it back to FluentCRM.
+Without it, messages still send, but contact replies never make it back to FluentCRM. The Twilio WhatsApp webhook handles incoming messages only: FluentCRM doesn't request delivery status callbacks from Twilio, so delivered and read updates aren't recorded for this provider. Meta Cloud API is the provider that reports them.

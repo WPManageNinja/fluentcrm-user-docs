@@ -48,7 +48,7 @@ Each numbered placeholder in the template — <code v-pre>{{1}}</code>, <code v-
 
 The **Message preview** on the right renders the finished message as you work.
 
-Click **Create & Continue to next step [Recipients]**.
+Click **Create and Continue to Recipients**. On a campaign you've already created, the button reads **Continue to Recipients**.
 
 ## Step 2: Select Recipients
 
@@ -66,7 +66,8 @@ Send to people already in your CRM. Three ways to pick them:
 
 FluentCRM shows a running count of matching contacts at the bottom.
 
-![Select Subscribers step with FluentCRM contacts selected, showing included and excluded list and tag rows](/whatsapp-module/whatsapp-campaign/select-subscribers-3.webp)
+<!-- TODO(screenshots): select-subscribers-3.webp is outdated: the card title now reads "Select Contacts". Retake. Update later. -->
+![Select Contacts step with FluentCRM contacts selected, showing included and excluded list and tag rows](/whatsapp-module/whatsapp-campaign/select-subscribers-3.webp)
 
 >[!Note]
 > The count here is an estimate. Contacts who aren't WhatsApp-subscribed are skipped at send time, so the final delivered count can come in lower.
@@ -75,9 +76,10 @@ FluentCRM shows a running count of matching contacts at the bottom.
 
 Send to a list of numbers that aren't in your CRM and don't need to be — a one-off notice to event attendees, say.
 
-Set the **Default country** first. It's applied to any number entered without a country code.
+Enter every number in international format: start with `+` or `00` and the country code, for example `+12025550123`. There's no default-country setting.
 
-![One-time recipients tab with the default country selector and the Upload CSV option](/whatsapp-module/whatsapp-campaign/one-time-upload-4.webp)
+<!-- TODO(screenshots): one-time-upload-4.webp is outdated: the Default country selector no longer exists; the panel shows an international-format hint instead. Retake. Update later. -->
+![One-time recipients tab with the Upload CSV option](/whatsapp-module/whatsapp-campaign/one-time-upload-4.webp)
 
 Add numbers either way:
 
@@ -98,15 +100,16 @@ Finally, tick **I confirm these recipients consented to receive messages through
 >[!Warning]
 > Your uploaded file is temporary — FluentCRM keeps the recipients, not the file. Hold on to your own copy if you need it later.
 
-Click **Continue to next step [Review]**.
+Click **Continue to Review**.
 
 ## Step 3: Review and Send
 
 The review screen shows the recipient total, the message body, and a phone-style preview. **Edit Recipients** and **Edit Body** take you back if something's wrong.
 
+<!-- TODO(screenshots): review-send-6.webp is outdated: the section heading now reads "Send or Schedule This WhatsApp Campaign" and the question "When do you want to send the WhatsApp messages?". Retake. Update later. -->
 ![Campaign review step with recipient total, message body, send timing options, and the rate limit notice](/whatsapp-module/whatsapp-campaign/review-send-6.webp)
 
-Under **Broadcast/Schedule This WhatsApp Campaign Now**, choose when it goes:
+Under **Send or Schedule This WhatsApp Campaign**, answer **When do you want to send the WhatsApp messages?**:
 
 - **Send the WhatsApp messages right now**
 - **Schedule the WhatsApp messages** — pick a date and time.
@@ -133,9 +136,15 @@ For per-contact delivery results, open **FluentCRM → Messaging → Activities*
 
 ## Campaign Statuses
 
+The **Status** filter on the campaigns list offers eight values:
+
 - **Draft:** Still being built.
+- **Pending Scheduled**
+- **Processing**
 - **Scheduled:** Waiting for its send time.
-- **Processing:** Currently sending.
+- **Working:** Currently sending.
+- **Paused**
+- **Failed**
 - **Archived:** Finished and removed from the active list.
 
 ## What's Next?

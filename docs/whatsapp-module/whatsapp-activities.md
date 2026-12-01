@@ -27,8 +27,8 @@ The screen covers both channels. Use the **All / WhatsApp / SMS** filter to show
 - **Contact:** Who the message went to. Rows with no contact record show the number alone.
 - **Message:** The message body as sent.
 - **Source:** The campaign it came from, or `n/a` for a one-to-one message.
-- **Type:** `Campaign` for campaign sends, or `Custom SMS` for a message sent by hand or by an automation.
-- **Status:** `Sent` or `Failed`.
+- **Type:** `Campaign` for campaign sends, `Automation` for messages an automation sent, `Custom SMS` for a message sent by hand, or `Incoming` for a contact's reply.
+- **Status:** `Pending`, `Sent`, `Delivered`, `Failed`, `Cancelled`, or `Received` (a contact's reply). On WhatsApp through Meta Cloud API, delivery receipts also set `Read`.
 - **Channel:** `WhatsApp` or `SMS`.
 
 ## Retrying a Failed Message

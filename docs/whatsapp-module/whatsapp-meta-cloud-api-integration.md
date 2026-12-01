@@ -111,7 +111,7 @@ To create one:
 
 In WordPress, go to **FluentCRM → Settings → Messaging**.
 
-1. Turn on **Enable Message Module**.
+1. Turn on **Enable Messaging Module**.
 2. Open the **WhatsApp** tab and turn on **Enable WhatsApp Module**.
 3. Set **Choose your WhatsApp provider** to **Meta Cloud API (WhatsApp Business)**.
 4. Paste each credential into its matching field:

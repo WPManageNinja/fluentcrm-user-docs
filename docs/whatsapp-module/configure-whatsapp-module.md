@@ -16,10 +16,11 @@ Setup is three things: switch on the module, connect a provider, and hand that p
 
 ## Step 1: Enable the Message Module
 
-Go to **FluentCRM → Settings → Messaging** and turn on **Enable Message Module**.
+Go to **FluentCRM → Settings → Messaging** and turn on **Enable Messaging Module**.
 
 WhatsApp lives inside FluentCRM's shared messaging module, alongside SMS — so this master switch comes first. Nothing WhatsApp-specific appears until it's on.
 
+<!-- TODO(screenshots): enable-message-module-1.webp is outdated: the switch label now reads "Enable Messaging Module"; retake. Update later. -->
 ![FluentCRM Settings Messaging page with the Enable Message Module toggle](/whatsapp-module/configure-whatsapp-module/enable-message-module-1.webp)
 
 >[!Note]

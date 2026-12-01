@@ -70,6 +70,8 @@ Click **Create Template** to build one and submit it for review.
 
 Insert placeholders with the `{x}` toolbar button. They're numbered — <code v-pre>{{1}}</code>, <code v-pre>{{2}}</code>, and so on — and you map each one to real contact data when you build the campaign.
 
+Once the body has variables, a **Variable example values** section appears. Every variable needs an example value (for example `John`), because Meta's reviewers see these in place of your variables, and a submission without an example for every variable is rejected. The real value for each contact is mapped when you build a campaign.
+
 Write your body so the variables read naturally in a sentence. Meta reviews templates by eye, and one that's mostly placeholders tends to get rejected.
 
 ### Buttons
@@ -78,7 +80,7 @@ Add up to three buttons. Click **+ Add Button**, then pick a type:
 
 - **Quick reply:** Sends a preset reply back to you when tapped.
 - **Visit website:** Opens a URL you provide.
-- **Call phone:** Dials a number you provide.
+- **Call Phone Number:** Dials a number you provide.
 
 While a template has no buttons yet, a second shortcut appears — **+ Add Unsubscribe Button**. It drops in a "Stop messages" quick reply so contacts can opt out in one tap.
 
