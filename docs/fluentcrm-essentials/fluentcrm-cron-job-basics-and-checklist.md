@@ -19,12 +19,24 @@ FluentCRM processes scheduled tasks every minute — just like any other email m
 
 Go to **Settings** from the top navigation bar. Then, from the left sidebar, open the **System Admin Tools** section. Click on **Cron Job Monitor** to see the current status of FluentCRM cron jobs.
 
-##### **Recommended (We recommend) Intervals for Cron Job Status should be as below**:
+The screen has three parts:
 
--   **Scheduled Email Sending**: This should be between 1 second to 60 seconds (1 Minute).
--   **Scheduled Email Processing**: This should be between 1 minute to 5 minutes.
--   **Scheduled Automation Tasks**: This should be between 1 minute to 60 minutes (1 hour).
+-   **REST API Status**: shows the result of **GET**, **POST**, **PUT** and **DELETE** test requests.
+-   **Server Memory Limit**, **Current Usage** and **Max Execution Time**: your server's PHP limits, which matter for large sends.
+-   One row per scheduled task. Each row shows **Next Run:** as **In …** (time until the task runs) or **Overdue by …** when the task is late, and a **Run Manually** button that runs the task immediately.
 
+##### **How often each task should run**
+
+-   **Scheduled Email Sending Tasks**: every minute (60 seconds).
+-   **Scheduled Email Processing**: every 5 minutes.
+-   **Scheduled Automation Tasks**: every hour.
+
+A healthy row shows a **Next Run:** time within these intervals. If a row shows **Overdue by …**, WordPress cron is not firing often enough. Replace it with a real cron job as described below.
+
+>[!Note]
+> The monitor shows **Server-side cron is not enabled. We recommend enabling it.** whenever `DISABLE_WP_CRON` is not set to `true` in `wp-config.php`. A cron service that does not use that constant (for example xCloud-Cron) can still run your tasks every minute and show this message.
+
+<!-- TODO(screenshots): Settings-Tools_Cron-Job-Status-scaled.webp is outdated: it shows the old Rest API Status / CRON Job Status headings, the SMS Setting menu and no Audit Log or Database Health items under System Admin Tools. Retake the current Cron Job Monitor. Update later. -->
 ![settings tools cron job status](/fluentcrm-essentials/fluentcrm-cron-job-basics-and-checklist/Settings-Tools_Cron-Job-Status-scaled.webp)
 
 ## Replace the Default WordPress Cron System
@@ -72,4 +84,4 @@ Now set up a cron job that triggers WordPress every minute. Follow the guide tha
 -   [Cron Job: FluentCRM Cron with EasyCron](/fluentcrm-cron-with-easycron)
 
 >[!Tip]
-> After setting up your cron, come back to **Settings → System Admin Tools → Cron Job Monitor** and confirm the intervals match the [recommended values](#fluentcrm-cron-job-status) above. That's the fastest way to verify everything is running.
+> After setting up your cron, come back to **Settings → System Admin Tools → Cron Job Monitor** and confirm that no row shows **Overdue by …** and that **Next Run:** counts down within the [intervals above](#fluentcrm-cron-job-status). That's the fastest way to verify everything is running.

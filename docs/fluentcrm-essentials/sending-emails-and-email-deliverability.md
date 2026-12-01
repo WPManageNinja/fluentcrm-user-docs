@@ -53,7 +53,7 @@ FluentCRM generates and schedules emails from various points, including **Campai
 
 * **Send the emails right now**: Emails begin processing immediately upon campaign confirmation.
 * **Schedule the emails**: Set a specific future date and time for delivery.
-* **Schedule within a date-time range**: Distribute your email processing randomly within a specified window to avoid sudden spikes in sending volume.
+* **Schedule emails within a specified date-time range**: Distribute your email processing randomly within a specified window to avoid sudden spikes in sending volume. The date-time range picker is disabled unless FluentCRM Pro is active, and the screen shows "To use this feature, you need FluentCRM Pro."
 
 You can monitor live progress via the **Email Processing** screen, which displays the percentage of completion, total recipients, and scheduled count.
 
@@ -72,7 +72,7 @@ Beyond standard campaigns, FluentCRM offers sophisticated timing controls within
 
 * **Wait X Days/Hours**: Within an **Automation Funnel**, you can insert a "Wait" block between actions. For example, you can set a funnel to wait **1 day** after a user joins a list before sending a follow-up offer.
 * **Community Triggers**: Launch automations based on specific member actions like **Joined in a Space**, **Lesson Completed**, or **User Level Upgraded**.
-* **Targeted Actions**: Automatically manage memberships by adding users to spaces, enrolling them in courses, or awarding badges as they progress through your funnel.
+* **Targeted Actions**: Automatically manage memberships by adding users to spaces, enrolling them in courses, or awarding badges as they progress through your funnel. These actions and the **User Level Upgraded** trigger require **FluentCommunity Pro**.
 
 ![crm automation wait](/fluentcrm-essentials/sending-emails-and-email-deliverability/crm-automation-wait.webp)
 

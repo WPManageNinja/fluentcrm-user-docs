@@ -30,7 +30,10 @@ That's all — xCloud now triggers your site's scheduled tasks every minute at t
 
 ## Verify It's Working
 
-Give it a couple of minutes, then open **Settings → System Admin Tools → Cron Job Monitor** in FluentCRM and confirm the intervals match the [recommended values](/fluentcrm-cron-job-basics-and-checklist/#fluentcrm-cron-job-status).
+Give it a couple of minutes, then open **Settings → System Admin Tools → Cron Job Monitor** in FluentCRM and confirm no row shows **Overdue by …** and **Next Run:** stays within the [recommended intervals](/fluentcrm-cron-job-basics-and-checklist/#fluentcrm-cron-job-status).
+
+>[!Note]
+> Because you don't set `DISABLE_WP_CRON` with xCloud-Cron, the monitor can still show **Server-side cron is not enabled. We recommend enabling it.** Check the **Next Run:** times instead; that message alone doesn't mean your cron is broken.
 
 ## What's Next?
 

@@ -90,7 +90,7 @@ Each `*` in `* * * * *` is a time field: minute, hour, day-of-month, month, and 
 
 Wait a couple of minutes, then confirm cron is firing:
 
-- **In FluentCRM:** go to **Settings → System Admin Tools → Cron Job Monitor** and check that the intervals match the [recommended values](/fluentcrm-cron-job-basics-and-checklist/#fluentcrm-cron-job-status).
+- **In FluentCRM:** go to **Settings → System Admin Tools → Cron Job Monitor** and check that no row shows **Overdue by …** and that **Next Run:** stays within the [recommended intervals](/fluentcrm-cron-job-basics-and-checklist/#fluentcrm-cron-job-status).
 - **From the command line (WP-CLI):** list the scheduled events and their next run times:
 
 ```bash
