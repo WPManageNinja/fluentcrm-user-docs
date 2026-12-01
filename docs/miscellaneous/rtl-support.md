@@ -29,7 +29,7 @@ Internally, FluentCRM checks `is_rtl()` and loads `admin_rtl.css` on top of the 
 
 ## Tips & known limitations
 
--   **Email content itself is not flipped.** RTL only restyles the admin UI you use to author emails. The email message is laid out using WordPress's standard email rendering, which respects the recipient's mail client. If you author in an RTL language and want to keep the rendered email RTL, set `dir="rtl"` on the outermost block or use a Pattern that already includes that attribute.
+-   **Emails follow the site direction.** When your site is RTL, FluentCRM's email templates add `dir="rtl"` to the email wrapper and load RTL email styles, so you don't need to set the direction yourself. Check a test email in your mail client, as clients render RTL differently.
 -   **Custom theme overrides** that target FluentCRM's admin CSS can leak left-aligned spacing back in. If a panel still looks mis-aligned, check whether your theme is enqueueing CSS on the admin side.
 -   **Dark Mode** works alongside RTL – see [Dark Mode](/dark-mode).
 

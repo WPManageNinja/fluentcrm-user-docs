@@ -7,17 +7,18 @@ order: 0
 
 # Dark Mode
 
-FluentCRM v3 ships with a system-wide **Dark Mode** so you can work in low-light environments without straining your eyes. The preference is stored per WordPress user, which means each member of your team can pick the theme they prefer.
+FluentCRM v3 ships with a system-wide **Dark Mode** so you can work in low-light environments without straining your eyes. The preference is stored in your browser, which means each member of your team can pick the theme they prefer.
 
 ## Toggle Dark Mode
 
-1. From any FluentCRM screen, click the **theme toggle** icon (sun/moon) in the top-right header next to your profile menu.
-2. The interface switches immediately – no save button, no page reload.
-3. Click the icon again to switch back to **Light Mode**.
+1. From any FluentCRM screen, click the theme icon (sun/moon) in the top-right header.
+2. Choose **Light**, **Dark**, or **System** from the dropdown. **System** follows your operating system's light or dark setting.
+3. The interface switches immediately – no save button, no page reload.
+4. To switch back, open the dropdown again and choose **Light**.
 
 ## How the preference is stored
 
-Your choice is stored against your WordPress user (so it survives logout and applies on every device you use to log in to the same site). It does **not** affect the WordPress admin colour scheme outside FluentCRM, and it does not affect what other team members see.
+Your choice is saved in your browser's local storage, so it applies per browser rather than per WordPress user or device. If you log in from another browser or device, set the theme there again. It does **not** affect the WordPress admin colour scheme outside FluentCRM, and it does not affect what other team members see.
 
 ## Compatibility
 

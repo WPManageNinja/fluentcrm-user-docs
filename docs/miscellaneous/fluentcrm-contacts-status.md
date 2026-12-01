@@ -39,16 +39,16 @@ This is a critical status for e-commerce sites (like WooCommerce) or membership 
 ## 5. Bounced
 
 * **What it means:** You tried to send this person an email, but their email server rejected it.
-* **Why it happens:** This occurs if the email address doesn't exist anymore (a fake address or a deleted account), their inbox is completely full, or their server is temporarily down. High bounce rates hurt your sender reputation, so FluentCRM stops sending to these addresses.
+* **Why it happens:** This occurs when the address doesn't exist anymore (a fake address or a deleted account). Temporary problems, such as a full inbox or a server that is briefly down, count as soft bounces instead. A contact becomes **Bounced** only after the soft-bounce limit is reached (5 by default). High bounce rates hurt your sender reputation, so FluentCRM stops sending to these addresses.
 
 ## 6. Complained
 
-* **What it means:** This is a severe status. It means the user actively reported your email to their service provider (or network owner) as a violation.
+* **What it means:** This is a severe status. It means the user reported your email as spam to their mailbox provider, and your email service passed that complaint back to FluentCRM. This is the status FluentCRM sets automatically for spam reports.
 * **Why it matters:** Complaints are highly damaging to your sender reputation. To avoid this, always ensure your lists are clean, you have explicit permission to email them, and your content provides value.
 
 ## 7. Spammed
 
-* **What it means:** The contact explicitly clicked the "Mark as Spam" or "Junk" button in their email client (like Gmail or Outlook) when reading your email.
-* **What happens:** FluentCRM flags them immediately to protect your domain reputation. You should not attempt to send marketing emails to these contacts again.
+* **What it means:** A status you can assign yourself, for example to flag an address as spam. FluentCRM doesn't set it automatically: spam reports from your email service set **Complained** instead.
+* **What happens:** Treat these contacts like complained ones and don't send marketing emails to them again.
 
 ![Contact Status](/miscellaneous/fluentcrm-contacts-status/status.webp)

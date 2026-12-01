@@ -50,11 +50,11 @@ Click the **Three-dot Icon**, then scroll down to find **FluentCRM Data**. Then 
 
 To get pre-filled data from **FluentCRM**, you need to use the smartcode with a small modification. **Fluent Forms** will automatically prefill with the **FluentCRM Contact** data available on your website. But remember, you will only get the pre-filled data **if you are logged in** and your **FluentCRM contact profile contains the data**.
 
-For example, if you want to fetch the **email** from your **FluentCRM Contact's profile** into the **Fluent Forms Email field**, first, add the smartcode `{fluentcrm.data}` in the field. Now, modify the smartcode by adding the field name like this: `{fluentcrm.email}`. 
+For example, if you want to fetch the **email** from your **FluentCRM Contact's profile** into the **Fluent Forms Email field**, first, add the **FluentCRM Data** smartcode in the field. It inserts `{fluentcrm.CONTACT_DATA_KEY}`. Replace `CONTACT_DATA_KEY` with the field name, like this: `{fluentcrm.email}`. 
 
 Once done, the **email field** will be pre-filled with data from FluentCRM. You can check out more **FluentCRM smartcodes** in this [article](/merge-codes-smart-codes-usage).
 
-If you want to pre-fill **Custom Fields** data from FluentCRM, first add the **desired field** to your form. Then, use the shortcode {fluentcrm.data} and modify it with the specific **Custom Field slug**. To learn more about **Custom Field slug**, check out this [documentation](/global-custom-contact-fields).
+If you want to pre-fill **Custom Fields** data from FluentCRM, first add the **desired field** to your form. Then, insert the **FluentCRM Data** smartcode and replace `CONTACT_DATA_KEY` with the specific **Custom Field slug**. To learn more about **Custom Field slug**, check out this [documentation](/global-custom-contact-fields).
 
 ![email field 06](/miscellaneous/auto-fill-fluent-forms-fields-with-fluentcrm-data/email-field-06-scaled.webp)
 

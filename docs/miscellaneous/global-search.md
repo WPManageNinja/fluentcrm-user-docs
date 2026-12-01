@@ -13,22 +13,25 @@ This article shows you how to open Global Search, what it can find, and how to m
 
 ## Open Global Search
 
-There are two ways to launch Global Search:
+From any FluentCRM screen, click the magnifying-glass icon in the top header, or press the keyboard shortcut **`/` (forward slash)** to open the panel without leaving the keyboard.
 
-1.  **WordPress admin bar:** Click the **FluentCRM Search** icon in the WordPress admin bar at the top of any admin page. The search panel slides in from the right.
-2.  **Inside FluentCRM:** From any FluentCRM screen, click the magnifying-glass icon in the top header, or press the keyboard shortcut **`/` (forward slash)** to open the panel without leaving the keyboard.
+>[!Note]
+> The **Search contacts** item in the WordPress admin bar is a separate, contacts-only search. It opens its own dropdown, not the Global Search panel.
 
 ## What Global Search can find
 
-Type at least two characters and FluentCRM will search across multiple scopes simultaneously. The result panel groups matches by type:
+Start typing and FluentCRM searches across several areas at once after a short pause. The result panel groups matches by type:
 
--   **Subscribers** – Contacts matched by email, first/last name, full name, or phone.
--   **Campaigns** – Email campaigns matched by title or internal label.
--   **Automations** – Automation funnels matched by title or internal label.
--   **Companies** – Companies matched by name or domain.
--   **Subscriber Notes** – Notes attached to any contact.
+-   **Contacts** – Matched by email, first/last name, full name, or phone.
+-   **Emails** – Email campaigns matched by title.
+-   **Automations** – Automation funnels matched by title.
+-   **Companies** – Companies matched by name. This appears only when the Company module is on.
 
-Each result row shows the entity title, a short subtitle (e.g. status for subscribers, send date for campaigns), and clicking it takes you straight to the matching detail page.
+**Notes** (notes attached to any contact) are searched only when you select the **Notes** scope. They don't appear in the default results.
+
+Each contact row shows the contact's name, email, and a **Contact** label. Campaign and automation rows show the title, the status in brackets, and a type label. Click a row to open the matching detail page.
+
+Each type returns up to 100 results.
 
 > **Note:** Global Search respects the same access controls as the rest of FluentCRM. CRM Managers will only see results inside the modules they have permission to access.
 
@@ -37,14 +40,13 @@ Each result row shows the entity title, a short subtitle (e.g. status for subscr
 If your CRM contains thousands of contacts and dozens of campaigns, you can scope a search to a single area:
 
 1.  Open Global Search.
-2.  Click one of the scope chips at the top of the panel: **All**, **Subscribers**, **Campaigns**, **Automations**, **Companies**, or **Notes**.
+2.  Under **Searching for**, click one of the scope chips: **Contacts**, **Emails**, **Automations**, **Notes**, or **Companies** (when the Company module is on). You can also type `/` in the search box to pick a scope from the **Filter by** list.
 3.  Type your query – only results from the selected scope will be shown.
 
-The default scope is **All**, which returns up to a handful of matches per type and is usually the fastest way to navigate.
+With no scope selected, the search covers contacts, emails, automations, and companies, and is usually the fastest way to navigate.
 
 ## Tips for everyday use
 
 -   **Find a contact instantly:** Press **`/`**, type the first three letters of their email, hit **Enter**.
 -   **Reuse a campaign as a starting point:** Search by campaign title, open it, then click **Duplicate**.
 -   **Audit a contact's notes:** Use the **Notes** scope to find a phrase you remember writing.
--   **Locate companies by domain:** Search by `acme.com` instead of *Acme Inc.* if multiple companies share a name.

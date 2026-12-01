@@ -31,6 +31,8 @@ FluentCRM uses specific background (POST) requests for long-running tasks. Ensur
 * `fluentcrm-post-campaigns-emails-processing`
 * `fluentcrm_callback_for_background`
 * `fluentcrm-post-campaigns-send-now`
+* `fluentcrm-post-automation-processing`
+* `fluentcrm-post-multi-thread-send-now` (used only when the experimental multi-threaded email sending option is on)
 
 ---
 

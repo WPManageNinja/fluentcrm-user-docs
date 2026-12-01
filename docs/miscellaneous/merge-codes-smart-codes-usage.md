@@ -156,7 +156,7 @@ Displays any standard WordPress user property (e.g., `user_login`).
 {{user.password_reset_direct_link}}
 ```
 
-Displays a direct link for the user to reset their WordPress password.
+Displays a direct link for the user to reset their WordPress password. FluentCRM prints the fallback value instead of a link when the linked WordPress user is an administrator, or when the contact's email differs from that user's email.
 
 ### Data Transformers (Formatting Rules)
 
@@ -213,10 +213,18 @@ Attaches a word before the value. If the name is John, it prints "Hello John".
 - **concat_last**
 
 ```text
-{{contact.first_name||concat_last|**,**}}
+{{contact.first_name||concat_last|,}}
 ```
 
-Adds a character after the value. Great for adding a comma only if the name exists (e.g., "John,").
+Adds the text from the fourth segment directly after the value, exactly as you type it. Great for adding a comma only if the name exists: <code v-pre>{{contact.first_name||concat_last|,}}</code> prints "John,". Typing `**,**` prints the asterisks too.
+
+- **show_if**
+
+```text
+{{contact.first_name||show_if|Hi there}}
+```
+
+Prints the text from the fourth segment in place of the value when the value exists. If the value is empty, nothing prints.
 
 - **urlencode**
 
