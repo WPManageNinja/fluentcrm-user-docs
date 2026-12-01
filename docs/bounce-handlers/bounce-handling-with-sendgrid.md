@@ -9,7 +9,7 @@ order: 0
 
 If you use [SendGrid](https://sendgrid.com/) email service, then use this documentation to set up Bounce handling with FluentCRM.
 
-First copy the Webhook URL at **FluentCRM -> Settings -> Email Service** and Select **SendGrid** from the dropdown and copy the **webhook URL**.
+First copy the Webhook URL at **FluentCRM > Settings > Email Settings > Email Service** and Select **SendGrid** from the dropdown and copy the **webhook URL**.
 
 ![Select Sendgrid](/bounce-handlers/bounce-handling-with-sendgrid/select-sendgrid.webp)
 
@@ -32,6 +32,9 @@ If you set up these two webhook correctly, so whenever an email mark as a compla
 
 ### Viewing Bounced Contacts
 
-If you want to view bounced contacts, go to **FluentCRM → Contacts**. Then enable the **Advanced Filter** option. Click **Add Property → Contact Segment → Status**, and select **Bounce**.
+To view bounced contacts, go to **FluentCRM > Contacts**, click the **Filters** icon, choose **Status**, and tick **Bounced**.
 
+With FluentCRM Pro, you can also turn on **Advanced Filter**, click **Add Property > Contact Segment > Status**, and select **Bounced**.
+
+<!-- TODO(screenshots): bounce-filter.webp is outdated: it shows the Pro Advanced Filter with the old Bounce label. Retake the Filters > Status > Bounced view. Update later. -->
 ![view bounced contacts in fluentcrm](/bounce-handlers/bounce-handling-with-sendgrid/bounce-filter.webp)

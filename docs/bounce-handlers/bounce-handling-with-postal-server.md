@@ -11,7 +11,7 @@ Postal Server is an open source that is ready to run your server. Managing bounc
 
 ## Setup Bounce Handling
 
-First, go to your FluentCRM dashboard, navigate to the **Settings** tab, and click the **Email Service** from the left sidebar. 
+First, go to your FluentCRM dashboard, navigate to the **Settings** tab, and open **Email Settings** in the left sidebar and click **Email Service**. 
 
 Now Select your email service provider **Postal Server** from the drop-down menu. Next, copy the Postal Server Bounce Handler **Webhook URL** for later use.
 
@@ -32,6 +32,9 @@ Now click on the **Save Webhook** to save your webhook settings. 
 
 ## Viewing Bounced Contacts
 
-If you want to view bounced contacts, go to **FluentCRM → Contacts**. Then enable the **Advanced Filter** option. Click **Add Property → Contact Segment → Status**, and select **Bounce**.
+To view bounced contacts, go to **FluentCRM > Contacts**, click the **Filters** icon, choose **Status**, and tick **Bounced**.
 
+With FluentCRM Pro, you can also turn on **Advanced Filter**, click **Add Property > Contact Segment > Status**, and select **Bounced**.
+
+<!-- TODO(screenshots): bounce-filter.webp is outdated: it shows the Pro Advanced Filter with the old Bounce label. Retake the Filters > Status > Bounced view. Update later. -->
 ![bounce handling with sendgrid fluentcrm](/bounce-handlers/bounce-handling-with-postal-server/bounce-filter.webp)

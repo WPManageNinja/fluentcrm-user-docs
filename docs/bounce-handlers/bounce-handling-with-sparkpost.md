@@ -9,7 +9,7 @@ order: 0
 
 If you use [SparkPost](https://sparkpost.com) email service then use this documentation to set up Bounce handling with FluentCRM.
 
-First copy the Webhook URL at **FluentCRM -> Settings -> Email Service** and Select **SparkPost** from the dropdown and copy the **webhook URL**.
+First copy the Webhook URL at **FluentCRM > Settings > Email Settings > Email Service** and Select **SparkPost** from the dropdown and copy the **webhook URL**.
 
 ![Select SparkPost](/bounce-handlers/bounce-handling-with-sparkpost/select-sparkpost.webp)
 
@@ -21,15 +21,19 @@ Then use the following data to setup the webhook
 
 -   **Webhook Name** -> Anything you want
 -   **Target URL**: Paste the Webhook Url copied from FluentCRM
--   **Events:** Select Individual Events and then check only **Link Unsubscribe**, **Bouce** and **Spam Complaint**
+-   **Events:** Select Individual Events and then check only **Link Unsubscribe**, **Bounce** and **Spam Complaint**
 -   **Authentication:** None
 
 ![Setup webhook](/bounce-handlers/bounce-handling-with-sparkpost/Screenshot-2021-07-20-at-1.18.37-PM-1024x786.webp)
 
 Then Click "Create Webhook" button
 
-If you set up these two webhook correctly, so whenever an email mark as a complaint or Detected as a bounced, Then FluentCRM will change the contact status accordingly.
+If you set up the webhook correctly, FluentCRM changes the contact status when an email is reported as a complaint or bounces.
+
+Only hard bounces mark a contact **Bounced** right away. FluentCRM counts other bounces as soft bounces (see [Bounce Handling Overview](/bounce-handling-overview)). It also handles the **Out of Band** and **List Unsubscribe** events if you select them.
 
 ### Viewing Bounced Contacts
 
-If you want to view bounced contacts, go to **FluentCRM → Contacts**. Then enable the **Advanced Filter** option. Click **Add Property → Contact Segment → Status**, and select **Bounce**.
+To view bounced contacts, go to **FluentCRM > Contacts**, click the **Filters** icon, choose **Status**, and tick **Bounced**.
+
+With FluentCRM Pro, you can also turn on **Advanced Filter**, click **Add Property > Contact Segment > Status**, and select **Bounced**.
