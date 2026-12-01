@@ -9,6 +9,9 @@ order: 0
 
 Zapier is a powerful automation tool that connects FluentCRM with thousands of other platforms. This integration allows you to automate repetitive tasks by moving data seamlessly between your CRM and external apps.
 
+>[!Note]
+> Creating incoming webhooks and the **Outgoing Webhook** automation action require **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 With Zapier and FluentCRM, you can:
 
  * **Import Data:** Automatically bring contacts from other tools into FluentCRM.
@@ -28,7 +31,7 @@ Go to your FluentCRM Dashboard, navigate to **Settings**, and select **Incoming 
 
 ![fluentcrm incoming webhooks](/integrations/zapier-integration-with-fluentcrm/incoming-webhook-1.webp)
 
-Here, a popup will appear. Now, choose a **Webhook Type** from the dropdown. Add a **Name** and **Status** to your webhook. You can also add a **List** and **Tag**. Set those and hit the **Create** button.
+Here, a popup will appear. Now, choose a **Webhook Type** from the dropdown. Add a **Name** and **Status** to your webhook. You can also add a **Default List** and **Default Tags**. Set those and hit the **Create Webhook** button.
 
 ![creating an incoming webhook in fluentcrm](/integrations/zapier-integration-with-fluentcrm/create-webhook-2.webp)
 
@@ -145,7 +148,7 @@ As we mentioned, you can only send contacts and data if you have an existing aut
  * **Data Send Method**: Post Method  
  * **Remote URL**: The URL you’ve copied before.  
  * **Request Format**: Send as JSON Format
- * **Request Body:** you can choose to load the **Full subscriber's data.** If you don’t want all your data transferred, select **Custom data**.  
+ * **Request Body:** you can choose to load the **Full Contact Data (Raw)**. If you don’t want all your data transferred, select **Custom data**.  
  * **Request Header**: No Header
 
 You can send additional data with the Request Header since it’s an optional field; we will skip this for now. To finish off, click on the **Save settings** button.
