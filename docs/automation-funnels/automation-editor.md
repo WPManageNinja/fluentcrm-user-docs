@@ -27,11 +27,14 @@ Then click on the **Continue** button.
 
 ![create from scratch option](/automation-funnels/automation-editor/automation-funnel-2.webp)
 
-Now a pop-up will come up from where you have to give a **Title** to your Automation in the **Internal Label** field for easy referencing later. But, if you leave it blank, the title will be automatically set based on your chosen trigger.
+Clicking **Continue** creates the automation and opens the editor with the trigger settings on the right. Give your automation a title in the **Automation Name** field so you can find it later. If you leave it blank, FluentCRM names it after the trigger and the creation date, for example `Contact Added to List (Created at 2026-12-01)`.
 
-> Apart from the triggers shown below, FluentCRM also comes with lots of other triggers. To see the full list of triggers, [click here](/introduction-to-fluentcrm-automation/#triggers).
+> Apart from the triggers shown below, FluentCRM also comes with lots of other triggers. To see the full list of triggers, [click here](/introduction-to-fluentcrm-automation).
 
-For example, I’ve selected the **List Applied** trigger under the **CRM** option. As a result, this automation funnel will trigger when the selected list will be applied to any of the **FluentCRM Contacts.**
+For example, I’ve selected the **Contact Added to List** trigger under the **CRM** option. As a result, this automation funnel will trigger when the selected list is applied to any of the **FluentCRM Contacts.**
+
+>[!Note]
+> The **Contact Added to List** trigger requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) In FluentCRM Free it appears locked in the trigger list.
 
 ![choose trigger for automation](/automation-funnels/automation-editor/automation-funnel-3.webp)
 
@@ -74,7 +77,7 @@ For example, when this automation runs, the contacts that are listed in the **St
 To learn how you can edit your existing Automations anytime, follow the steps with the screenshots below –
 
 First, go to the **Automations** section from the **FluentCRM Navbar**, select the automation you want to edit, and click on its **Title.**  
-For example, here, I’ve selected the **List Applied** automation for customization.
+For example, here, I’ve selected the **Contact Added to List** automation for customization.
 
 >[!Tip]
 > To rename an automation, change its title directly. Renaming works the same way for campaigns and email sequences.
@@ -89,11 +92,11 @@ Once you click the **Title** of your desired automation it will take you to the 
 
 1.  **Settings Icon**: Click on this icon if you want to change the trigger for this automation. Once you change, please reconfigure the trigger settings.
 
-2.  **Stats Checkbox**: Check this box if you want to see all the **Statistics** of your automation funnel.
+2.  **Stats Checkbox**: Check this box to show per-step statistics on the blocks in the editor. The full report opens from the **Reports** button.
 
-3.  **Status Toggle**: Enable this option, to **Publish** and run your automation. Otherwise, your automation will be saved as a **Draft** only.
+3.  **Status Toggle**: Switch it to **Published** to run your automation. Otherwise, your automation will be saved as a **Draft** only.
 
-4.  **View Reports**: By clicking this button, you can check the overall **Reports** of the Automations. To learn more detailed reporting details please visit [Automation Reports](/automation-reports).
+4.  **Reports**: By clicking this button, you can check the overall **Reports** of the Automations. To learn more detailed reporting details please visit [Automation Reports](/automation-reports).
 
 5.  **Guideline Resource**: This button will open a sidebar on the right-hand side with the documentation to guide you through the basics of FluentCRM Automation Actions.
 

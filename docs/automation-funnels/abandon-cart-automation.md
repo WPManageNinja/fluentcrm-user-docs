@@ -9,6 +9,9 @@ order: 0
 
 With FluentCRM, you can automate abandoned cart recovery for **WooCommerce**, segment your customers by adding tags and lists, and run email campaigns to bring shoppers back. This article walks you through building the recovery automation for WooCommerce.
 
+>[!Note]
+> WooCommerce abandoned-cart tracking and its **Cart Abandoned - WooCommerce** trigger require **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) The FluentCart version of this automation works in FluentCRM Free, see [FluentCart Abandon Cart Automation](/fluentcart-abandon-cart-automation).
+
 ## When a cart counts as abandoned
 
 FluentCRM starts tracking a cart on the **checkout page**, not when a product is added to the cart. A cart record needs an email address to attach to, so it's created as soon as the billing email is available:
@@ -16,7 +19,7 @@ FluentCRM starts tracking a cart on the **checkout page**, not when a product is
 - **Logged-in customers**: WooCommerce prefills the billing email, so the cart is captured when the checkout page loads.
 - **Guests**: the cart is captured once they type their email into the billing email field.
 
-From that point the **Cart Abandoned Cut-off Time** countdown starts. If the customer doesn't complete the order within that window, a background task (which runs every five minutes) marks the cart as abandoned, matches it to your highest-priority Cart Abandoned automation, and starts the funnel. In practice, expect the automation to start up to five minutes after the cut-off time has passed.
+From that point the **Abandoned Cart Cut-off Time** countdown starts. If the customer doesn't complete the order within that window, a background task (which runs every five minutes) marks the cart as abandoned, matches it to your highest-priority Cart Abandoned automation, and starts the funnel. In practice, expect the automation to start up to five minutes after the cut-off time has passed.
 
 >[!Note]
 > Adding a product to the cart and leaving without opening checkout is not tracked. Nudge shoppers toward checkout with a clear cart-page call to action if you want more carts captured.
@@ -41,13 +44,13 @@ Go to your FluentCRM and select **[Automation](/introduction-to-fluentcrm-automa
 
 ![automation funnels fluentcrm abandon 1](/automation-funnels/abandon-cart-automation/Automation-Funnels-FluentCRM-Abandon-1-scaled.webp)
 
-Here, FluentCRM provides several free automation funnel templates, including a built-in automation funnel template specifically for **Abandoned Cart**. You can choose this template or create new from scratch to design your own.
+Here, FluentCRM provides several automation funnel templates, including a built-in automation funnel template specifically for **Abandoned Cart**. You can choose this template or create new from scratch to design your own.
 
-First, give your automation funnel a name, then select **WooCommerce** from the sidebar in the popup. Next, choose the **Cart Abandoned** Trigger and click the **Continue** button.
+In the **Create an Automation** window, select **WooCommerce** from the sidebar, choose the **Cart Abandoned - WooCommerce** trigger and click **Continue**. FluentCRM creates the automation and opens the editor with the trigger settings.
 
 ![automation funnels fluentcrm abandon](/automation-funnels/abandon-cart-automation/Automation-Funnels-FluentCRM-Abandon-2-scaled.webp)
 
-A side pop-up will appear from the right, displaying the settings for this automation funnel. Choose the priority for the abandoned cart automation if you have multiple automations. 
+In the trigger settings on the right, enter a name in the **Automation Name** field (if you leave it blank, FluentCRM names it after the trigger). Choose the priority for the abandoned cart automation if you have multiple automations. 
 
 >[!Note]
 >A higher priority means it will be matched earlier.
@@ -58,7 +61,7 @@ If you enable this then it ensures that the automation triggers and performs its
 
 You can enable the **Condition** for this automation. Click on the **Add Property** button to set the conditions. 
 
-Enabling **Skip this Automation if the Contact is Already in Active State** will prevent the automation from running multiple times for the same contact if they are already active within this automation.
+Enabling **Skip this automation if the contact is already active in it** will prevent the automation from running multiple times for the same contact if they are already active within this automation.
 
 If you enable **Only Run this Automation for Subscribed Contact** then it will run this automation for subscribed contacts. 
 

@@ -73,7 +73,7 @@ Select this option to send emails to the CRM Contacts within the Automation.
 
 Select this option to send emails to any custom email address within the Automation.
 
--   **Send To Email Address (If Custom)**: Here, enter the desired email address where you want to send this Email. 
+-   **Send To Email Addresses (If Custom)**: Enter the email address where you want to send this email. To send to several addresses, separate them with commas. 
 
 > To learn the use of the other setting options mentioned in the screenshot below, read this [**Section**](/automation-email-actions/#a-send-to-contact).
 
@@ -93,17 +93,17 @@ Once the email is sent successfully you will see a **Success Message** in the be
 
 Checking this option lets you **set** a **specific** **Date and Time** to send your email using the **Schedule Date and Time** field. 
 
-Also, check this “**Skip sending email if date is overdued”** option if you don’t want to send the email after the scheduled date has passed.
+Also, check **Skip sending the email if the date has passed** if you don't want to send the email after the scheduled date. Without it, an overdue email is sent immediately.
 
 ![Schedule this email to a specific date](/automation-funnels/automation-email-actions/Schedule-this-email-to-a-specific-date-8.webp)
 
-### F. Send Custom From Name and Email
+### F. Set Custom From Name and Email
 
-Checking this option lets you customize your form name and email.
+Checking this option lets you customize the sender name and email.
 
--   **From Name & Email**: Here, you can specify the sender name and email in the **From Name** and **From Email** fields respectively. Plus, you can **add different dynamic data** in the **From Name** by inserting [SmartCodes](/smartcodes-in-fluentcrm-email-editor) to make the email more personalized.
+-   **From Name & Email**: Specify the sender name and email in the **From Name** and **From Email** fields respectively. Plus, you can **add different dynamic data** in the **From Name** by inserting [SmartCodes](/smartcodes-in-fluentcrm-email-editor) to make the email more personalized.
 
--   **Reply To Name & Email**: With this option, you can specify the receiver name and email for users to reply to the notification, ensuring you receive their responses. Also here, you can use the [SmartCodes](/smartcodes-in-fluentcrm-email-editor) in the **Reply To Name** field. If you leave this field blank, the user reply will be sent to the Default Email you set for your site. 
+-   **Reply-to name & Reply-to email**: Specify the name and email address that receive replies, ensuring you receive responses. You can use [SmartCodes](/smartcodes-in-fluentcrm-email-editor) in the **Reply-to name** field. If you leave this field blank, the user reply will be sent to the Default Email you set for your site. 
 
 ![Set custom from name and email](/automation-funnels/automation-email-actions/Set-Custom-From-Name-and-Email-9.webp)
 
@@ -114,7 +114,7 @@ After selecting this **Action**, a tab will appear on the right-hand side with o
 
 #### Settings of the Set Sequence Emails action:
 
--   **Interval Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it to suit your needs.
+-   **Internal Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it to suit your needs.
 
 -   **Internal Description**: A **description** **of the action** will also be automatically added as a Subtitle. You can also change it to suit your needs.
 
@@ -127,14 +127,14 @@ You can also **Delete** the action by clicking the **Trash** **Icon** if needed.
 
 ![Set sequence emails action](/automation-funnels/automation-email-actions/Set-Sequence-Emails-action-10.webp)
 
-## 3\. Remove Sequences Emails
+## 3\. Cancel Sequence Emails
 
 This action lets you select from which sequences the contact will be removed within the automation.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action. 
 
-Here are the Settings of the Cancel Sequences Emails action:
+Here are the Settings of the Cancel Sequence Emails action (the settings panel is titled **Remove Email Sequences**):
 
--   **Select Email Sequence**: Select an **Email Sequence** from the dropdown list using the **Dropdown Arrow**. If you do not have any existing **Email Sequence** in your **FluentCRM**, read this [Documentation](/email-sequence) to create one.
+-   **Select Email Sequences**: Select one or more **Email Sequences** from the dropdown list using the **Dropdown Arrow**. If you do not have any existing **Email Sequence** in your **FluentCRM**, read this [Documentation](/email-sequence) to create one.
 
 > To learn the use of the First Two setting options mentioned in the screenshot below, read this [**Section**](/automation-email-actions/#here-are-the-settings-of-the-set-sequence-emails-action).
 

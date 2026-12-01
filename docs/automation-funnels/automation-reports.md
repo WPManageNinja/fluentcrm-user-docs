@@ -15,14 +15,19 @@ To view reports for an automation:
 
 1.  Navigate to the **[Automations](/automation-editor)** section from the **FluentCRM Navbar**.
 2.  Open your desired automation by clicking on its **Title**.
-3.  On the **Automation Editor** page, click the **Stats** toggle to enable the reporting overlay.
+3.  On the **Automation Editor** page, click the **Reports** button in the top right corner.
+
+You can also open the report from the row menu on the **Automations** list (**Reports**) or from the contact count in the **Stats** column.
+
+>[!Tip]
+> The **Stats** checkbox in the editor is separate from this report. It only adds per-step statistics to the blocks in the editor.
 
 ![Reports](/automation-funnels/automation-reports/report-2.webp)
 
 ## Summary Reporting
 
 >[!Note]
->To sync new funnel steps to contacts who have already completed the automation, click the **Re-apply New Steps** button in the top right corner.
+>To sync new funnel steps to contacts who have already completed the automation, click the **Re-apply New Steps** button in the top right corner. This action requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 The summary section offers three distinct views to analyze how contacts progress through your funnel.
 
@@ -34,11 +39,12 @@ This tab displays a visual summary of each automation step using a **Bar Diagram
 
 ### Step Report
 
-This tab provides a summary of each action block using **Circle Graphs**. Each card displays the percentage of contacts that reached that step, the total count, and the percentage change. It also highlights the **Overall Conversion Rate** for the entire funnel.
+This tab provides a summary of each action block using a horizontal **progress bar**. Each card shows the percentage of contacts that reached that step, the total count, and the percentage change. It also highlights the **Overall Conversion Rate** for the entire funnel.
 
+<!-- TODO(screenshots): step-report-4.webp is outdated: step cards now use horizontal progress bars, not circle graphs; tab is Email Analytics, and Canceled has one l. Update later. -->
 ![Step Reports](/automation-funnels/automation-reports/step-report-4.webp)
 
-### Emails Analytics
+### Email Analytics
 
 This tab focuses on the performance of email actions within your funnel. For each automated email (e.g., "Hello Customers"), you can view **Quick Stats** including:
     * **Sent**: Total number of emails delivered.
@@ -57,7 +63,7 @@ Located below the summary charts, this section provides a granular, contact-by-c
     * **All**: Every contact currently or previously in the funnel.
     * **Active**: Contacts currently moving through the steps.
     * **Completed**: Contacts who have finished all steps.
-    * **Cancelled**: Contacts whose automation was stopped manually or by a system rule.
+    * **Canceled**: Contacts whose automation was stopped manually or by a system rule.
     * **Pending**: Contacts waiting for a specific trigger or delay to expire.
 * **Step & Sequence Filters:** Use the dropdown menu (e.g., **All Sequences**) to filter reports by specific automated actions within the funnel.
 * **Search Box:** Use the search icon to find specific contacts by name or email address.
