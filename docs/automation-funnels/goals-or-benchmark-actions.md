@@ -21,7 +21,7 @@ First, go to the **Automation** section from the **FluentCRM Navbar**, and open 
 
 > To learn the process of creating a new automation funnel, read this [Documentation](/automation-editor).
 
-For example, I opened the **List Applied** automation funnel to explain all the **Goals/Benchmark** actions.
+For example, I opened the **Contact Added to List** automation funnel to explain all the **Goals/Benchmark** actions.
 
 ![Open desired automation or create new one](/automation-funnels/goals-or-benchmark-actions/Open-desired-Automation-or-Create-new-one-scaled-1.webp)
 
@@ -36,11 +36,14 @@ Now, a pop-up page will appear with all the **Goals / Benchmark Action** blocks 
 
 ### 1\. Order Received in WooCommerce
 
+>[!Note]
+> This goal requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 This action will run once a new order is placed as processing in WooCommerce. To have this option in your automation, you need to set up WooCommerce on your site before starting the process. After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
 #### Settings of the Order Received in WooCommerce action:
 
--   **Interval Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it according to your needs.
+-   **Internal Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it according to your needs.
 
 -   **Internal Description**: A **description** **of the action** will also be automatically added as a Subtitle. You can also change it according to your needs.
 
@@ -53,9 +56,9 @@ This action will run once a new order is placed as processing in WooCommerce. To
      2.  **Only for First Purchase**: Select this option to apply the benchmark for a first-time buyer. 
      3.  **From 2nd Purchase**: Choose this option for a returning buyer. This option applies to all purchases except the first one made by the contact for the specified product or product category.
 
--   **Benchmark Type**: Select whether the benchmark action is mandatory to run the tasks after the benchmark. If you select **Essential Point** the next tasks will run only if the benchmark action conditions are met. Otherwise, the next actions will not proceed. Selecting, **Optional Point** will run the later actions even if the benchmarking action conditions are not met.
+-   **Benchmark type**: Choose **[Optional point] Continue without waiting for this goal** to let contacts keep moving through the automation, or **[Required point] Wait for this goal before continuing to the next action** to hold contacts at this step until they meet the goal.
 
--   **Contact Entry in Goals**: If you check this option, any contact who meets the goal can directly enter this goal point sequence.
+-   **Contacts can enter the automation directly at this point. If enabled, any contact who meets this goal will enter here.** This checkbox has no separate field label. Check it so any contact who meets the goal can enter the automation at this point.
 
 Once you are done, click the **Save Settings** button to save all your changes. You can also **Delete** the action by clicking the **Trash** **Icon** if needed.
 
@@ -63,29 +66,32 @@ Once you are done, click the **Save Settings** button to save all your changes. 
 
 ### 2\. New Order Success in EDD
 
+>[!Note]
+> This goal requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 This automation funnel will start once a new order is placed as completed in EDD. To have this option in your automation, you need to set up Easy Digital Downloads on your site before starting the process.
 
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
 > The settings options of this **New Order Success in EDD** benchmark action work the same way as the **Order Received in WooCommerce** action. To learn how to use all the settings, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-order-received-in-woocommerce-action).
 
-### 3\. List Applied
+### 3\. Contact Added to List
 
 This automation funnel will start once the selected lists have been applied to a contact. After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
-#### Settings of the List Applied action:
+#### Settings of the Contact Added to List action:
 
--   **Interval Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it according to your needs.
+-   **Internal Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it according to your needs.
 
 -   **Internal Description**: A **description** **of the action** will also be automatically added as a Subtitle. You can also change it according to your needs.
 
 -   **Select Lists**: Select the **Lists (single or multiple)** using the dropdown arrow for which you want to trigger this automation funnel. If you do not have any existing Contact List in your FluentCRM, you can directly create one from here by clicking the **Plus** icon.
 
--   **Run When**: Select whether the contact needs to belong to one list or all of the lists you’ve selected.
+-   **Run When**: Choose **contact added to any of the selected lists** or **contact added to all of the selected lists**.
 
--   **Benchmark Type**: Select whether the benchmark action is mandatory to run the tasks after the benchmark. If you select **Essential Point** the next tasks will run only if the benchmark action conditions are met. Otherwise, the next actions will not proceed. Selecting, **Optional Point** will run the later actions even if the benchmarking action conditions are not met.
+-   **Benchmark type**: Choose **[Optional point] Continue without waiting for this goal** to let contacts keep moving through the automation, or **[Required point] Wait for this goal before continuing to the next action** to hold contacts at this step until they meet the goal.
 
--   **Contact Entry in Goals**: If you check this option, any contact who meets the goal can directly enter this goal point sequence.
+-   **Contacts can enter the automation directly at this point. If enabled, any contact who meets this goal will enter here.** This checkbox has no separate field label. Check it so any contact who meets the goal can enter the automation at this point.
 
 Once you are done, click the **Save Settings** button to save all your changes.  
 You can also **Delete** the action by clicking the **Trash** **Icon** if needed.
@@ -96,7 +102,7 @@ You can also **Delete** the action by clicking the **Trash** **Icon** if needed.
 
 This automation funnel will start once the selected lists have been removed from a contact. After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
-> The settings options of this **List Removed** benchmark action work the same way as the **List Applied** action. To learn how to use all the settings, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-list-applied-action).
+> The settings options of this **List Removed** benchmark action work the same way as the **Contact Added to List** action. To learn how to use all the settings, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
 
 ### 5\. Tag Applied
 
@@ -106,7 +112,7 @@ Here are the Settings of the Tag Applied action:
 
 -   **Select Tags**: Select the **Tags (single or multiple)** using the dropdown arrow for which you want to trigger this automation funnel. If you do not have any existing Tags in your FluentCRM, you can directly create one from here by clicking the **Plus** icon in the right corner of the field.
 
-> To learn the use of all the other settings mentioned in the screenshot below, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-list-applied-action).
+> To learn the use of all the other settings mentioned in the screenshot below, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
 
 Once you are done, click the **Save Settings** button to save all your changes.
 
@@ -117,7 +123,7 @@ Once you are done, click the **Save Settings** button to save all your changes.
 This automation funnel will start once the selected Tags have been removed from a contact.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
-> The settings options of this **Tag Removed** benchmark action work the same way as the **List Applied** action. To learn how to use all the settings, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-list-applied-action).
+> The settings options of this **Tag Removed** benchmark action work the same way as the **Contact Added to List** action. To learn how to use all the settings, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
 
 ### 7\. Link Click
 
@@ -131,7 +137,7 @@ Here are the Settings of the Link Click action:
 
 -   **Redirect To**: Place the destination URL where you want the user to be redirected after clicking the link.
 
->  To learn the use of all the other settings mentioned in the screenshot below, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-list-applied-action).
+>  To learn the use of all the other settings mentioned in the screenshot below, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
 
 Once you are done, click the **Save Settings** button to save all your changes.
 
@@ -139,14 +145,35 @@ Once you are done, click the **Save Settings** button to save all your changes.
 
 ### 8\. Email Sequence Completed
 
+>[!Note]
+> This goal requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 This automation funnel will run once a selected email sequence is completed for a contact. After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
 Here are the Settings of the Email Sequence Completed action:
 
 -   **Select Email Sequences**: Select the [Email Sequence](/email-sequence) (Single or Multiple) from the dropdown that needs to be completed to trigger this benchmark action.
 
-> To learn the use of all the settings mentioned in the screenshot below, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-list-applied-action).
+> To learn the use of all the settings mentioned in the screenshot below, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
 
 Once you are done, click the **Save Settings** button to save all your changes.
 
 ![Email sequence completed](/automation-funnels/goals-or-benchmark-actions/Email-Sequence-Completed-8.webp)
+
+### 9\. Order Paid (Payment/Subscription) in FluentCart
+
+This goal runs when a new order is paid in FluentCart. It works with FluentCRM Free. Choose **Target Products** or **Or Target Product Categories** (leave both blank to run for any purchase). **Benchmark type** and the contact-entry checkbox work as described in [Contact Added to List](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
+
+### 10\. Order Received in SureCart
+
+>[!Note]
+> This goal requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
+This goal runs when a new SureCart order is placed with the Processing status. Select **Target Products** (leave blank for any product). The other settings work as described in [Contact Added to List](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
+
+### 11\. [EDD] Recurring Subscription Active
+
+>[!Note]
+> This goal requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
+This goal runs when an Easy Digital Downloads recurring subscription becomes active. Select **Target Products** (leave blank for any product). The other settings work as described in [Contact Added to List](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).

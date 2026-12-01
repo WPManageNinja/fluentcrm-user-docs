@@ -26,29 +26,35 @@ A JSON file containing your automation will instantly download to your device!
 
 ## How to Import an Automation
 
-Importing is just as easy. FluentCRM provides a handy setup wizard to make sure all your tags, lists, and emails are mapped correctly to your current site.
+>[!Note]
+> Exporting works in FluentCRM Free. Importing requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) Without Pro, the import page shows an upgrade card instead of the upload box.
+
+After you upload a file, FluentCRM walks you through each step of the automation so you can check it before it goes live.
 
 ### Step 1: Upload Your File
 1. Go to the **Automations** dashboard.
-2. Look at the top right corner of the screen and click the **More Action** button here you will get the **Import** click on it.
+2. Look at the top right corner of the screen, open the **More actions** dropdown and click **Import**.
 
 ![Import Automation](/automation-funnels/how-to-import-export-automation-funnels-with-fluentcrm/automation-export-import-1.webp)
 
-3. A pop-up window will appear. You can either drag and drop your saved JSON file into the box or click **Click to Upload** to select it from your computer.
+3. The **Import Automation** page opens (breadcrumb **Automations > Import Automation**). Drag and drop your saved JSON file onto the **Upload JSON File** area, or click **Browse File** to select it from your computer.
 
+<!-- TODO(screenshots): automation-export-import-2.webp is outdated: the upload box is now a full page (Import Automation), not a pop-up. Retake. Update later. -->
 ![Import Automation](/automation-funnels/how-to-import-export-automation-funnels-with-fluentcrm/automation-export-import-2.webp)
 
-### Step 2: Follow the Setup Wizard
+### Step 2: Review the Imported Automation
 
-Once you upload the file, FluentCRM will guide you through a quick 3-step wizard to organize your imported funnel:
+Once the file uploads, FluentCRM shows the settings in sequence:
 
-* **Step 1 - Information:** Here, you can rename your funnel (Internal Name) and add a quick description (System Label) so you easily recognize it later. Click **Next**.
-* **Step 2 - Map Data:** This is a crucial step! FluentCRM will ask you to match the data from the imported file to your current website. For example, you can set the default Subscription Status or map an imported Email Sequence to an existing sequence on your site. Click **Next**.
-* **Step 3 - Setup Actions:** FluentCRM will show you a summary of the custom emails or specific actions included in this funnel. Review them, and then click the blue **Complete Import** button.
+* **Trigger settings:** Rename the automation in the **Automation Name** field and review the trigger options. Click **Next**.
+* **Each action or goal:** FluentCRM shows one screen per step. Review the settings and the **Internal Label**, then click **Next (n of N)**. Use **Go Back** if you made a mistake.
+* **Last step:** Click **Complete Import**.
 
-> **Note:** If you make a mistake during the setup, you can always click the **Go Back** button at the bottom!
-
+<!-- TODO(screenshots): automation-export-import-3.webp is outdated: the Information / Map Data / Setup Actions wizard no longer exists. Retake. Update later. -->
 ![Import Automation](/automation-funnels/how-to-import-export-automation-funnels-with-fluentcrm/automation-export-import-3.webp)
+
+>[!Note]
+> FluentCRM refuses the import with "The trigger defined in the JSON file is not available on your site." (or a similar message for an action) when the plugin or feature the trigger or action depends on is missing on your site. Install or activate it and try again.
 
 ## You're Done! (Next Steps)
 
