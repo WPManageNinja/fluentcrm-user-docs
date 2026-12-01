@@ -19,7 +19,7 @@ To create a new one, click the **+ Add Pattern** button in the top-right corner.
 
 ![Patterns list and Add Pattern button](/email-campaign/email-patterns/patterns-1.webp)
 
-> **Note:** Email Patterns are part of the FluentCRM core (free) plugin. Anyone with the **fcrm_manage_email_templates** capability can create or edit patterns.
+> **Note:** Email Patterns are part of the FluentCRM core (free) plugin. Creating or editing patterns needs the **fcrm_manage_emails** capability, viewing them needs **fcrm_read_emails**, and deleting needs **fcrm_manage_email_delete**.
 
 ## Creating a new pattern
 
@@ -29,9 +29,9 @@ Here you can configure:
 
 - **Pattern Name:** Internal title for the pattern.
 - **Category:** Select an existing category or create a new one.
-- **Synced Pattern:**  
-  - If enabled, edits to the pattern can stay linked.  
-  - If disabled, patterns are inserted as a copy and emails keep their own independent version.
+- **Synced Pattern:** On by default.  
+  - If enabled, the pattern is inserted as a linked reference. **Changes here update all emails using this pattern.**  
+  - If disabled, the pattern is inserted as a copy and emails keep their own independent version.
 
 Then build the content in the editor canvas using blocks such as Paragraph, Heading, List, Table, Image, and more.
 
@@ -55,7 +55,7 @@ These options are useful when you want a cleaner writing view or need quick acce
 
 After saving, your pattern becomes available in the email editing experience and can be inserted into campaigns where pattern blocks are supported.
 
-> **Tip:** Patterns are full Gutenberg blocks – once inserted, you can edit any text, swap images, or change colours just like a regular block. Edits to an inserted pattern do **not** modify the original pattern in your library.
+> **Tip:** An unsynced pattern is inserted as regular blocks, so you can edit any text, swap images, or change colours without touching the original. A synced pattern is inserted as a linked block: edit the pattern itself to update every email that uses it, or click **Detach** in the block toolbar to turn it into regular blocks you can edit for that email only.
 
 ## Updating or deleting a pattern
 

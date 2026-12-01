@@ -9,6 +9,9 @@ order: 0
 
 An email sequence is a series of automated emails sent to specific contacts when they opt in, purchase a product, or perform other specific activities. 
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. Without it, the **Email Sequences** screen shows a promo. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 In FluentCRM, these sequences allow you to nurture your audience through structured, sequential communication—such as a course welcome series or an onboarding flow triggered directly within your automation funnels.
 
 https://www.youtube.com/watch?v=6nYOK2UzoVk&t
@@ -36,7 +39,7 @@ Click **+ Add an Email** to create the first message in your series.
 For each email, you will need to configure the following:
 
  * **Email Subject:** Choose a compelling subject line to encourage high open rates.
- * **Email Pre-Header:** Provide short summary text that appears after the subject line in the recipient's inbox.
+ * **Preview text:** Provide short summary text that appears after the subject line in the recipient's inbox.
 
 ![crm sequence compose email](/email-campaign/email-sequence/compose-email-4.webp)
  * **Compose Content:** You can write your content from scratch or **Import Email Templates** you have previously created. If you want to learn more about Compose Email, read this [Documentation](/compose-email-in-fluentcrm).
@@ -51,7 +54,7 @@ For each email, you will need to configure the following:
 
 Scheduling is the most critical part of an email sequence, ensuring messages reach subscribers at the right time without overwhelming them.
 
- * **Delay:** This is mandatory for sequential emails. You can set delays in Minutes, Days, Weeks, or Months. For example, a 1-day delay means the email is sent 24 hours after the trigger event.
+ * **Delay:** This is mandatory for sequential emails. You can set delays in **Minutes**, **Hours**, **Days**, **Weeks**, or **Months**. For example, a 1-day delay means the email is sent 24 hours after the trigger event.
  * **Time Range:** Specify a window (e.g., 9:00 AM – 11:00 AM) to ensure emails land in inboxes when people are most likely to check them.
  * **Specific Days:** You can restrict delivery to certain days of the week. If a sequence is triggered on a day you've unchecked (like a Saturday), the email will wait and deliver on the next available allowed day (e.g., Monday).
 
@@ -69,7 +72,7 @@ Once your sequence is built, the dashboard provides a high-level overview of per
 
 ![crm email sequence send test email](/email-campaign/email-sequence/send-test-email-8.webp)
 
-Once the email is sent successfully you will see a **Success Message** saying the **Test** email is sent successfully in the top right corner.
+Once the email is sent, a success notice appears in the top right corner: **Test email sent to [address]. Smartcodes may not be replaced in the test email.**
 
 ## Sequence Emails
 
@@ -96,15 +99,15 @@ If you turned on anonymous tracking, opens and clicks show as event totals only,
 
 ![crm sequence custom mail from](/email-campaign/email-sequence/set-custom-setting-10.webp)
 
- * **View Subscribers:** Click **View Subscribers** to see all contacts currently in the sequence. From here, you can see their status (Active or Completed), their start date, and when their next email is scheduled. You can also manually Add or Remove subscribers.
+ * **View Subscribers:** Click **View contacts** to see all contacts currently in the sequence. From here, you can see their status (**Active**, **Completed**, **Canceled**, or **Paused**), their start date, and when their next email is scheduled. You can also manually add or remove contacts.
 
  1.  **Name**: The name of the contact that is in this Email Sequence.
  2.  **Email:** The email address for the contact.
- 3.  **Status:** The status is either active or completed for the sequence.
+ 3.  **Status:** The status for the sequence: **Active**, **Completed**, **Canceled**, or **Paused**.
  4.  **Started at:** When the Sequence started for this contact.
  5.  **Next Email:** The schedule of the next email in from the sequence.
 
-You can add more contacts to the Sequence by clicking on the **Add Subscribers** button. You can also select one or more contacts from the list and then **Remove them From the Sequence.**
+You can add more contacts to the Sequence by clicking the **Add Contacts** button, then **Add to This Sequence**. You can also select one or more contacts from the list and then **Remove them From the Sequence.**
 
 ![crm sequence subscribers](/email-campaign/email-sequence/subscribers-11.webp)
 

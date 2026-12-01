@@ -21,9 +21,9 @@ FluentCRM offers several ways to compose and send emails depending on your marke
 
 Campaigns are bulk marketing messages sent to a large group of contacts at once.
 
- * **Gutenberg-native editor:** v3 uses the WordPress block editor as the default email composer, with **Device Preview**, the WordPress media library, [reusable Email Patterns](/email-patterns), and [AI Writing](/ai-model-setup) built in.
- * **Switch Editor any time:** Prefer drag-and-drop? The **Visual Builder** is one click away. Coding from scratch? Use **Raw HTML**. There's also the **Classic Editor** if that's how you prefer to work.
- * **Scheduling:** Send campaigns immediately, schedule them for a specific date and time, or queue them for a sending time-window. More about campaigns is discussed in [**Email Campaigns**](/setting-up-campaign).
+ * **Gutenberg-native editor:** v3 uses the WordPress block editor as the default email composer, with email preview (desktop, tablet, and mobile), the WordPress media library, [reusable Email Patterns](/email-patterns), and [AI Writing](/ai-model-setup) built in.
+ * **Switch Editor any time:** Prefer drag-and-drop? The **Visual Builder** (requires **FluentCRM Pro**) is one click away. Coding from scratch? Use **Raw HTML**. There's also the **Classic Editor** if that's how you prefer to work.
+ * **Scheduling:** Send campaigns immediately, schedule them for a specific date and time, or queue them for a sending time-window (a **FluentCRM Pro** option). More about campaigns is discussed in [**Email Campaigns**](/setting-up-campaign).
 
  * **Revenue badges:** The campaigns list shows a revenue badge for campaigns that generated revenue. Revenue figures in reports refresh automatically.
  * **Easy renaming:** You can rename campaigns, automations, and email sequences without opening the full editor.
@@ -34,6 +34,9 @@ Campaigns are bulk marketing messages sent to a large group of contacts at once.
 
 Sequences are a series of "drip" emails sent automatically over a period of time (e.g., a 7-day welcome series).
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
  * **Smart Delays:** You can set a specific Delay (in days or hours) between each email in the sequence.
  * **Time Windows:** Use the Sending Time Range to ensure emails only arrive during business hours, or enable Specific Days Only to avoid sending on weekends. More about sequences are discussed in [**Email Sequence**](/email-sequence).
 
@@ -42,6 +45,9 @@ Sequences are a series of "drip" emails sent automatically over a period of time
 ### 3. Recurring Campaigns
 
 If you send regular updates, like a "Weekly Post Update," Recurring Campaigns automate this process.
+
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
  * **Dynamic Scheduling:** Set your emails to go out Daily, Weekly, or Monthly.
  * **Automatic Dispatch:** You can enable the system to send emails automatically at your scheduled time or keep them as drafts for a final manual review before they go out.
@@ -70,7 +76,7 @@ When configuring this action, you will see the following options:
 
  * **Internal Label & Description:** These are for your own organization. They help you identify the specific purpose of this email within your automation workflow.
  * **Send Email to:** You can choose to send the email directly to the **Contact** who triggered the automation, or specify a **Custom Email Address** (useful for internal notifications to your team).
- * **Email Subject & Pre-Header:** Just like a regular campaign, you can set a catchy subject line and a preview "hook" text. Use the **SmartCodes** icon {} to personalize the subject line with the contact's details.
+ * **Email Subject & Preview text:** Just like a regular campaign, you can set a catchy subject line and a preview "hook" text. Use the **SmartCodes** icon {} to personalize the subject line with the contact's details.
  * **Content Editor:** Use the block-based editor to write your message. You can add images, buttons, and text blocks to make the email engaging.
 
 Once you have finished your design, click the **Save Settings** button to add this automated email to your funnel.

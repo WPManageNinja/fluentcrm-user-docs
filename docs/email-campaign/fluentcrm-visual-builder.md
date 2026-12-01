@@ -9,6 +9,9 @@ order: 0
 
 The **Visual Builder** is a powerful drag-and-drop email template designer. It allows you to create professionally designed, personalized content without needing any technical knowledge of HTML or complex frameworks.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 ## Access the Visual Builder
 
 In **FluentCRM**, the **Visual Builder** is integrated across all primary email communication features. You can access it from the following locations:
@@ -45,7 +48,7 @@ The **Blocks** section is the primary toolkit for your design, featuring **drag-
 
 Column helps to ensure the design has consistent spacing, proper alignment, and appropriate visual grading. If you need a column for your visual email template just click on the **column** section and drag it to your email body. 
 
- * **Display Condition:** You can target specific segments by choosing to show columns only to contacts with certain **Tags** or **Lists**.
+ * **Display Condition:** You can target specific segments by choosing **Show if in selected tags** or **Show if not in selected tags** and picking the tags. Display conditions work on tags only.
  * **Column & Row Properties:** Customize background colors, borders, and padding for individual sections.
  * **Responsive Design:** Use the **Hide on Desktop** or **Hide on Mobile** toggles to ensure your email looks perfect on every device.
 
@@ -56,7 +59,7 @@ Column helps to ensure the design has consistent spacing, proper alignment, and 
 
 Add a clear hierarchy to your content with the **Heading** block.
 
- * **Display Condition:** The display condition gives you the freedom to choose who can see your specific contents in this column. You can set conditions according to your tags and list for the mail.
+ * **Display Condition:** The display condition gives you the freedom to choose who can see your specific contents in this column. Choose **Show if in selected tags** or **Show if not in selected tags**, then pick the tags.
 
 ![fluentcrm vb headings gif](/email-campaign/fluentcrm-visual-builder/FluentCRM-VB-Headings-GIF.gif)
 
@@ -90,7 +93,7 @@ If you want to enable **Hide on the desktop** the image will be only shown on re
 
 If you need an action button on your visual email body select the button from the option and place it in your email.
 
- * **Display Condition:** Set the condition for your segmentation. 
+ * **Display Condition:** Set the condition for your segmentation by tag (**Show if in selected tags** or **Show if not in selected tags**). 
  * **Smart Buttons:** If you want a **Smart suggestion** for your button just type your text and the AI will give you some suggestions for your button.
  * **Action:** This option is for the action of your button. You can link any website URL, send emails, and call phone numbers with this button. Just set the action and customize the fields as required.
 
@@ -141,7 +144,7 @@ The Menu block allows you to add a navigation bar to your email.
 
 The Table Block allows you to organize information into structured rows and columns within your email body.
 
- * **Display Condition:** Set specific rules for who sees this table (e.g., segmenting by user tags or behavior).
+ * **Display Condition:** Set specific rules for who sees this table (by tag: **Show if in selected tags** or **Show if not in selected tags**).
  * **Active Cell:** Click on any individual cell within the builder to edit its specific properties, such as background color or text alignment.
 
 **Layout:**

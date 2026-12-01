@@ -17,8 +17,8 @@ When you start a new template, you will see several key fields to help organize 
 
  * **Template Title:** This is an internal name used as an identifier so you can easily find the template later.
  * **Email Subject:** The primary line your recipients will see in their inbox. You can use the SmartCode icon {} to personalize this for each contact.
- * **Email Pre-Header:** A short summary that appears next to the subject line in most email apps. It’s a great way to provide extra context and boost open rates.
- * **Email Body:** Use the [block editor](/compose-email-in-fluentcrm) or [visual builder](/fluentcrm-visual-builder) to compose your content. You can add text, images, and buttons to create a professional look.
+ * **Preview text:** A short summary that appears next to the subject line in most email apps. It’s a great way to provide extra context and boost open rates.
+ * **Email Body:** Use the [block editor](/compose-email-in-fluentcrm) or the [visual builder](/fluentcrm-visual-builder) (requires **FluentCRM Pro**) to compose your content. You can add text, images, and buttons to create a professional look.
 
 ![crm email compose template](/email-campaign/email-templates/email-template-1.webp)
 
@@ -29,7 +29,7 @@ Before using a template in a live campaign, it is important to see how it looks 
 
 Click the **Send a test email** button at the top right of the editor. A popup will appear. Type the custom email address where you want to receive the test. If you leave it blank, it will default to your current user email. After that, click **Send**.
 
-Once the email is sent successfully you will see a Success Message saying the Test email is sent successfully. on the top right corner.
+Once the email is sent, a success notice appears in the top right corner: **Test email sent to [address]. Smartcodes may not be replaced in the test email.**
 
 ![crm email template send test email](/email-campaign/email-templates/crm_email_template_send_test_email-2.webp)
 
@@ -48,5 +48,5 @@ If you have a pre-designed email template from another source, you can import it
 
 Now, Click the **Eye icon** to preview the design, then Save and send a test email to verify the layout.
 
-That’s it! Your template is now ready to be selected from the "Template" dropdown whenever you compose a new campaign or automation email.
+That’s it! Your template is now ready to use. When you compose a campaign or automation email, open the editor's three-dot menu and choose **Browse Templates**. In the **Select Template** dialog, switch between **My Templates** and **CRM Templates**, then click **Use template** on the row you want. Importing a ready-made design from **CRM Templates** requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
