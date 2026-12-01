@@ -34,7 +34,7 @@ Now, let's head over to your WordPress dashboard to start the migration.
 
 ![Covertkit](/migrating-from-other-platforms/migrating-into-fluentcrm-from-convertkit/kit-3.webp)
 
-3.  Select the **Kit (formerly ConvertKit)** logo and click **Next (Connect)**.
+3.  Select the **Kit (formerly ConvertKit)** logo and click **Next: Connect**.
 
 ![Covertkit](/migrating-from-other-platforms/migrating-into-fluentcrm-from-convertkit/kit-4.webp)
 
@@ -44,7 +44,7 @@ Now, paste the keys you copied from Kit to bridge the connection.
 
 1.  Paste your **API Key** into the first box.
 2.  Paste your **API Secret** into the second box.
-3.  Click **Continue [Map Data]**. FluentCRM will now pull in all your Kit tags and information.
+3.  Click **Continue to Map Data**. FluentCRM will now pull in all your Kit tags and information.
 
 ![Covertkit](/migrating-from-other-platforms/migrating-into-fluentcrm-from-convertkit/kit-5.webp)
 
@@ -57,7 +57,7 @@ This is where you tell FluentCRM how to organize your Kit information.
 * **Automatic Sync:** FluentCRM will automatically map your contacts' Email Addresses and First Names for you.
 * **Assigned List (Optional):** You can pick a specific Assigned List (like "VIP Customers") to give to every contact being imported during this session to keep your move organized.
 
-When you are ready, click **Continue [Review and Import]**.
+When you are ready, click **Continue to Review and Import**.
 
 ![Covertkit](/migrating-from-other-platforms/migrating-into-fluentcrm-from-convertkit/kit-6.webp)
 

@@ -46,7 +46,7 @@ With your Mailchimp key copied, head over to your WordPress dashboard.
 
 ![Mailchimp](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailchimp/mail-5.webp)
 
-4.  Choose the **Mailchimp** option from the list of software providers and click **Next (Connect)**.
+4.  Choose the **Mailchimp** option from the list of software providers and click **Next: Connect**.
 
 ![Mailchimp](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailchimp/mail-6.webp)
 
@@ -55,7 +55,7 @@ With your Mailchimp key copied, head over to your WordPress dashboard.
 Now, you'll paste the key you generated in Step 1 to bridge the two systems.
 
 1.  Paste your copied **Mailchimp API Key** into the provided field.
-2.  Click **Continue [Map Data]**. FluentCRM will connect to Mailchimp and pull in your list information.
+2.  Click **Continue to Map Data**. FluentCRM will connect to Mailchimp and pull in your list information.
 
 ![Mailchimp](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailchimp/mail-7.webp)
 
@@ -64,14 +64,14 @@ Now, you'll paste the key you generated in Step 1 to bridge the two systems.
 This step tells FluentCRM how to structure the information coming from Mailchimp.
 
 * **Select List:** Choose the specific Mailchimp list (Audience) you want to import.
-* **Mapping Tags:** You will see a list of your existing Mailchimp tags. You can map them to existing FluentCRM tags, or simply check the "Automatically map tags from Mailchimp in FluentCRM" or "AUTO CREATE TAG? SELECT ALL" toggles to have the system recreate them for you automatically.
-* **Mapping Fields:** Match your custom Drip fields (like `User_ID`) to your FluentCRM custom fields. If there is a field you don't need anymore, just toggle the **Skip** switch next to it. *(Note: Email Address and First Name are mapped automatically for you).*
-* **Global Assignments (Optional):** You can pick a specific Assigned List or a Default Tag ID to apply to every single contact being imported. This is a great way to tag everyone with a label like "Migrated from Drip" to keep things organized.
+* **Mapping Tags:** You will see a list of your existing Mailchimp tags. You can map them to existing FluentCRM tags, or simply check **Automatically map tags from MailChimp to tags in FluentCRM** or the "AUTO CREATE TAG? SELECT ALL" toggle to have the system recreate them for you automatically.
+* **Mapping Fields:** Match your Mailchimp audience's merge fields to your FluentCRM custom fields. FluentCRM pre-maps **First Name**, **Last Name** (including the `FNAME` merge field), and the first address field. If there is a field you don't need anymore, just toggle the **Skip** switch next to it. *(Note: Email Address and First Name are mapped automatically for you).*
+* **Global Assignments (Optional):** Pick an **Assigned List in FluentCRM (optional)** to add every imported contact to one list. **Default Tag (optional)** applies a tag only to contacts that have no mapped tags in MailChimp, so you can label them, for example "Migrated from Mailchimp".
 
-> **Tip:** We recommend checking the box labeled *"Import only active subscribers from Drip"*. This ensures you only bring over engaged users and leaves bounced or unsubscribed contacts behind!
+> **Tip:** We recommend checking the box labeled *"Import only active subscribers from MailChimp"*. This ensures you only bring over engaged users and leaves bounced or unsubscribed contacts behind!
 
 
-Once your lists and tags are configured, click **Continue [Review and Import]**.
+Once your lists and tags are configured, click **Continue to Review and Import**.
 
 ![Mailchimp](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailchimp/mail-8.webp)
 

@@ -14,8 +14,8 @@ Switching to FluentCRM from another email marketing platform is straightforward.
 Each platform-specific guide walks you through migrating:
 
 - **Contacts** — names, email addresses, and any custom field data available via the source platform's API
-- **Lists / Audiences** — mapped to FluentCRM Lists
-- **Tags** — transferred as FluentCRM Tags
+- **Lists / Audiences** — ActiveCampaign lists map to FluentCRM Lists, and Mailchimp imports the single audience you select. ConvertKit, Drip, and MailerLite import no lists, but you can assign one FluentCRM list to every imported contact
+- **Tags** — transferred as FluentCRM Tags for ConvertKit, Drip, Mailchimp, and MailerLite (MailerLite groups arrive as tags)
 
 Automation sequences, email templates, and campaign history from your old platform cannot be imported, but FluentCRM's automation builder lets you recreate your workflows from scratch with full flexibility.
 
@@ -26,7 +26,7 @@ Select the guide for the platform you are migrating from:
 | Platform | What you need |
 |----------|--------------|
 | [Migrating from ActiveCampaign](/migrating-into-fluentcrm-from-activecampaign) | ActiveCampaign API URL + API Key |
-| [Migrating from ConvertKit](/migrating-into-fluentcrm-from-convertkit) | ConvertKit API Key |
+| [Migrating from ConvertKit](/migrating-into-fluentcrm-from-convertkit) | ConvertKit API Key + API Secret |
 | [Migrating from Drip](/migrating-into-fluentcrm-from-drip) | Drip API Token + Account ID |
 | [Migrating from Mailchimp](/migrating-into-fluentcrm-from-mailchimp) | Mailchimp API Key |
 | [Migrating from MailerLite](/migrating-into-fluentcrm-from-mailerlite) | MailerLite API Key |

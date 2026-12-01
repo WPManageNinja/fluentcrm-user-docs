@@ -38,7 +38,7 @@ Now, let's head over to your WordPress dashboard to start the migration.
 
 ![Drip](/migrating-from-other-platforms/migrating-into-fluentcrm-from-drip/drip-4.webp)
 
-3.  Click on the **Drip** logo from the list of available marketing software and hit **Next (Connect)**.
+3.  Click on the **Drip** logo from the list of available marketing software and hit **Next: Connect**.
 
 ![Drip](/migrating-from-other-platforms/migrating-into-fluentcrm-from-drip/drip-5.webp)
 
@@ -48,7 +48,7 @@ It's time to bridge the connection using the credentials you just copied from Dr
 
 1.  Paste your **API Token** into the first box.
 2.  Paste your **Account ID** into the second box.
-3.  Click **Continue [Map Data]**. FluentCRM will now securely connect and pull in your Drip data.
+3.  Click **Continue to Map Data**. FluentCRM will now securely connect and pull in your Drip data.
 
 ![Drip](/migrating-from-other-platforms/migrating-into-fluentcrm-from-drip/drip-6.webp)
 
@@ -58,11 +58,11 @@ This is where you tell FluentCRM how to correctly organize the information comin
 
 * **Mapping Tags:** You will see a list of your Drip tags. You can select an existing FluentCRM tag to match it with, or simply toggle the **Auto Create Tag?** switch to have the system recreate them for you.
 * **Mapping Fields:** Match your custom Drip fields (like `User_ID`) to your FluentCRM custom fields. If there is a field you don't need anymore, just toggle the **Skip** switch next to it. *(Note: Email Address and First Name are mapped automatically for you).*
-* **Global Assignments (Optional):** You can pick a specific Assigned List or a Default Tag ID to apply to every single contact being imported. This is a great way to tag everyone with a label like "Migrated from Drip" to keep things organized.
+* **Global Assignments (Optional):** Pick an **Assigned List in FluentCRM (optional)** to add every imported contact to one list. **Default Tag (optional)** applies a tag only to contacts that have no mapped tags in Drip, so you can label them, for example "Migrated from Drip".
 
 > **💡 Tip:** We recommend checking the box labeled *"Import only active subscribers from Drip"*. This ensures you only bring over engaged users and leaves bounced or unsubscribed contacts behind!
 
-When you are ready, click **Continue [Review and Import]**.
+When you are ready, click **Continue to Review and Import**.
 
 ![Drip](/migrating-from-other-platforms/migrating-into-fluentcrm-from-drip/drip-7.webp)
 

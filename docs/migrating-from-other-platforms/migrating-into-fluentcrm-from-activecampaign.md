@@ -34,11 +34,11 @@ Once you have your keys, head over to your WordPress dashboard to start the impo
 
 ![Active Campaign](/migrating-from-other-platforms/migrating-into-fluentcrm-from-activecampaign/active-camp-3.webp)
 
-3.  Choose **ActiveCampaign** from the list of available services and click **Next (Connect)**.
+3.  Choose **ActiveCampaign** from the list of available services and click **Next: Connect**.
 
 ![Active Campaign](/migrating-from-other-platforms/migrating-into-fluentcrm-from-activecampaign/active-camp-4.webp)
 
-4.  Paste your **API Access URL** and **API Access Key** into the designated fields.
+4.  Paste your **API Access URL** and **API Access Key** into the designated fields, then click **Continue to Map Data**.
 
 ![Active Campaign](/migrating-from-other-platforms/migrating-into-fluentcrm-from-activecampaign/active-camp-5.webp)
 
@@ -48,11 +48,11 @@ Now, you need to tell FluentCRM how to organize the data it is pulling from Acti
 
 * **Map Lists:** Select which ActiveCampaign lists you want to bring over. You can toggle the **Auto Create List?** switch to have FluentCRM automatically recreate your list structure.
 * **Map Contact Fields:** Match your ActiveCampaign fields (like "Preferred Language") to your FluentCRM custom fields. If there is data you no longer need, you can simply choose to **Skip** that field.
-* **Default Tags & Lists:** You have the option to apply a specific list or tag to every contact being imported to keep your migration organized.
+* **Default Tags & Lists:** Use **Assigned List in FluentCRM (optional)** to add every imported contact to one list. **Default Tag (optional)** applies a tag only to contacts that have no mapped tags in ActiveCampaign.
 
 > **💡 Tip:** We recommend checking the box *"Import only active subscribers from ActiveCampaign"*. This ensures you only bring over engaged users and keeps your email deliverability healthy.
 
-Now click on the **Continue** button. 
+When your mapping is ready, click **Continue to Review and Import**.
 
 ![Active Campaign](/migrating-from-other-platforms/migrating-into-fluentcrm-from-activecampaign/active-camp-6.webp)
 
@@ -60,7 +60,7 @@ Now click on the **Continue** button.
 
 The final step is to verify your selections before the data transfer begins.
 
-1.  Click **Continue [Review and Import]**.
+1.  Click **Continue to Review and Import**.
 2.  A summary will show exactly how many lists and contacts are about to be moved.
 3.  Click **Confirm Import**.
 4.  Once the progress bar reaches 100%, you will see a success message confirming the migration is complete.
