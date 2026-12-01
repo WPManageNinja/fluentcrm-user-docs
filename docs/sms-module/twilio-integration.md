@@ -9,6 +9,9 @@ order: 2
 
 Twilio is a leading cloud communication platform that empowers developers to create powerful customer engagement features. By integrating [**FluentCRM**](https://fluentcrm.com/) with **Twilio**, you can reliably send SMS campaigns and automated messages to your subscribers worldwide and, with v3, optionally receive inbound replies via Twilio's incoming webhook.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 Follow the steps below to connect your Twilio account to FluentCRM.
 
 
@@ -16,7 +19,7 @@ Follow the steps below to connect your Twilio account to FluentCRM.
 
 Before you begin, ensure you have enabled the **SMS Module** in your FluentCRM settings. 
 
-Go to **FluentCRM Pro** > **Settings** > **Messaging**, turn on **Enable Message Module**, then switch to the **SMS** tab and toggle **Enable SMS Module** to **ON**. See [Configure SMS Module](/configure-sms-module) if you haven't done this yet.
+Go to **FluentCRM Pro** > **Settings** > **Messaging**, turn on **Enable Messaging Module**, then switch to the **SMS** tab and toggle **Enable SMS Module** to **ON**. See [Configure SMS Module](/configure-sms-module) if you haven't done this yet.
 
 1.  Under **SMS Provider**, locate the **Choose your SMS provider** dropdown.
 2.  Click it and select **Twilio** from the available options.
@@ -36,7 +39,7 @@ To configure the integration, you need three key pieces of information from your
 
 #### Configuring FluentCRM Twilio Settings
 
-Now return to the **SMS Settings** page in FluentCRM to enter your credentials.
+Now return to the **SMS** tab under **FluentCRM → Settings → Messaging** to enter your credentials.
 
 1.  **Twilio Account SID:** Paste the **Account SID** you copied from your Twilio dashboard.
 2.  **Twilio Auth Token:** Paste the **Auth Token** into this field.
@@ -48,7 +51,9 @@ Now return to the **SMS Settings** page in FluentCRM to enter your credentials.
 Upon saving Twilio credentials, FluentCRM generates a unique **SMS Incoming Webhook URL** at the bottom of the SMS Settings page. Paste this URL into your Twilio messaging service so FluentCRM can:
 
 -   Capture inbound replies from contacts and store them on the contact's SMS timeline.
--   Trigger automation steps when a contact replies (e.g. apply a tag, fork an automation).
+-   Record a contact's **STOP** or **START** reply as an opt-out or opt-in for SMS.
+
+A reply doesn't start or advance an automation: no automation trigger or goal listens for incoming SMS.
 
 >[!Warning]
 > **Set up Twilio before FluentCRM 3.2.0? Update your webhook URL.** The older incoming-message URL, the one that contains `fc_s_webhook=twilio`, no longer works. Twilio now receives a "410 Gone" error from it, which you'll see in your Twilio error log, and replies stop reaching your Inbox. Go to **Settings → Messaging**, open the **SMS** tab, copy the URL under **SMS Incoming Webhook**, and paste it into your Twilio number's **A message comes in** field.

@@ -9,6 +9,9 @@ order: 5
 
 FluentCRM provides detailed reporting for SMS campaigns so you can track delivery performance, review recipient-level activity, and run post-campaign actions to keep your audience clean and engaged.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 ## Accessing campaign reports
 
 To open the report for any sent or archived SMS campaign:
@@ -46,13 +49,13 @@ Use the **Actions** tab to manage tags based on campaign result groups:
 
 - **Action type:** Choose **Add Tags** or **Remove Tags**.
 - **Tag selection:** Select one or more tags to apply.
-- **Filter subscribers:** Target by:
+- **Filter contacts:** Target by:
   - **All Recipients**
-  - **Subscribers with sent messages**
-  - **Subscribers with failed messages**
-  - **Subscribers with delivered messages**
+  - **Contacts with sent messages**
+  - **Contacts with failed messages**
+  - **Contacts with delivered messages**
 
-Then click **Add Tags to Subscribers** (or the remove action button) to execute.
+Then click **Add Tags to Contacts** (or the remove action button) to execute.
 
 ![Actions tab with tag and recipient filters](/sms-module/sms-report/actions-9-3.webp)
 

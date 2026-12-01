@@ -1,6 +1,6 @@
 ---
 title: "SMS Automation"
-description: "Learn how to create FluentCRM automation funnels and add the Send a SMS action to send automated SMS messages based on triggers and conditions."
+description: "Learn how to create FluentCRM automation funnels and add the Send an SMS action to send automated SMS messages based on triggers and conditions."
 slug: "sms-automation"
 category: "sms-module"
 order: 3
@@ -10,10 +10,13 @@ order: 3
 
 FluentCRM’s most powerful feature is its ability to run **Automated Actions** based on events that occur on your WordPress site. With these automations, FluentCRM can instantly respond to user activity, apply conditions, and take the right actions completely hands-off.
 
-In this guide, you’ll learn how to create new automations and how to integrate the **Send a SMS** action into your funnels. Using the **Automation Editor**, you can pick a trigger, add actions and conditions, and define exactly how your automation should flow from start to finish.
+In this guide, you’ll learn how to create new automations and how to integrate the **Send an SMS** action into your funnels. Using the **Automation Editor**, you can pick a trigger, add actions and conditions, and define exactly how your automation should flow from start to finish.
 
 >[!Note]
->Before adding the "**Send a SMS**" action, users must have an active SMS provider (like [Twilio](/twilio-integration) or Amazon End User Messaging) configured under **FluentCRM Settings > Messaging > SMS**, or the action will not function. See [Configure SMS Module](/configure-sms-module) for the full setup.
+>Before adding the "**Send an SMS**" action, users must have an active SMS provider (like [Twilio](/twilio-integration) or Amazon End User Messaging) configured under **FluentCRM Settings > Messaging > SMS**, or the action will not function. See [Configure SMS Module](/configure-sms-module) for the full setup.
+
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 ## Creating A New Automation Funnel
 
@@ -31,7 +34,7 @@ Now, give and **Automation Name** for easy referencing and click the **Save Sett
 
 ![Automation Name](/sms-module/sms-automation/automation-name-3.webp)
 
-## Adding the 'Send a SMS' Action to the Workflow
+## Adding the 'Send an SMS' Action to the Workflow
 
 Once your trigger is set, you can add the SMS action to your funnel:
 
@@ -39,15 +42,15 @@ In the Automation Editor, click the **Plus (+) Icon** situated on the path where
 
 ![Action Block](/sms-module/sms-automation/add-action-4.webp)
 
-Now, scroll down to the **SMS** section and select the **Send a SMS** action block.
+Now, scroll down to the **Messaging** section and select the **Send an SMS** action block.
 
-![Send a SMS](/sms-module/sms-automation/send-a-sms-5.webp)
+![Send an SMS](/sms-module/sms-automation/send-a-sms-5.webp)
 
 A configuration panel titled **"Create Custom SMS"** will appear on the right side. Fill in the following fields:
 
 * **Internal Label & Description**: Provide a name and short description for this specific step in your automation.
 * **Send SMS to**: Choose between two options:
-    * **Send To the contact**: Sends the message to the phone number stored in the contact's CRM profile.
+    * **Send to the contact**: Sends the message to the phone number stored in the contact's CRM profile.
     * **Send to Custom Number**: Allows you to enter a specific manual number or use a shortcode.
 * **SMS Body**: Enter the text of your message. You can use the **SmartCode** icon (brackets) to personalize the content with contact-specific data. The editor will display a character and message count below the text area.
 
@@ -62,7 +65,7 @@ A configuration panel titled **"Create Custom SMS"** will appear on the right si
 
 After building your funnel, ensure it is ready for live use:
 
- * **Review the Workflow**: Your funnel will now show the **Send a SMS** block connected to your initial trigger.
+ * **Review the Workflow**: Your funnel will now show the **Send an SMS** block connected to your initial trigger.
  * **Publish**: Toggle the **Published** switch at the top right of the editor to activate the automation.
  * **Monitor**: Once published, you can view **Reports** and **Stats** for the automation directly from this screen.
 

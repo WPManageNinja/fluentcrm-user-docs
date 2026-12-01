@@ -10,6 +10,9 @@ order: 4
 
 **Amazon End User Messaging** (formerly known as Amazon SNS for SMS) is a robust, highly available messaging service from **Amazon Web Services (AWS)** that lets you send SMS notifications reliably at scale. Integrating **FluentCRM** with this service gives you an enterprise-grade, cost-effective solution for SMS campaigns and automated messages.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 This guide walks you through the full setup in four parts:
 
 1. [Create a dedicated IAM user in AWS](#step-1-open-aws-iam-and-create-a-dedicated-user)
@@ -51,7 +54,7 @@ Click **Next**.
 
 ![Create user – specify user details](/sms-module/amazon-end-user-messaging/iam-create-user-4.webp)
 
-On the **Set permissions** step, attach the **AmazonSNSFullAccess** policy (or a custom least-privilege policy scoped to `sms-voice:*`). Complete the remaining steps and click **Create user**.
+On the **Set permissions** step, attach a policy that allows the `sms-voice:SendTextMessage` action. FluentCRM calls the AWS End User Messaging SMS API (the `sms-voice` service), not SNS, so the **AmazonSNSFullAccess** policy doesn't cover it. A custom least-privilege policy scoped to `sms-voice:*` also works. Complete the remaining steps and click **Create user**.
 
 You will see a green success banner — **"User created successfully"** — and the new user (`aws_send_sms`) will appear at the top of the IAM Users list.
 
@@ -170,9 +173,9 @@ With your AWS credentials and phone number ready, return to FluentCRM to complet
 
 ### 4.1 Enable the SMS Module
 
-1. From your WordPress dashboard, navigate to **FluentCRM Pro → Settings**.
-2. In the left-hand menu, open **Messaging** and click **SMS Settings**.
-3. Switch the **Enable SMS Module** toggle to **ON**.
+1. From your WordPress dashboard, navigate to **FluentCRM → Settings → Messaging**.
+2. Turn on **Enable Messaging Module** and save. The **SMS** and **WhatsApp** tabs only appear once this master switch is on.
+3. Open the **SMS** tab and switch the **Enable SMS Module** toggle to **ON**.
 4. Under **SMS Provider**, open the **Choose your SMS provider** dropdown and select **Amazon End User Messaging**.
 
 ![Enable SMS Module and select Amazon End User Messaging](/sms-module/amazon-end-user-messaging/enable-sms-module-1.webp)
@@ -185,8 +188,8 @@ Fill in the following fields:
 |---|---|
 | **AWS Access Key ID** | The Access Key ID you copied in [Step 2](#step-2-create-access-keys) |
 | **AWS Secret Access Key** | The Secret Access Key you copied in [Step 2](#step-2-create-access-keys) |
-| **AWS Region** | The region where your End User Messaging phone number is configured (e.g., `ap-southeast-1` for Asia Pacific Singapore) |
-| **Sender ID** *(Optional)* | Your registered Sender ID, if you set one up in [Step 3b](#step-3b-sender-ids-optional) |
+| **AWS Region** | Pick the region where your End User Messaging phone number is configured from the dropdown (e.g., **Asia Pacific (Singapore)**). It defaults to **US East (N. Virginia)** |
+| **Origination Identity** *(Required)* | The phone number, sender ID or pool to send from, as its ID or ARN in AWS End User Messaging. AWS requires it. Use the number from [Step 3](#step-3-set-up-a-phone-number-in-aws-end-user-messaging) or a Sender ID from [Step 3b](#step-3b-sender-ids-optional) |
 
 > **Region must match exactly.** The AWS Region you enter in FluentCRM must be the same region where your phone number is active in AWS End User Messaging. A mismatch will cause message delivery failures.
 
@@ -194,7 +197,10 @@ Click **Save** at the top right of the page.
 
 ### 4.3 SMS Incoming Webhook
 
-After saving, FluentCRM generates a unique **SMS Incoming Webhook URL** at the bottom of the page. Copy this URL and add it to your AWS End User Messaging configuration if you need to handle delivery receipts or inbound messages.
+After saving, FluentCRM generates a unique **SMS Incoming Webhook URL** at the bottom of the page. FluentCRM doesn't process AWS callbacks: requests to this URL aren't stored as inbound messages or delivery statuses. You don't need to add it to AWS for sending to work.
+
+>[!Note]
+> Replies from contacts and delivery receipts don't appear in FluentCRM for this provider. Twilio is the SMS provider that supports inbound replies.
 
 
 Your **Amazon End User Messaging integration** is now complete. You are ready to use AWS for high-volume SMS campaigns and automated workflows in FluentCRM. To start sending, visit the [SMS Automation](/sms-automation) or [SMS Campaign Report](/sms-campaign-report) documentation.
