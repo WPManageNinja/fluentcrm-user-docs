@@ -10,6 +10,9 @@ order: 1
 
 The **Emails Report** in FluentCRM provides a centralized dashboard to analyze the performance of your email marketing efforts across all campaigns and automations. It offers high-level metrics and granular visual data to help you track deliverability and engagement over time.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 To access this report, navigate to **Reports** in the top navbar and select **Emails** from the left sidebar.
 
 
@@ -17,8 +20,8 @@ To access this report, navigate to **Reports** in the top navbar and select **Em
 
 At the top of the dashboard, you will find five primary cards that summarize your overall email activity for the selected date range:
 
-* **Sent:** The total number of emails processed by FluentCRM.
-* **Delivered:** The total number of emails successfully accepted by recipients' email servers (often shown with a percentage to indicate deliverability health).
+* **Sent:** Delivered plus bounced emails in the selected range.
+* **Delivered:** The emails in the range that were sent and not marked as bounced, often shown with a percentage to indicate deliverability health. FluentCRM doesn't read a separate acceptance signal from the recipient's server.
 * **Opened:** The total number of unique opens across your emails.
 * **Clicked:** The total number of unique clicks on links within your emails.
 * **Bounced:** The number of emails that failed to reach the recipient (usually due to invalid addresses or server issues).
@@ -35,9 +38,9 @@ The dashboard uses interactive line graphs to visualize trends and help you iden
 
 ![Performance Chart](/advanced-reports/emails/email-reports-2.webp)
 
-## 3. Campaign Engagement Analytics
+## 3. Campaigns
 
-This section provides an total view of your campaign success rates:
+The **Campaigns** card ranks your top 10 sent one-time campaigns by open rate. It always shows these campaigns, whatever date range you pick in the header:
 
 * **Avg. Open Rate:** The percentage of sent emails that were opened.
 * **Avg. Click Rate:** The percentage of recipients who clicked a link.
@@ -53,7 +56,7 @@ The bottom section of the report lists your most recently executed campaigns. Th
 
 ## Pro Tips for Email Reporting
 
-* **Date Filtering:** Use the date picker in the top right corner to filter data for specific periods (e.g., Last 30 days) to see how your metrics evolve monthly.
+* **Date Filtering:** Use the date picker in the top right corner to filter the cards and charts for specific periods (e.g., Last 30 days). The **Campaigns** card doesn't change with the date range.
 * **Campaign Filtering:** You can use the **All Campaigns** dropdown in the Sending Stats section to isolate the data for a single campaign or view the aggregate of all activity.
 * **Monitor Bounces:** Always aim for a **Delivered** rate above **99%**. If your **Bounced** rate increases, it may be time for a list hygiene session to remove inactive or invalid contacts.
 

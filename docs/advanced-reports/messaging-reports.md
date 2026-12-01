@@ -23,7 +23,7 @@ The controls at the top right set what the report covers:
 
 * **7D**, **30D**, and **90D** show the last 7, 30, or 90 days.
 * The date picker sets a custom range.
-* The channel dropdown narrows the report to **SMS** or **WhatsApp**. Choose **All channels** to combine them.
+* The channel dropdown narrows the report to **SMS** or **WhatsApp**. Choose **All channels** to combine them. It only appears when more than one messaging channel is active.
 
 ![Screenshot of the date presets, channel dropdown with All channels, SMS, and WhatsApp, and the date range picker](/advanced-reports/messaging-reports/messaging-report-filters.webp)
 

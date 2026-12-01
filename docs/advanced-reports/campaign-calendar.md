@@ -22,14 +22,14 @@ To open it, click **Reports** in the top navbar, then **Calendar** in the left s
 The header shows the period you're viewing and how many email, SMS, and WhatsApp campaigns fall in it. Below it, four cards break those numbers down:
 
 * **Total Campaign:** Every campaign in the period, with how many are upcoming and how many have completed.
-* **Email Campaign**, **SMS**, and **WhatsApp:** The count for each channel, plus that channel's next upcoming campaign and its date. Click the date to open the campaign.
+* **Email Campaign**, **SMS**, and **WhatsApp:** The count for each channel, plus that channel's next upcoming campaign and its date. Click the date to open the day panel for that date.
 
 ## What Appears on the Calendar
 
 * **Email:** One-time campaigns, each email a recurring campaign has already sent, and each recurring campaign's next run.
 * **SMS and WhatsApp:** Campaigns for channels that are active. These only appear while the Messaging module is turned on.
 
-Each campaign sits on its scheduled date. A draft with no schedule appears on the day you created it. Statuses are grouped into **Draft**, **Scheduled**, **Sent**, and **Failed**, and anything queued, sending, or paused counts as **Scheduled**.
+Each campaign sits on its scheduled date. A draft with no schedule appears on the day you created it. Statuses are grouped into **Draft**, **Scheduled**, **Sent**, **Failed**, and **Cancelled**, and anything queued, sending, or paused counts as **Scheduled**.
 
 ## Switch Between Views
 
@@ -50,7 +50,7 @@ Click **+ N more** on a day in Month view. A panel opens on the right listing ev
 
 ## Filter by Campaign Type
 
-Click the **Filter** icon at the right of the toolbar and choose **All Campaign**, **Email**, **SMS**, or **WhatsApp** to show just one channel.
+Click the **Filter** icon at the right of the toolbar, then tick **All Campaign** or any combination of **Email**, **SMS**, and **WhatsApp** under **Campaign Type** to choose which channels appear. Click the **Reset** icon to clear the filter.
 
 ## Create a Campaign from the Calendar
 

@@ -10,6 +10,9 @@ order: 0
 
 FluentCRM provides a comprehensive **Reports** dashboard specifically for contact analytics. This section offers a high-level view of your database health, geographic distribution, and growth trends, enabling you to make data-driven decisions for your marketing strategy.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 To access these reports, navigate to the **Reports** dropdown in the top navbar and select **Contacts**.
 
 ![CRM Contact Report](/advanced-reports/crm-report/crm-contact-1.webp)
