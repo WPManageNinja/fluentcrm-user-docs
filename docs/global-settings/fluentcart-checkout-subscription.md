@@ -16,7 +16,7 @@ order: 0
 
 Go to **FluentCRM → Settings → General Settings** and scroll to the **FluentCart Checkout Subscription Field** section.
 
-1. Check **Enable Subscription Checkbox to FluentCart Checkout Page**.
+1. Check **Add a subscription checkbox to the FluentCart checkout page**.
 2. Configure the checkbox label, target list, tags, and opt-in options below.
 3. Click **Save** in the top-right corner.
 
@@ -27,7 +27,7 @@ Go to **FluentCRM → Settings → General Settings** and scroll to the **Fluent
 
 ### Checkbox Label
 
-The **Checkbox Label for Checkout checkbox** field controls the text displayed next to the opt-in checkbox.
+The **Checkout Checkbox Label** field controls the text displayed next to the opt-in checkbox.
 
 Default: *Sign me up for the newsletter!*
 
@@ -35,26 +35,26 @@ Customize this to match your brand voice — for example: *Yes, send me exclusiv
 
 ### Assign List
 
-Use **Assign List** to choose the FluentCRM list contacts are added to when they check the box. Select a list from the **Select Assign List** dropdown, or leave it blank to add contacts without a list assignment.
+Use **Assign List** to choose the FluentCRM list contacts are added to when they check the box. Select a list from the **Select a List** dropdown, or leave it blank to add contacts without a list assignment.
 
 ### Assign Tags
 
-Use **Assign Tags** to apply one or more tags when a customer opts in. Select tags from the **Select Assign Tag** dropdown. Tags are applied alongside any list assignment.
+Use **Assign Tags** to apply one or more tags when a customer opts in. Select tags from the **Select tags** dropdown. Tags are applied alongside any list assignment.
 
 ### Auto-Checked
 
-Enable **Enable auto checked status on checkout page checkbox** to have the opt-in box pre-ticked when a customer arrives at checkout.
+Enable **Check the checkout page checkbox by default** to have the opt-in box pre-ticked when a customer arrives at checkout.
 
 >[!Warning]
 > Pre-checking an opt-in box may not comply with GDPR and similar consent regulations in some regions. Check your local legal requirements before enabling this option.
 
 ### Show Only to New Subscribers
 
-**Do not show the checkbox if current user already in subscribed state** hides the opt-in checkbox from customers who are already subscribed in FluentCRM. This keeps checkout cleaner for returning subscribers and is enabled by default.
+**Do not show the checkbox if the current user is already subscribed** hides the opt-in checkbox from customers who are already subscribed in FluentCRM. This keeps checkout cleaner for returning subscribers and is enabled by default.
 
 ### Double Opt-In
 
-Enable **Enable Double-Optin Email Confirmation** to set the new subscriber's status to **Pending** and send a confirmation email before they are fully subscribed.
+Enable **Enable double opt-in email confirmation** to set the new subscriber's status to **Pending** and send a confirmation email before they are fully subscribed.
 
 This is enabled by default and is recommended for list quality and compliance.
 

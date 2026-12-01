@@ -12,7 +12,7 @@ FluentCRM v3 adds a built-in **AI** layer that helps you write better emails and
 - **In the email editor**, you can generate a full email from a prompt, or polish existing copy with one-click actions like *Rewrite*, *Shorten*, *Expand*, and *Fix Grammar*.
 - **In contact profiles**, you can generate an **AI Summary** that distils a contact's engagement, purchases, course activity, and support history into a short, decision-ready report.
 
-You bring your own API key (OpenAI, Anthropic Claude, or Google Gemini), so the AI calls go directly from your WordPress site to the provider you choose. No third-party proxy, no extra subscription, no AI traffic flowing through WPManageNinja servers.
+You bring your own API key (OpenAI, Anthropic Claude, Google Gemini, or OpenRouter), or use the WordPress AI connectors on WordPress 7 and later, so the AI calls go directly from your WordPress site to the provider you choose. No third-party proxy, no extra subscription, no AI traffic flowing through WPManageNinja servers.
 
 ## Open AI Model Setup
 
@@ -20,28 +20,32 @@ From your WordPress admin, go to **FluentCRM → Settings → AI Configuration �
 
 ## Step 1: Enable AI
 
-Switch on the **Enable AI** toggle at the top of the page. The helper text under the toggle reads: *"When enabled, AI will be available in contact summaries and the email editor."*
+Switch on the **Enable AI** toggle at the top of the page. The helper text under the toggle reads: *"Use AI to summarize contacts, generate email drafts and subject lines, and improve text in the email editor."*
 
+<!-- TODO(screenshots): ai-model-1.webp is outdated: the Enable AI helper text now reads "Use AI to summarize contacts, generate email drafts and subject lines, and improve text in the email editor." and the sidebar items changed (SMS Setting is now Messaging). Retake. Update later. -->
 ![AI Model Setup page with the Enable AI toggle highlighted in the sidebar](/global-settings/ai-writing/ai-model-1.webp)
 
 The toggle is the master switch. If it's off, the **AI Summary** button on contact profiles and the **AI Writing** options in the email editor stay hidden. Turn it on and the rest of the configuration fields appear.
 
 ## Step 2: Choose a provider and model
 
-Once AI is enabled, the **AI Provider** panel appears. FluentCRM currently supports three providers, and you can switch between them at any time:
+Once AI is enabled, the **AI Provider** panel appears. FluentCRM supports these providers, and you can switch between them at any time:
 
-- **OpenAI** — GPT-4o, GPT-4.1, GPT-3.5, and other ChatGPT models.
-- **Anthropic Claude** — Claude 3.x family, including Sonnet and Opus.
-- **Google Gemini** — Gemini 1.5 Pro and Flash.
+- **WordPress AI (Recommended)** — uses the native WordPress AI Client, so there is no API key field. It needs an AI provider plugin or hosting that supports the WP AI Client API, and it is offered only on WordPress 7 and later. A **Configure WordPress AI Connectors** link takes you to the connector settings in wp-admin.
+- **OpenAI** — GPT-6.1, GPT-5.x, GPT-4.1, GPT-4o, and GPT-4o Mini models.
+- **Anthropic Claude** — Claude 4.x and 5.x models (Sonnet, Opus, Haiku, and Fable).
+- **Google Gemini** — Gemini 2.5 and Gemini 3.x models.
+- **OpenRouter** — OpenRouter chooses the model when you pick **Auto**, and the model list is loaded from your OpenRouter account once you enter a key.
 
-Pick your provider from the **Provider** dropdown, then choose a **Model** for text generation. If you leave the model on **Auto (Recommended)**, FluentCRM picks a sensible default for the provider you selected, which is a good starting point when you're not sure which model fits best.
+Pick your provider from the **Provider** dropdown, then choose a **Model** for text generation. If you leave the model on **Auto**, FluentCRM picks a sensible default for the provider you selected, which is a good starting point when you're not sure which model fits best.
 
 ## Step 3: Add your API key and test the connection
 
-Scroll down to the **API Key** panel and paste the API key from your provider account. The key is stored as an encrypted FluentCRM option in your own database, and the key field masks the value so it isn't visible in plain text afterward.
+In the **AI Provider** panel, paste the API key from your provider account into the **API Key** field. FluentCRM saves the key as plain text in the `_fluent_ai_creds` option in your WordPress database. Once saved, the screen shows only a masked value (`****` and the last four characters).
 
-Click **Test Connection** under **Verify Connection** to make sure the key works. FluentCRM sends a small probe to the provider with the model you selected, and shows a success or error toast in the bottom-right of the screen.
+Click **Verify Connection** to make sure the key works. FluentCRM sends a small probe to the provider with the model you selected, and shows a success or error toast in the bottom-right of the screen.
 
+<!-- TODO(screenshots): ai-model-2.webp is outdated: API Key and Verify Connection now sit inside the AI Provider panel (no separate API Key panel) and the button is labelled Verify Connection, not Test Connection; provider list now includes WordPress AI and OpenRouter. Retake. Update later. -->
 ![AI Model Setup page showing Provider, Model, API Key, Test Connection, and Custom System Prompt for Email](/global-settings/ai-writing/ai-model-2.webp)
 
 >[!Tip]
@@ -138,8 +142,8 @@ Click **Regenerate** any time the underlying data has changed and you want a fre
 
 ## Security & privacy
 
-- **Your API key stays on your server.** It's stored as an encrypted FluentCRM option in your own WordPress database. WPManageNinja never sees it.
-- **AI calls go direct.** Requests go from your site to OpenAI / Anthropic / Google. There is no proxy or relay step in between.
+- **Your API key stays on your server.** It's stored in the `_fluent_ai_creds` option in your own WordPress database, and the settings screen shows it masked. WPManageNinja never sees it.
+- **AI calls go direct.** Requests go from your site to OpenAI / Anthropic / Google / OpenRouter. There is no proxy or relay step in between.
 - **Per-feature control.** Turning off the master **Enable AI** toggle disables every AI surface (AI Summary, Write with AI block, AI Writing toolbar) at once. You can also remove the API key without uninstalling FluentCRM.
 - **Each provider has its own data policy.** If you're sending sensitive contact data through AI Summary, check your provider's data-handling and retention terms before generating summaries at scale.
 

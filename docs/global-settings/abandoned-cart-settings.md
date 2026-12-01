@@ -21,20 +21,23 @@ To enable the Abandoned Cart feature, check the box labeled **Enable Abandoned C
 
 ### Drivers (WooCommerce / FluentCart)
 
-In v3, abandoned-cart tracking is driver-based. FluentCRM ships with two drivers out of the box:
+In v3, abandoned-cart tracking is driver-based. FluentCRM has two drivers:
 
--   **WooCommerce driver** – tracks WooCommerce classic cart and block-based checkout.
+-   **WooCommerce driver** – tracks WooCommerce classic cart and block-based checkout. It comes with **FluentCRM Pro**.
 -   **FluentCart driver** *(new)* – tracks FluentCart carts. Bundled with FluentCRM core (free).
 
 If both plugins are installed, FluentCRM enables both drivers and you'll see two configuration sections on this page – one per driver. If only one of WooCommerce or FluentCart is active, only that driver's section is shown.
 
 ### WooCommerce Specific Settings
 
+>[!Note]
+> The WooCommerce driver requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 If you Enable Abandoned cart Feature for WooCommerce, you have access to these specific recovery and exclusion controls:
 
-The option **Mark Cart as Recovered when WooCommerce Order Status Changes to** _Pending Payment, On hold, Processing, Completed,_ and _Draft_ specifies the conditions under which an abandoned cart will be considered recovered.
+The option **Mark Cart as Recovered when WooCommerce Order Status Changes to** _Pending payment, On hold, Processing,_ and _Completed_ specifies the conditions under which an abandoned cart will be considered recovered.
 
-This means that when the status of an order in WooCommerce changes to any of the listed statuses (Pending Payment, On hold, Processing, Completed, or Draft), FluentCRM will mark the previously abandoned cart as recovered. This helps in tracking successful recoveries and stops further recovery actions for that cart.
+The list shows your store's order statuses except refunded, failed, cancelled, and checkout-draft, so on a default store you see Pending payment, Processing, On hold, and Completed. This means that when the status of an order in WooCommerce changes to any of the listed statuses (for example Pending payment, On hold, Processing, or Completed), FluentCRM will mark the previously abandoned cart as recovered. This helps in tracking successful recoveries and stops further recovery actions for that cart.
 
 ![abandon cart settings for woocommerce](/global-settings/abandoned-cart-settings/Abandon-Cart-Settings-woocommerce.webp)
 
@@ -42,7 +45,7 @@ This means that when the status of an order in WooCommerce changes to any of the
 
 If FluentCart is installed, a parallel section appears for the FluentCart driver. The same idea applies – pick the order statuses that should mark a captured cart as recovered.
 
-The option **Mark Cart as Recovered when FluentCart Order Status Changes to** typically includes _Paid_, _Processing_, and _Completed_. Once a FluentCart order moves into one of the selected statuses, FluentCRM marks the corresponding abandoned cart as recovered, stops any in-flight recovery automations, and (optionally) removes the temporary abandoned-cart lists/tags.
+The option **Mark Cart as Recovered when FluentCart Order Status Changes to** offers **Completed**, **Processing**, and **On Hold**. **Completed** and **Processing** are selected by default. Once a FluentCart order moves into one of the selected statuses, FluentCRM marks the corresponding abandoned cart as recovered, stops any in-flight recovery automations, and (optionally) removes the temporary abandoned-cart lists/tags.
 
 >[!Note]
 > The FluentCart driver lives in FluentCRM core – no additional add-on is required. If you want a step-by-step automation walkthrough specific to FluentCart, see [FluentCart Abandon Cart Automation](/fluentcart-abandon-cart-automation).
@@ -75,10 +78,10 @@ The **GDPR Consent** option ensures compliance with GDPR by informing customers 
 
 The **Abandoned Cart Settings** section lets you automatically organize contacts based on their cart activity. Here, you can choose specific Lists or Tags that will be added to a contact when their cart is marked as Abandoned or Lost.
 
- * **Add Lists on Cart Abandoned:** Select the lists that will be added when a cart is marked as abandoned. These lists will be removed automatically if the customer completes the purchase.
- * **Add Tags on Cart Abandoned:** Choose tags that will be added to contacts when their cart becomes abandoned. These tags will also be removed automatically after a successful order.
- * **Add Lists on Cart Lost:** Select lists to add when a cart is marked as lost. These will be removed if the customer later completes the order.
- * **Add Tags on Cart Lost:** Choose tags that will be applied when a cart is considered lost and removed automatically after a successful purchase.
+ * **Add Lists When Cart Is Abandoned:** Select the lists that will be added when a cart is marked as abandoned. These lists will be removed automatically if the customer completes the purchase.
+ * **Add Tags When Cart Is Abandoned:** Choose tags that will be added to contacts when their cart becomes abandoned. These tags will also be removed automatically after a successful order.
+ * **Add Lists When Cart Is Lost:** Select lists to add when a cart is marked as lost. These will be removed if the customer later completes the order.
+ * **Add Tags When Cart Is Lost:** Choose tags that will be applied when a cart is considered lost and removed automatically after a successful purchase.
 
 Each option includes a dropdown to select existing lists or tags, and a **plus (+)** button to quickly create a new one if needed.
 
