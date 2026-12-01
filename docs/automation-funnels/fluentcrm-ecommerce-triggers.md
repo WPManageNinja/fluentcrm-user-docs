@@ -9,7 +9,7 @@ order: 0
 
 FluentCRM provides powerful automation triggers for leading E-commerce Platforms like **WooCommerce**, **FluentCart**, **SureCart**, and **Easy Digital Downloads (EDD)**. These triggers allow you to start dynamic marketing funnels based entirely on your customers' shopping behavior and purchase history.
 
-> **Note:** **FluentCart** triggers ship with **FluentCRM core (free)** – no Pro upgrade required. **WooCommerce**, **SureCart**, **EDD**, and **AffiliateWP** triggers require **FluentCRM Pro**. The respective e-commerce plugin must be installed and activated on your site.
+> **Note:** **FluentCart** triggers ship with **FluentCRM core (free)** – no Pro upgrade required. **WooCommerce**, **SureCart**, and **EDD** triggers require **FluentCRM Pro**. The respective e-commerce plugin must be installed and activated on your site.
 
 Here is everything you need to know to automate your e-commerce workflows!
 
@@ -18,23 +18,26 @@ Here is everything you need to know to automate your e-commerce workflows!
 Finding and selecting your e-commerce triggers is simple and fast. 
 
 1. Go to **FluentCRM → Automations** from your WordPress dashboard.
-2. Click the blue **+ Create Automation** button in the top right corner.
-3. A window titled **Automation Templates** will pop up. 
-4. On the left sidebar, look for the e-commerce platform you are using (WooCommerce, SureCart, Easy Digital Downloads, or AffiliateWP). Clicking any of these will display the available starting triggers for that platform!
+2. Click the **New Automation** button in the top right corner.
+3. The **Create an Automation** dialog opens on the trigger picker. Templates are behind the **Pre-built Templates** button.
+4. On the left sidebar, look for the e-commerce platform you are using (WooCommerce, FluentCart, SureCart, or Easy Digital Downloads). Clicking any of these will display the available starting triggers for that platform!
 
+<!-- TODO(screenshots): ecommerce-automation-1.webp is outdated: the dialog is now titled Create an Automation and the trigger names changed. Retake the e-commerce category list. Update later. -->
 ![Ecommerce Trigger](/automation-funnels/fluentcrm-ecommerce-triggers/ecommerce-automation-1.webp)
 
 ### 1. WooCommerce Triggers
 
-WooCommerce is deeply integrated with FluentCRM. Clicking the WooCommerce tab reveals **6 distinct triggers** to kick off your marketing funnels:
+WooCommerce is deeply integrated with FluentCRM. Clicking the WooCommerce tab reveals **5 distinct triggers** to kick off your marketing funnels (WooCommerce Subscriptions adds more; see [WooCommerce Subscription Triggers](/woocommerce-subscription-triggers)):
 
-* **New Order:** This funnel starts the moment any new order is placed in your store.
-* **Order Processing:** This starts when a customer's order status changes to "Processing" (typically right after a successful payment). Perfect for sending order confirmation or "what to expect next" emails.
+* **New Order (Processing):** This funnel starts when a new order reaches "Processing" (typically right after a successful payment) or goes straight to "Completed". Perfect for sending order confirmation or "what to expect next" emails.
 * **Order Completed:** This funnel starts when an order is officially marked as "Completed." Ideal for sending product onboarding guides or requesting a review.
 * **Order Refunded:** This starts if an order is refunded. You can use this to automatically add a "Refunded" tag and remove the customer from promotional sequences.
 * **Order Status Changed:** This funnel allows you to trigger an action when an order moves from *any* specific status to another (e.g., from *Processing* to *Completed*).
-* **Cart Abandoned:** This powerful trigger starts when a user leaves items in their cart without checking out. Use this to send automated cart recovery emails to boost your sales!
+* **Cart Abandoned - WooCommerce:** This powerful trigger starts when a user leaves items in their cart without checking out. Use this to send automated cart recovery emails to boost your sales!
 
+Order triggers have **Target Products**, **Or Target Product Categories**, and **Purchase Type** conditions, plus the checkbox **Allow this event to restart the automation for the same contact**.
+
+<!-- TODO(screenshots): ecommerce-automation-3.webp is outdated if it shows separate New Order and Order Processing triggers; retake the WooCommerce category list. Update later. -->
 ![Ecommerce Trigger](/automation-funnels/fluentcrm-ecommerce-triggers/ecommerce-automation-3.webp)
 
 ### 2. FluentCart Triggers *(included in FluentCRM core)*
@@ -48,12 +51,12 @@ Available FluentCart triggers include:
 * **Order Delivered:** Runs when an order is marked as delivered.
 * **Order Refunded (Full):** Runs when an order is fully refunded.
 * **Order Canceled:** Runs when an order is canceled.
-* **Order Status Changed:** Runs when a FluentCart order moves between statuses.
 * **Subscription Activated:** Runs when a subscription becomes active.
-* **Subscription Cancelled:** Runs when a subscription is canceled.
+* **Subscription Canceled:** Runs when a subscription is canceled.
 * **Subscription Renewed:** Runs after a successful subscription renewal.
 * **Subscription Expired / End of Access Validity:** Runs when subscription access ends.
-* **Cart Abandoned (FluentCart):** Runs when a FluentCart cart is left without checkout. See [FluentCart Abandon Cart Automation](/fluentcart-abandon-cart-automation) for the full walkthrough.
+* **Subscription End of Term (Completed):** Runs when a subscription completes its term.
+* **Cart Abandoned - FluentCart:** Runs when a FluentCart cart is left without checkout. See [FluentCart Abandon Cart Automation](/fluentcart-abandon-cart-automation) for the full walkthrough.
 
 ![Ecommerce Trigger](/automation-funnels/fluentcrm-ecommerce-triggers/ecommerce-automation-2.webp)
 
@@ -91,13 +94,13 @@ This funnel starts when a SureCart order or subscription is revoked or refunded.
 ### 4. Easy Digital Downloads (EDD) Triggers
 
 >[!Note]
-> EDD triggers require **FluentCRM Pro**. The Easy Digital Downloads plugin must be installed and activated. The **Renewal Payment Received** trigger additionally requires the **EDD Recurring Payments** add-on. The **License Expired** trigger additionally requires the **EDD Software Licensing** add-on.
+> EDD triggers require **FluentCRM Pro**. Easy Digital Downloads 3.0 or later must be installed and activated. The **Renewal Payment Received** and **Recurring Subscription Expired** triggers additionally require the **EDD Recurring Payments** add-on. The **License Expired** trigger additionally requires the **EDD Software Licensing** add-on.
 
-FluentCRM provides **4 dedicated triggers** for EDD stores:
+FluentCRM provides **4 dedicated triggers** for EDD stores: **EDD - New Order Success**, **Renewal Payment Received**, **License Expired**, and **Recurring Subscription Expired**.
 
-#### New Order Success
+#### EDD - New Order Success
 
-This funnel starts immediately when a new EDD payment is marked successful (status changes to `publish`, `complete`, or `completed`). Use it to deliver digital downloads, send license keys, or start an onboarding sequence.
+This funnel starts immediately when a new EDD payment is marked successful (status changes to `complete` or `completed`). Use it to deliver digital downloads, send license keys, or start an onboarding sequence.
 
 **Settings:**
 
@@ -106,23 +109,10 @@ This funnel starts immediately when a new EDD payment is marked successful (stat
 * **Target Products:** Select specific EDD products (downloads). Leave blank to trigger for any product.
 * **OR Target Product Categories:** Select EDD download categories as an alternative condition.
 * **Purchase Type:** Filter by purchase history:
-  * **Any type of purchase** — runs for all customers.
-  * **Only for First Purchase** — runs only on a customer's very first EDD order.
-  * **From 2nd Purchase** — runs for returning customers only.
+  * **Any type of purchase**: runs for all customers.
+  * **Only for first purchase**: runs only on a customer's very first EDD order.
+  * **From second purchase**: runs for returning customers only.
 * **Restart the Automation:** Allow the contact to re-enter this funnel on future purchases.
-
-#### Payment Refunded
-
-This funnel starts when an EDD payment is refunded. Use it to remove product access, pause delivery sequences, or tag the contact for follow-up.
-
-**Settings:**
-
-* **Subscription Status:** The contact status required to enter this funnel.
-* **If Contact Exists:** How to handle existing contact data.
-* **Target Products:** Limit the trigger to specific EDD products. Leave blank for any product.
-* **OR Target Product Categories:** Alternatively filter by EDD download category.
-* **Purchase Type:** Optionally limit to first-time buyers or returning customers.
-* **Restart the Automation:** Allow re-entry on future refunds.
 
 #### Renewal Payment Received
 
@@ -144,7 +134,7 @@ This funnel starts when a renewal payment is successfully received for an active
 >[!Note]
 > This trigger requires the **EDD Software Licensing** add-on.
 
-This funnel starts when a software license associated with an EDD product expires. It fires only if the customer has no other active licenses for the same product. Use it to send an expiry notice, offer a renewal discount, or remove access tags.
+This funnel starts when a software license associated with an EDD product expires. It fires only if the customer has no other active licenses for the same product, and only if the license customer has a WordPress user account (matched by user ID or email); otherwise it stops. Use it to send an expiry notice, offer a renewal discount, or remove access tags.
 
 **Settings:**
 
@@ -152,21 +142,30 @@ This funnel starts when a software license associated with an EDD product expire
 * **Target Product:** Select a single EDD product whose license expiry should trigger this funnel. Leave blank to trigger for any product's expired license.
 * **Restart the Automation:** Allow re-entry if the same license expires again in the future.
 
+#### Recurring Subscription Expired
+
+>[!Note]
+> This trigger requires the **EDD Recurring Payments** add-on.
+
+This funnel starts when an EDD recurring subscription expires. Its only setting is **Contact Status**, the status given to a new contact (**Pending** sends a double opt-in email).
+
+<!-- TODO(screenshots): ecommerce-automation-4.webp is outdated if it shows a Payment Refunded trigger; retake the EDD category list. Update later. -->
 ![Ecommerce Trigger](/automation-funnels/fluentcrm-ecommerce-triggers/ecommerce-automation-4.webp)
 
 ### Configuring Your Ecommerce Trigger Settings
 
-Once you click on any e-commerce trigger, a settings panel slides out from the right side of the screen. This is where you define the exact rules for your funnel.
+Once you click on any e-commerce trigger, a settings panel slides out from the right side of the screen, inside the automation editor. This is where you define the exact rules for your funnel.
 
-The available settings vary by platform and trigger type, but the most common options across WooCommerce, SureCart, and EDD are:
+The available settings vary by platform and trigger type, but common options across SureCart and EDD are:
 
-* **Internal Label & Description:** Give your automation a clear name and a brief note so you can identify it later.
+* **Automation Name** and **Internal Description:** Give your automation a clear name and a brief note so you can identify it later.
 * **Subscription Status:** The FluentCRM contact status a person must have to enter this funnel (e.g., Subscribed).
-* **If Contact Exists:** Choose whether to update or preserve existing contact data when the trigger fires for a known contact.
-* **Skip if Already Active:** Check this to prevent a contact from re-entering the funnel if they are already running through it.
+* **If Contact Exists:** *(SureCart and EDD)* Choose whether to update or preserve existing contact data when the trigger fires for a known contact. WooCommerce order triggers do not have this field.
 * **Target Products:** Select specific products to limit which purchases fire this trigger. Leave blank to trigger for all products.
 * **Target Product Categories:** *(WooCommerce and EDD only)* Select product categories as an alternative or additional condition.
 * **Purchase Type:** *(WooCommerce and EDD only)* Filter by whether this is the contact's first purchase, a returning purchase, or any purchase.
-* **Restart the Automation:** Allow the same contact to re-enter this funnel on future qualifying events.
+* **Allow this event to restart the automation for the same contact:** Allow the same contact to re-enter this funnel on future qualifying events. Without it, a contact who is already in the funnel is skipped.
 
-Once you finish configuring, click **Save Settings** to open the visual automation editor and build your sequence.
+The **Cart Abandoned** triggers have their own checkbox, **Skip this automation if the contact is already active in it**.
+
+Once you finish configuring, click **Save Settings** to save the automation and its trigger settings, then build your sequence in the editor.
