@@ -12,15 +12,15 @@ FluentCRM ships with a built-in **MCP (Model Context Protocol)** server that con
 You can think of MCP as a bridge between your AI client and FluentCRM. Instead of you opening the admin and clicking around, the AI calls the same actions you would, but through a secure, authenticated endpoint. You stay in control: every action is authorized by a WordPress Application Password you generate yourself, and you can revoke that access at any time.
 
 >[!Note]
-> The MCP feature is available on both free and Pro versions of FluentCRM. **FluentCRM Pro** adds a one-click installer for the companion plugin and exposes **some extra MCP tools** from FluentCampaign Pro. [See what Pro includes →](/how-to-install-upgrade-and-activate-license)
+> The MCP feature is available on both free and Pro versions of FluentCRM. **FluentCRM Pro** adds a one-click installer for the companion plugin and exposes **three extra MCP tools** (the email sequence tools) from FluentCampaign Pro. [See what Pro includes →](/how-to-install-upgrade-and-activate-license)
 
 ## Open the MCP settings
 
 From your WordPress admin, go to **FluentCRM → Settings → AI Configuration → MCP for AI Agents**. Everything you need lives on this one page: the adapter install, the on/off toggle, the endpoint URL, and the connection snippet for your preferred AI client.
 
-## Step 1: Enable MCP for AI Agents
+## Step 1: Check that MCP for AI Agents is enabled
 
-With the adapter active, switch on the **Enable MCP for AI Agents** toggle at the top of the page. When enabled, FluentCRM exposes its abilities through the adapter so AI agents can read and write your CRM data with your authorization.
+The **Enable MCP for AI Agents** toggle at the top of the page is on by default. If it is off, switch it on. When enabled, FluentCRM exposes its abilities through the adapter so AI agents can read and write your CRM data with your authorization.
 
 ![MCP for AI Agents page with the enable toggle highlighted in the sidebar](/global-settings/mcp-ai-agent/crm-mcp-1.webp)
 
@@ -35,7 +35,7 @@ FluentCRM exposes its MCP tools through a small companion plugin called **Fluent
 **FluentCRM Pro users**: Click **Install FluentHub**. WordPress installs and activates the plugin in the background, then the page refreshes into the connected state.
 
 >[!Note]
-> **Using the free version of FluentCRM?** You won't see the one-click **Install FluentHub** button. Download FluentHub yourself from [https://static.wpmanageninja.com/fluent-toolkit.zip](https://static.wpmanageninja.com/fluent-toolkit.zip), then upload the ZIP via **Plugins → Add New → Upload Plugin** and activate it. After activation, return to **MCP for AI Agents** and the page will flip into the connected state.
+> **Using the free version of FluentCRM?** You won't see the one-click **Install FluentHub** button. Click **Get FluentHub** in the Status panel. It opens the FluentHub page on GitHub ([https://github.com/WPManageNinja/fluent-toolkit](https://github.com/WPManageNinja/fluent-toolkit)), where you download the plugin. Upload the ZIP via **Plugins → Add New → Upload Plugin** and activate it. After activation, return to **MCP for AI Agents** and the page will flip into the connected state.
 
 >[!Tip]
 > Prefer to handle it yourself on Pro too? You can always download the ZIP from [https://static.wpmanageninja.com/fluent-toolkit.zip](https://static.wpmanageninja.com/fluent-toolkit.zip) instead of using the one-click button.
@@ -48,9 +48,9 @@ Once the toggle is on, the **Status** panel shows three details you'll want to k
 | --- | --- |
 | **Adapter** | The installed FluentHub version (for example, `FluentHub 2.0.2`) along with a green **Connected** badge. |
 | **Endpoint URL** | The address your AI client connects to, usually `https://your-site.com/wp-json/fluent-crm/mcp`. Click the copy icon to grab it in one click. |
-| **Tools available** | Total number of MCP tools exposed (typically `25`, including 4 FluentCampaign Pro tools when Pro is active). |
+| **Available Tools** | Total number of MCP tools exposed (typically `25` with FluentCRM alone, and `28` when FluentCRM Pro adds its three sequence tools). |
 
-A green **Connected** badge in the top-right of the page is your confirmation that the adapter is talking to FluentCRM correctly. If the count next to **Tools available** is `0`, the toggle in Step 2 likely isn't on yet.
+A green **Connected** badge in the top-right of the page is your confirmation that the adapter is talking to FluentCRM correctly. If the count next to **Available Tools** is `0`, the toggle in Step 2 likely isn't on yet.
 
 ## Connect With One URL (FluentHub)
 
@@ -131,7 +131,7 @@ Some clients need **Node.js** (which includes `npx`) on your computer:
 | --- | --- |
 | **Claude Code** | Yes — the client itself installs through npm. |
 | **Claude Desktop** | Yes — it reaches your site through a small `npx` helper. |
-| **OpenAI Codex** | Yes, if your snippet starts with `npx`. |
+| **OpenAI Codex** | No — you add it in Codex's settings screen. |
 | **Cursor** | No — it connects to the URL directly. |
 
 To check whether you already have it, open Terminal (macOS) or Command Prompt (Windows) and run:
@@ -153,12 +153,12 @@ Here's the full Cursor flow as a worked example. The same idea applies to other 
 
 ![Cursor Settings showing the Tools & MCPs panel with New MCP Server highlighted](/global-settings/mcp-ai-agent/crm-mcp-7.webp)
 
-**2. Paste the snippet into `mcp.json`.** Cursor opens an editor for the `mcp.json` config file. Copy the snippet from the **Cursor** tab in FluentCRM's Connect a client panel and paste it in. It looks like this:
+**2. Paste the snippet into `mcp.json`.** Cursor opens an editor for the `mcp.json` config file. Copy the snippet from the **Cursor** tab in FluentCRM's Connect a client panel and paste it in. It looks like this. The server name is built from your site address, so yours will differ from `crm-your-site-com`:
 
 ```json
 {
   "mcpServers": {
-    "fluent-crm": {
+    "crm-your-site-com": {
       "url": "https://your-site.com/wp-json/fluent-crm/mcp",
       "type": "http",
       "headers": {
@@ -169,10 +169,12 @@ Here's the full Cursor flow as a worked example. The same idea applies to other 
 }
 ```
 
-![mcp.json file in Cursor showing the fluent-crm MCP server configuration](/global-settings/mcp-ai-agent/crm-mcp-8.webp)
+<!-- TODO(screenshots): crm-mcp-8.webp is outdated: server name is now crm-<site address>, not fluent-crm. Retake. Update later. -->
+![mcp.json file in Cursor showing the FluentCRM MCP server configuration](/global-settings/mcp-ai-agent/crm-mcp-8.webp)
 
-**3. Save and reload.** Save `mcp.json` and reload Cursor. Open **Tools & MCPs** again, and you'll see **fluent-crm** in your Installed MCP Servers list with all available tools listed underneath:
+**3. Save and reload.** Save `mcp.json` and reload Cursor. Open **Tools & MCPs** again, and you'll see your FluentCRM server (named `crm-` plus your site address) in your Installed MCP Servers list with all available tools listed underneath:
 
+<!-- TODO(screenshots): crm-mcp-10.webp is outdated: server name is now crm-<site address>, not fluent-crm. Retake. Update later. -->
 ![Cursor Tools & MCPs panel showing fluent-crm connected with the full list of available MCP tools](/global-settings/mcp-ai-agent/crm-mcp-10.webp)
 
 That's it. Cursor's AI can now talk to your FluentCRM.
@@ -192,16 +194,18 @@ npm install -g @anthropic-ai/claude-code
 ```bash
 claude mcp add \
   --transport http \
-  fluent-crm https://your-site.com/wp-json/fluent-crm/mcp \
+  crm-your-site-com https://your-site.com/wp-json/fluent-crm/mcp \
   --header "Authorization: Basic <encoded-credentials>"
 ```
 
+<!-- TODO(screenshots): crm-mcp-11.webp is outdated: server name in the snippet is now crm-<site address>; the Status row is now labelled Available Tools and the hint text changed. Retake. Update later. -->
 ![Calude Code Snippet FluentCRM in a table](/global-settings/mcp-ai-agent/crm-mcp-11.webp)
 
 **3. Paste it into your terminal and press Enter.** You can run it from any folder. Claude Code confirms the server was added.
 
-**4. Start Claude Code** by running `claude`, then type `/mcp` to see your connected servers. **fluent-crm** appears in the list with all its tools.
+**4. Start Claude Code** by running `claude`, then type `/mcp` to see your connected servers. your FluentCRM server (named `crm-` plus your site address) appears in the list with all its tools.
 
+<!-- TODO(screenshots): crm-mcp-12.webp is outdated: server name is now crm-<site address>, not fluent-crm. Retake. Update later. -->
 ![Claude Code MCP Connected](/global-settings/mcp-ai-agent/crm-mcp-12.webp)
 
 >[!Tip]
@@ -223,24 +227,24 @@ Claude Desktop reads its MCP servers from a configuration file. You don't have t
 ```json
 {
   "mcpServers": {
-    "fluent-crm": {
+    "crm-your-site-com": {
       "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://your-site.com/wp-json/fluent-crm/mcp",
-        "--header",
-        "Authorization: Basic <encoded-credentials>"
-      ]
+      "args": ["-y", "@automattic/mcp-wordpress-remote@latest"],
+      "env": {
+        "WP_API_URL": "https://your-site.com/wp-json/fluent-crm/mcp",
+        "WP_API_USERNAME": "your-username",
+        "WP_API_PASSWORD": "your-application-password",
+        "OAUTH_ENABLED": "false"
+      }
     }
   }
 }
 ```
 
-Where exactly you paste it depends on what's already in the file:
+On a local development site with a self-signed certificate, the snippet also includes `NODE_TLS_REJECT_UNAUTHORIZED`. Where exactly you paste it depends on what's already in the file:
 
 - **The file is empty, or contains just `{}`** — delete whatever is there and paste the whole snippet in. Done.
-- **The file already has other MCP servers** — don't paste the whole thing, or you'll wipe them out. Instead, copy only the `"fluent-crm": { ... }` part and add it inside the existing `"mcpServers"` block, with a comma after the entry above it:
+- **The file already has other MCP servers** — don't paste the whole thing, or you'll wipe them out. Instead, copy only the `"crm-your-site-com": { ... }` part and add it inside the existing `"mcpServers"` block, with a comma after the entry above it:
 
 ```json
 {
@@ -249,15 +253,15 @@ Where exactly you paste it depends on what's already in the file:
       "command": "npx",
       "args": ["-y", "some-package"]
     },
-    "fluent-crm": {
+    "crm-your-site-com": {
       "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://your-site.com/wp-json/fluent-crm/mcp",
-        "--header",
-        "Authorization: Basic <encoded-credentials>"
-      ]
+      "args": ["-y", "@automattic/mcp-wordpress-remote@latest"],
+      "env": {
+        "WP_API_URL": "https://your-site.com/wp-json/fluent-crm/mcp",
+        "WP_API_USERNAME": "your-username",
+        "WP_API_PASSWORD": "your-application-password",
+        "OAUTH_ENABLED": "false"
+      }
     }
   }
 }
@@ -265,37 +269,20 @@ Where exactly you paste it depends on what's already in the file:
 
 **4. Save the file and fully quit Claude Desktop**, then open it again. Closing the window isn't enough: quit it from the menu bar (macOS) or the system tray (Windows).
 
-**5. Check the connection.** Look for the tools or connectors icon in the message box. **fluent-crm** appears there with its tools listed.
+**5. Check the connection.** Look for the tools or connectors icon in the message box. your FluentCRM server appears there with its tools listed.
 
 >[!Warning]
 > This file must stay valid JSON. A missing comma or an extra one stops Claude Desktop from loading any of your servers. If Claude Desktop starts without your tools, a punctuation slip in this file is the usual reason — paste the file into your AI agent and ask it to check the syntax.
 
 ### Connecting OpenAI Codex
 
-Codex keeps its MCP servers in a configuration file at `~/.codex/config.toml`, written in TOML rather than JSON.
+Codex connects through its settings screen, so there is no file to edit and no Node.js needed.
 
-**1. Copy the snippet** from the **OpenAI Codex** tab in FluentCRM.
+**1. Open the Codex tab in FluentCRM.** Fill in your username and application password, then read the snippet. It lists the values you need: a name, the **Streamable HTTP** transport, the URL, and an `Authorization` header whose value is `Basic` followed by your encoded credentials.
 
-**2. Open `~/.codex/config.toml`.** If the file or the `.codex` folder doesn't exist, create it. On macOS, press <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> in Finder and type `~/.codex` to get there.
+**2. In Codex, go to Settings → Connect to a custom MCP.** Click the **Streamable HTTP** tab first.
 
-**3. Paste the snippet at the end of the file.** TOML blocks stack one after another, so you can add it below whatever is already there without touching the rest. It looks roughly like this:
-
-```toml
-[mcp_servers.fluent-crm]
-command = "npx"
-args = [
-  "-y",
-  "mcp-remote",
-  "https://your-site.com/wp-json/fluent-crm/mcp",
-  "--header",
-  "Authorization: Basic <encoded-credentials>"
-]
-```
-
-**4. Save the file and restart Codex.** Your FluentCRM tools are available in the next session.
-
->[!Note]
-> Always use the snippet FluentCRM generates rather than the example above. Codex has changed its MCP configuration format between versions, and the plugin generates the format that matches the current release.
+**3. Fill in the fields** with the name, URL, and `Authorization` header from the snippet, then click **Save**. Your FluentCRM tools are available in the next session.
 
 ### Other MCP clients
 
@@ -317,13 +304,14 @@ If you see real contacts in the reply, your connection is live and authenticated
 
 ## What your AI agent can actually do
 
-Once connected, your AI client gets access to **25 FluentCRM tools** (including 4 FluentCampaign Pro tools when Pro is active). You don't call these by name. The AI picks the right tool based on what you ask in plain language. Here's a friendly overview of what's available, grouped by area.
+Once connected, your AI client gets access to **25 FluentCRM tools**, plus 3 more email sequence tools when FluentCRM Pro is active. You don't call these by name. The AI picks the right tool based on what you ask in plain language. Here's a friendly overview of what's available, grouped by area.
 
 ## Contacts
 
 Tools that look up, create, edit, or remove people in your CRM.
 
 - **List contacts** (`fluent-crm-list-contacts`) — Search and filter contacts by name, status, tag, list, or any other field.
+- **Get contact filter schema** (`fluent-crm-get-contact-filter-schema`) — Gives the AI the reference for the advanced filters the contact list accepts, so it can build a filter correctly.
 - **Get contact** (`fluent-crm-get-contact`) — Pull a single contact's full profile, including custom fields and notes.
 - **Upsert contact** (`fluent-crm-upsert-contact`) — Create a new contact, or update an existing one if the email already exists.
 - **Bulk upsert contacts** (`fluent-crm-bulk-upsert-contacts`) — Add or update many contacts in one call (handy for imports).
@@ -337,18 +325,18 @@ Tools that look up, create, edit, or remove people in your CRM.
 - *"Add a note on Sarah Lee saying she requested a refund on May 1st."*
 - *"Update `john@example.com`, set their first name to John and tag them as 'Webinar Attendee'."*
 
-## Lists, tags, and segments
+## Lists and tags
 
-Tools for organizing your audience.
+Tools for organizing your audience. Adding a tag or list can start the automations it triggers, which can email contacts.
 
 - **Manage tag** (`fluent-crm-manage-tag`) — Create, rename, or delete tags.
 - **Manage list** (`fluent-crm-manage-list`) — Create, rename, or delete lists.
-- **Apply segments to contacts** (`fluent-crm-apply-segments-to-contacts`) — Add or remove lists and tags for one or many contacts at once.
-- **Estimate dynamic segment** (`fluent-crm-estimate-dynamic-segment`) — Preview how many contacts match a dynamic-segment rule before you save it.
+- **List tags** (`fluent-crm-list-tags`) — Browse the full tag registry, searchable and paginated.
+- **List lists** (`fluent-crm-list-lists`) — Browse the full list registry, searchable and paginated.
+- **Apply tags and lists to contacts** (`fluent-crm-apply-tags-lists-to-contacts`) — Add or remove lists and tags for one or many contacts at once.
 
 **Example prompts:**
 
-- *"How many contacts would match a dynamic segment of subscribed customers who haven't opened an email in 90 days?"*
 - *"Remove the 'Trial' tag from everyone who has the 'Paid Customer' tag."*
 
 ## Campaigns
@@ -359,6 +347,7 @@ Tools for one-off email broadcasts.
 - **Get campaign** (`fluent-crm-get-campaign`) — View one campaign's content, schedule, and stats (sent, opened, clicked).
 - **Upsert campaign** (`fluent-crm-upsert-campaign`) — Draft a new campaign or update an existing draft. If a campaign already has a designed HTML email, the agent can't overwrite it with plain text, so editing it keeps your design.
 - **Change campaign status** (`fluent-crm-change-campaign-status`) — Schedule, send, pause, or archive a campaign. To schedule, give a full date and time. A loose phrase like "Tuesday 10:00" is refused.
+- **Render email preview** (`fluent-crm-render-email-preview`) — Shows the final email with SmartCodes resolved, for a saved campaign or a draft. It sends nothing.
 - **Send test email** (`fluent-crm-send-test-email`) — Send a test version of a campaign to yourself or a teammate.
 - **Send email to contact** (`fluent-crm-send-email-to-contact`) — Send a one-off transactional email to a single contact.
 
@@ -385,6 +374,9 @@ Tools for your automation funnels and the people enrolled in them.
 - *"Remove `jane@example.com` from the 'Abandoned Cart Recovery' automation."*
 
 ## Email sequences
+
+>[!Note]
+> These tools require **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 Tools for your drip-style sequences.
 
@@ -416,10 +408,10 @@ Application Passwords are scoped to a single connection, so revoking one only di
 ## Troubleshooting
 
 - **"Adapter Required" badge still showing after install.** Hard-refresh the settings page. If it persists, go to **Plugins** and confirm **FluentHub** is both installed and **Active**.
-- **Tools available shows 0.** Make sure the **Enable MCP for AI Agents** toggle is on. The count refreshes the moment the adapter reconnects.
+- **Available Tools shows 0.** Make sure the **Enable MCP for AI Agents** toggle is on. The count refreshes the moment the adapter reconnects.
 - **"Unauthorized" error in the AI client.** The username or Application Password is wrong. Re-generate the password (copy it immediately) and paste it back into the Connect a client panel, then re-copy the snippet into your AI client.
 - **FluentCRM tools not appearing in the AI client.** Restart the client fully after running the connect command or saving the config file. Closing the window usually isn't enough — quit Claude Desktop from the menu bar or system tray and reopen it.
-- **Claude Desktop or Codex shows a "server failed to start" error.** Node.js is probably missing. Run `node -v` in your terminal; if you get "command not found", install the LTS release from [nodejs.org](https://nodejs.org) and restart the client.
+- **Claude Desktop shows a "server failed to start" error.** Node.js is probably missing. Run `node -v` in your terminal; if you get "command not found", install the LTS release from [nodejs.org](https://nodejs.org) and restart the client.
 - **Claude Desktop loses all its MCP servers after an edit.** `claude_desktop_config.json` has a JSON syntax error, usually a missing or extra comma. Paste the file into your AI agent and ask it to fix the syntax.
 - **The AI app reports `invalid_param` or `unknown_param`.** The agent sent a value the tool doesn't accept, or a parameter the tool doesn't have. FluentCRM refuses both instead of guessing, and the error lists the allowed values. Ask the agent to retry with those.
 - **Connection works locally but not in production.** Confirm the **Endpoint URL** in Status uses the same scheme (`http` or `https`) and domain your AI client is configured with. WordPress Application Passwords also require a reachable REST API at `/wp-json/`.

@@ -26,24 +26,24 @@ https://www.youtube.com/watch?v=RuAb-51Z4zs
 
 **Ecommerce:**
 
-1.  WooCommerce
-2.  Easy Digital Downloads
+1.  WooCommerce *(Pro)*
+2.  Easy Digital Downloads *(Pro)*
 3.  [FluentCart](/fluentcart-integration-with-fluentcrm)
 4.  SureCart *(Pro)*
 
 **Learning Management Systems:**
 
-1.  LifterLMS
-2.  LearnDash
+1.  LifterLMS *(Pro)*
+2.  LearnDash *(Pro)*
 3.  TutorLMS *(Pro)*
 4.  LearnPress *(Pro)*
 
 **Membership Integrations:**
 
-1.  Paid Memberships Pro
-2.  MemberPress
+1.  Paid Memberships Pro *(Pro)*
+2.  MemberPress *(Pro)*
 3.  Wishlist Member *(Pro)*
-4.  Kadence Memberships (formerly Restrict Content Pro)
+4.  Kadence Memberships (formerly Restrict Content Pro) *(Pro)*
 
 **Community & Productivity:**
 
