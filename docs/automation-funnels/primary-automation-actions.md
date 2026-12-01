@@ -12,6 +12,9 @@ This article will provide detailed information about all **Primary** Actions of 
 
 ## All Primary Actions
 
+>[!Note]
+> Wait, Apply/Remove Company, Apply/Remove List and Apply/Remove Tag work in FluentCRM Free. **Add Notes & Activity**, **Update Contact Property**, **Outgoing Webhook**, **Split (A/B Testing)**, **Cancel Automations** and **End This Automation Here** require **FluentCRM Pro** and show as locked in Free. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 To learn how you can use all the **Primary Actions** in your **FluentCRM**, follow the steps with screenshots below –
 
 First, go to the **Automation** section from the **FluentCRM Navbar**, and open your **desired** **Automation** by clicking on its title.  
@@ -37,7 +40,7 @@ This action lets you define a time span before executing the next action. It is 
 
 Here are the Settings of the Wait X Days/Hours action:
 
--   **Interval Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it that suit your needs.
+-   **Internal Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it that suit your needs.
 
 -   **Internal Description**: A **description** **of the action** will also be automatically added as a Subtitle. You can also change it suit to your needs.
 
@@ -55,10 +58,10 @@ You can also **Delete** the action by clicking the **Trash** **Icon** if needed.
 
 #### A. Wait by Period
 
-Use this option to set the waiting time between actions based on Days, Hours, or Minutes.
+Use this option to set the waiting time between actions based on Months, Days, Hours, or Minutes.
 
--   **Wait Time**: Provide a **Numerical Value** based on how many Days/Hours/Minutes delay you want between actions.
--   **Wait Time Unit**: Select the **Unit of Waiting Time** as **Days/Hours/Minutes** by clicking the **Dropdown Arrow** according to your needs. 
+-   **Wait Time**: Provide a **Numerical Value** based on how many Months/Days/Hours/Minutes delay you want between actions.
+-   **Wait Time Unit**: Select the **Unit of Waiting Time** as **Months**, **Days**, **Hours** or **Minutes** by clicking the **Dropdown Arrow** according to your needs. 
 
 ![Wait by period](/automation-funnels/primary-automation-actions/action-4.webp)
 
@@ -78,14 +81,14 @@ Once you specify the Date and Time, click the **Ok** button.
 
 Use this option if you want to set the waiting time between actions for a specific day at a specific time.
 
--   **Wait until the next Day(s) of the week**: Check the box to select the desired **Day/s.**
+-   **Wait until the next selected weekday**: Check the box to select the desired **Day/s.**
 -   **Time of the Day**: A time selector to choose the time for the selected **Day/s.**
 
 ![Wait by weekday](/automation-funnels/primary-automation-actions/action-6.webp)
 
 #### D. Wait by Custom Field
 
-With this option, you can set wait times between actions based on a **Custom Contact Field** of **Contact/s**. For instance, if you choose **Contact’s Next Date of Birth**, the automation will pause until that specific date.
+With this option, you can set wait times between actions based on a **Custom Contact Field** of **Contact/s**. For instance, if you choose **Contact's next birthday** in the **Select Contact's Custom Field** dropdown, the automation will pause until that date. If the field is empty or holds a past date, the contact waits 1 minute by default.
 
 > To learn more about **Custom Contact Fileds**, read this [Documentation](/global-custom-contact-fields).
 
@@ -98,7 +101,7 @@ After selecting this **Action**, a tab will appear on the right-hand side with o
 
 #### Here are the Settings of the Apply Company action:
 
--   **Interval Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it to suit your needs.
+-   **Internal Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it to suit your needs.
 
 -   **Internal Description**: A **description** **of the action** will also be automatically added as a Subtitle. You can also change it to suit your needs.
 
@@ -184,12 +187,15 @@ Once you are done, click the **Save Settings** button to save all your changes.
 
 ![Remove from tag](/automation-funnels/primary-automation-actions/action-13.webp)
 
-### 8\. Add Notes & Activities
+### 8\. Add Notes & Activity
+
+>[!Note]
+> This action requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 This action lets you add notes or activities to the contact profile after the automation starts.   
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
-Here are the Settings of the Add Notes & Activities action:
+Here are the Settings of the Add Notes & Activity action:
 
 -   **Select Activity Type**: Select the activity type from the dropdown list using the **Dropdown Arrow** that you want to run within this automation funnel. For, example, I selected the Note activity. You can select Call, Email, Meeting, etc. as per your needs.
 
@@ -205,12 +211,15 @@ Once you are done, click the **Save Settings** button to save all your changes.
 
 ### 9\. Update Contact Property
 
+>[!Note]
+> This action requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 This action lets you update custom fields or a few main properties of contact after the automation starts.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
 Here are the Settings of the Update Contact Property action:
 
--   **Select contact properties that you want to update:** With this option, you can select the contact **Property** and the proper **Value** of that property from the dropdown list by clicking the **Dropdown Arrow**. You can add as many properties as you want by clicking the **+Add More** button, and delete any existing property by clicking the **Trash Icon**.
+-   **Set up the contact properties you want to update:** With this option, you can select the contact **Contact Property** and the proper **Property Value** from the dropdown list by clicking the **Dropdown Arrow**. You can add as many properties as you want by clicking the **+Add More** button, and delete any existing property by clicking the **Trash Icon**.
 
 > To learn the use of the First Two setting options mentioned in the screenshot below, read this **[Section](/primary-automation-actions/#here-are-the-settings-of-the-apply-company-action)**.
 
@@ -219,6 +228,9 @@ Once you are done, click the **Save Settings** button to save all your changes.
 ![Update contact property](/automation-funnels/primary-automation-actions/action-16.webp)
 
 ### 10\. Outgoing Webhook
+
+>[!Note]
+> This action requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 This action lets you send data to an external server via the GET or POST Method after the automation starts.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
@@ -238,7 +250,7 @@ You can also test your webhook by clicking the **Send Test Webhook** button.
 
 -   **Request Format**: Select your request format either **JSON** or **Form** by checking the desired box.
 
--   **Request Body**: The request body of the webhook is the data to be sent to the remote source. You can choose either **Full Subscriber Data (Raw)** or **Custom Data** as the request body. If you select **Custom data,** you will get the **Request Body Data** option to map the data for custom sending data type using the below fields. 
+-   **Request Body**: The request body of the webhook is the data to be sent to the remote source. You can choose either **Full Contact Data (Raw)** or **Custom Data** as the request body. If you select **Custom data,** you will get the **Request Body Data** option to map the data for custom sending data type using the below fields. 
 
 1.  **Data Key**: The key mapped to the remote source will accept the sent data value.
 2.  **Data Value**: The value from FluentCRM you are going to send to the remote source against the Data Key. You can use the **SmartCodes** by clicking the **Three-dot-icon**.
@@ -253,18 +265,21 @@ An example of these additional headers is shown in the screenshot below:
 
 If you don’t want to add headers, simply check the **No Headers** box.
 
--   **Send Data as Background Process**: Check this option if you have a lot of tasks running, you may want to enable the option to Send Webhook Data as Background Process. However, unchecking this option is recommended so that the webhook data is sent immediately.
+-   **Send data as a background process**: The checkbox reads **Send data as a background process (enable this if you have many tasks)** and is checked by default. Leave it checked when you have many tasks running. Uncheck it if you want the webhook data sent immediately.
 
 ### 11\. Split (A/B Testing)
+
+>[!Note]
+> This action requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 This action lets you evenly split the contacts or choose how to distribute them after the automation starts.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
 Here are the Settings of the Split (A/B Testing) action:
 
--   Path A Contact Split (%): Set the **percentage** of **Path A** to distribute contacts for testing conditions and benchmarking to find the most effective approach.
+-   **Contacts assigned to path A (%)**: Set the **percentage** of **Path A** to distribute contacts for testing conditions and benchmarking to find the most effective approach.
 
--   **Path B Contact Split (%)**: Set the **percentage** of **Path B** to distribute contacts for testing conditions and benchmarking to find the most effective approach.
+-   **Contacts assigned to path B (%)**: Set the **percentage** of **Path B** to distribute contacts for testing conditions and benchmarking to find the most effective approach.
 
 > To learn the use of the First Two setting options mentioned in the screenshot below, read this **[Section](/primary-automation-actions/#here-are-the-settings-of-the-apply-company-action)**.
 
@@ -272,14 +287,17 @@ Once you are done, click the **Save Settings** button to save all your changes.
 
 ![Split (A/B testing)](/automation-funnels/primary-automation-actions/action-18.webp)
 
-### 12\. Cancel Automation
+### 12\. Cancel Automations
+
+>[!Note]
+> This action requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 This action lets you select which automations will be canceled from the contacts after the automation starts.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
-Here are the Settings of the Cancel Automation action:
+Here are the Settings of the Cancel Automations action:
 
--   **Select Automation that you want to cancel**: Select the other **Automation/s** you want to cancel reaching this point for the contact.
+-   **Select Automations that you want to cancel**: Select the other **Automation/s** you want to cancel reaching this point for the contact.
 
 > To learn the use of the First Two setting options mentioned in the screenshot below, read this **[Section](/primary-automation-actions/#here-are-the-settings-of-the-apply-company-action)**.
 
@@ -287,14 +305,17 @@ Once you are done, click the **Save Settings** button to save all your changes.
 
 ![Cancel automations](/automation-funnels/primary-automation-actions/action-19.webp)
 
-### 13\. End This Funnel Here
+### 13\. End This Automation Here
+
+>[!Note]
+> This action requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 After choosing this action, this automation will be marked as completed at this point for contacts.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
-Here are the Settings of the End This Funnel Here action:
+Here are the Settings of the End This Automation Here action:
 
--   **Interval Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it to suit your needs.
+-   **Internal Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it to suit your needs.
 -   **Internal Description**: A **description** **of the action** will also be automatically added as a Subtitle. You can also change it to suit your needs.
 
 Once you are done, click the **Save Settings** button to save all your changes.

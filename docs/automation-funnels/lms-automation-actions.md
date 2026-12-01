@@ -11,6 +11,9 @@ order: 0
 
 In this guide, we will walk through the LMS action flow using the currently available action screens.
 
+> [!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 > To use LMS actions, install and activate your LMS plugins first. You can also review these integration guides:
 > - [LearnDash Integration](/learndash-integration-with-fluentcrm)
 > - [LifterLMS Integration](/lifterlms-integration-with-fluentcrm)
@@ -42,12 +45,12 @@ The LMS action groups are:
 
 The available LifterLMS actions are:
 
-- **Enroll To Course**
+- **Enroll in Course**
 - **Remove From a Course**
-- **Enroll To a Membership Group**
-- **Remove From a LMS Membership**
+- **Enroll in a Membership Group**
+- **Remove From an LMS Membership**
 
-### Enroll To Course
+### Enroll in Course
 
 Use this action to enroll the contact into a selected course.
 
@@ -56,8 +59,8 @@ Main fields:
 - **Internal Label**: Name of this action step.
 - **Internal Description**: Optional subtitle/description.
 - **Select Course to Enroll**: Choose the target course.
-- **Do not enroll if contact is not an existing WordPress user**: Restricts enrollment to existing users only.
-- **Send default WordPress welcome email for new users**: Sends WP welcome email when user creation happens.
+- **Do not enroll if the contact is not an existing WordPress user**: Restricts enrollment to existing users only.
+- **Send the default WordPress welcome email to new WordPress users**: Sends the WordPress welcome email when a new user is created.
 
 Click **Save Settings** when done.
 
@@ -71,13 +74,13 @@ Main fields:
 
 - **Internal Label**
 - **Internal Description**
-- **Select a Course that you want to remove from**
+- **Select the course to remove the contact from**
 
 Click **Save Settings** when done.
 
 ![Remove from a course in LifterLMS](/automation-funnels/lms-automation-actions/Remove-from-a-Course-in-LifterLMS-5.webp)
 
-### Enroll To a Membership Group
+### Enroll in a Membership Group
 
 Use this action to enroll contacts into a selected LifterLMS membership group.
 
@@ -86,14 +89,14 @@ Main fields:
 - **Internal Label**
 - **Internal Description**
 - **Select LifterLMS Membership Group to Enroll**
-- **Do not enroll if contact is not an existing WordPress user**
-- **Send default WordPress welcome email for new users**
+- **Do not enroll if the contact is not an existing WordPress user**
+- **Send the default WordPress welcome email to new WordPress users**
 
 Click **Save Settings** when done.
 
 ![Enrol to a group in LifterLMS](/automation-funnels/lms-automation-actions/Enroll-to-a-group-in-LifterLMS-6.webp)
 
-### Remove From a LMS Membership
+### Remove From an LMS Membership
 
 Use this action to remove contacts from a selected LifterLMS membership group.
 
@@ -101,7 +104,7 @@ Main fields:
 
 - **Internal Label**
 - **Internal Description**
-- **Select a Membership Group that you want to remove from**
+- **Select the membership group to remove the contact from**
 
 Click **Save Settings** when done.
 
