@@ -9,6 +9,9 @@ order: 0
 
 In FluentCRM, the **Advanced Filter** option helps you find and segment contacts using more specific conditions. This feature allows you to filter contacts based on different types of data, including both static information (such as contact details) and dynamic data that changes through contact activity or FluentCRM actions.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) Without Pro, the switch has no label, and turning it on opens a **Pro Feature** dialog.
+
 You can find the **Advanced Filter** option in the [**Contacts Dashboard**](/contacts-dashboard). When you turn on the **Advanced Filter** toggle, additional filtering options will appear, similar to the example shown in the screenshot.
 
 ![contacts fluentcrm 7](/grow-your-audience/advanced-filter/Contacts-FluentCRM-7.webp)
@@ -18,7 +21,7 @@ Using these options, you can:
   * Add data fields with **AND or OR** conditions
   * **Apply filters** once you have selected your conditions
   * Remove a data field using the **Delete** (recycle bin) icon
-  * **Clear all** applied filters if needed
+  * **Clear filters** to remove all applied filters if needed
 
 To begin creating a filter, click the **+ Add Property** button. This will display several groups of data fields that you can use to build your filtering conditions. We will explore these groups one by one in the following sections.
 
@@ -33,19 +36,20 @@ The available data properties and their short descriptions are:
 1.  **General Properties:** This is a general searchable filter that will let you filter by **Email**, **First Name**, **Last Name**, **Address Line 1** & **2**, **Postal Code**, **City**, **State**, **Country**, **Phone**, and **Status** with this single parameter.
 2.  **First Name:** First Name of the contact.
 3.  **Last Name:** Last Name of the contact.
-4.  **Email Address:** Email Address of the contact. This is false the minimum required field to add a contact in the FleuntCRM.
+4.  **Email:** Email address of the contact. It is the minimum required field to add a contact in FluentCRM.
 5.  **Address Line 1:** The primary address field and also the minimum or default field to store the address information of the contact.
 6.  **Address Line 2:** Alternative field to store additional address information.
 7.  **City:** City of the contact.
 8.  **State:** State of the contact.
 9.  **Postal Code:** Postal Code information of the contact.
 10.  **Country:** Country of the contact.
-11.  **Phone/ Mobile:** Phone or Mobile Number that may contain or not contain the country code depending on how you added the information.
+11.  **Phone:** Phone or Mobile Number that may contain or not contain the country code depending on how you added the information.
 12.  **WP User ID:** The WordPress User ID of the contact if the contact is present in the WordPress user list.
 13.  **Name Prefix(Title):** Mr, Mrs, and Ms depending on the person’s designation.
 14.  **Source:** The source of the contact like Woocommerce, Fluent Forms, or other sources. You can also update or add source information while [importing the user](/import-contacts-into-fluentcrm/#Importing-Contacts-from-CSV-File). If you are using a [CSV file to import](/import-contacts-into-fluentcrm/#Importing-Contacts-from-CSV-File) please add a source column in the CSV file.
 15.  **Last Activity:** The Last Activity field in FluentCRM provides a consolidated view of WordPress user logins and interactions with email campaigns, such as email click activities.
 16.  **Created At:** The date and time when the user was created in the FluentCRM.
+17.  **Date of Birth:** The contact's date of birth (a date filter).
 
 ![contacts fluentcrm 1 1](/grow-your-audience/advanced-filter/Contacts-FluentCRM-1-1.webp)
 
@@ -57,6 +61,9 @@ The available data properties and their short descriptions are:
 2.  **Type:** The contact type of the user is either **Customer** or **Lead**.
 3.  **Tags:** Tags that are available in the FluentCRM.
 4.  **Lists:** Lists that are available in the FluentCRM.
+5.  **WP User Role:** The WordPress user role of the contact. Make sure your users are synced with your FluentCRM contacts.
+
+When the [Company module](/company-module) is on, this group also offers **Company**, **Company - Industry** and **Company - Type**.
 
 ![contacts segment](/grow-your-audience/advanced-filter/Contacts-segment.webp)
 
@@ -65,13 +72,15 @@ The available data properties and their short descriptions are:
 The available data properties and their short descriptions are:
 
 1.  **Last Email Sent:** The last date of the email sent to contacts.
-2.  **Last Email Open:** The last date when the contacts opened any email sent to them.
+2.  **Last Email Opened:** The last date when the contacts opened any email sent to them.
 3.  **Last Email Clicked:** The last date when the contacts clicked any links from emails sent to them.
-4.  **Did not clicks:** This filter will show the contacts who didn’t click the link of your email.
-5.  **Opened:** It will show the contacts who opened your email.
-6.  **Did not open yet:** It will show the contacts who still don't open your email.
-7.  **In (Email Sent):** Show the result of contacts to whom you sent the emails.
-8.  **Not in (Regardless of status):** Shows the result of contact or contacts you didn’t send emails to.
+4.  **Campaign Email -:** Pick a campaign, then choose one of these conditions:
+    * **link clicked:** Contacts who clicked a link in that campaign's email.
+    * **did not click:** Contacts who didn’t click a link in it.
+    * **opened:** Contacts who opened it.
+    * **did not open yet:** Contacts who haven't opened it.
+    * **in (email sent):** Contacts to whom you sent it.
+    * **not in (regardless of status):** Contacts you didn’t send it to.
 
 ![contacts fluentcrm 2 1](/grow-your-audience/advanced-filter/Contacts-activities.webp)
 
@@ -88,6 +97,9 @@ FluentCRM integrates with popular WordPress plugins like Woocommerce, LearnDash,
 ### FluentCommunity
 
 Filter your contacts based on their participation and standing within your community platform:
+
+>[!Note]
+> These filters come from **FluentCommunity Pro**, which must be active alongside FluentCRM Pro.
 
 1. **Space Membership:** Filter contacts based on the specific Spaces they have joined within your community.
 2. **Course Enrollment:** Filter and segment contacts based on the specific courses they are currently enrolled in or have access to.
@@ -134,6 +146,7 @@ The available data properties and their short descriptions are:
 7.  **Purchased Tags:** Product Tags assigned to purchased products available in the orders against the customer.
 8.  **Used Coupons:** Any used coupons in the purchased order against the customer.
 9.  **Purchased Product Variations**: Filter contacts based on their purchased WooCommerce product variations.
+10.  **Is a customer?:** Whether the contact is a WooCommerce customer.
 
 **Picking products:** The product selectors, such as **Purchased Products**, list only **published** products, so drafts and private items don't clutter the choice. A filter you saved earlier keeps working and keeps showing its product's name, even if that product has since become a draft.
 
@@ -152,13 +165,11 @@ The available data properties and their short descriptions are:
 5.  **Enrollment Categories:** The Categories that are available on the Enrolled List for any contact.
 6.  **Enrollment Tags:** The Tags that are available on the Enrolled List for any contact.
 7.  **Completed Lessons:** The lessons a contact has finished. See [Completed Lessons](#completed-lessons-lms-filter) below.
+8.  **Is a student?:** Whether the contact is a LearnDash student.
 
 ![contacts fluentcrm 8](/grow-your-audience/advanced-filter/Contacts-FluentCRM-8.webp)
 
 ### Completed Lessons (LMS Filter)
-
->[!Note]
-> This filter requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 **Completed Lessons** finds contacts by the specific lessons they have finished. It's available for **LearnDash**, **LifterLMS**, **LearnPress**, and **TutorLMS**, so you can follow up with students who reached a certain point in a course, or nudge the ones who haven't.
 
@@ -170,7 +181,7 @@ The available data properties and their short descriptions are:
    - **Does not include (in any):** Contacts who completed none of the selected lessons.
    - **Includes none of (match all):** Also contacts who completed none of the selected lessons. It returns the same contacts as **Does not include (in any)**.
 4. Search for lessons by title and select one or more.
-5. Click **Filter**.
+5. Click **Apply Filters**.
 
 A few behaviors are worth knowing:
 
@@ -188,18 +199,18 @@ If the option appears greyed out, that LMS isn't enabled for filtering in Fluent
 
 ## Filter Conditions
 
-All of the above **Data Properties** can be used to filter out contacts depending on the available data. There are various conditions that can be applied to those available data such as **Equal**, **Does not equal**, **Includes**, **Does not Include**, **Before**, **After**, etc. and they are discussed below:
+All of the above **Data Properties** can be used to filter out contacts depending on the available data. There are various conditions that can be applied to those available data such as **equals**, **does not equal**, **includes**, **does not include**, **before**, **after**, etc. and they are discussed below:
 
 ### Textual Conditions
 
 The available conditional properties that can be applied with the filter are:
 
- * **Equal:** Give a value, for an item to be displayed in the view, its property value must include the same text that was supplied. 
- * **For example,** if you input “London” then **FluentCRM** will filter the contact or contacts that have or contain “London” against that **Text-based** Contact Field.
+ * **equals:** Matches an exact value. The property value must be exactly the text you supplied.
+ * **For example,** if you input “London” then **FluentCRM** will filter the contact or contacts whose **Text-based** Contact Field is exactly “London”.
  * **Does not equal:** Give a value, for an item to be displayed in the view, its property value cannot include the precise text that was supplied. There will also be records that have no value for the property.
  * **For example,** if you input “London” **then FluentCRM** will filter the contact or contacts that don’t contain “London” against that **Text-based** Contact Field.
- * **Includes:** You'll see results that correspond to your input and comparable outcomes.
- * **E.g.:** When you enter "Regular," all the results that match the word or a particular letter in the term will be shown.
+ * **includes:** Matches any value that contains the text you entered.
+ * **E.g.:** When you enter "Regular," every value that contains "Regular" is shown.
  * **Does not include:** Doesn't include means that the word or letter you type will not be shown.
  * **E.g.:** When you enter "Regular," neither the matching results nor those that include a letter from the word "Regular" will be displayed.
  * **Empty:** Empty is for an option that shows the empty field results. **For example,** Your contact text information contains an empty area that will display the outcome of the selected contact or contacts.  
@@ -211,10 +222,14 @@ The available conditional properties that can be applied with the filter are:
 
 The available conditional properties that can be applied with the filter are:
 
-**Includes in:** This filter will display your inputs as choices, from which you must choose to filter your results.  
-**Not includes in:** Doesn’t include will not show the result of the option you selected it will show the other results you input in the field.
+**is one of:** This filter will display your inputs as choices, from which you must choose to filter your results.  
+**is not one of:** Doesn’t include will not show the result of the option you selected it will show the other results you input in the field.
 
 ![contacts fluentcrm 2 ](/grow-your-audience/advanced-filter/Contacts-FluentCRM-2-2.webp)
+
+### Date Conditions
+
+Date properties (such as **Created At** or **Last Email Opened**) offer **before**, **after**, **on the date**, **older than (days)** and **within the last (days)**. The activity dates also offer **Never Opened** or **Never Clicked**.
 
 ### Numeric Conditions
 
@@ -233,10 +248,11 @@ The available conditional properties that can be applied with the filter are:
 
 The available conditional properties that can be applied with the filter are:
 
- * **Include:** It will show you the contacts that match your input tags. **For example,** if you have selected the tag “Shirt” it will show you the results of contacts that have the tag “Shirt”.
- * **Does not Include (In any):** Doesn’t show the result on the tag you have included on your field. **For example,** if you have selected the tag “Student” it will show you the results of contacts that don’t have the tag “Student”.
- * **Includes of all:** will display the contacts for you according to the tag you entered. **For example,** if you input two tags like “Shirt” and “T-shirt” you will see the contacts that have these two tags.  
- * **Includes none of (Match all):** Includes only the tags you have given and will not show in the result.
+ * **includes:** It will show you the contacts that match your input tags. **For example,** if you have selected the tag “Shirt” it will show you the results of contacts that have the tag “Shirt”.
+ * **does not include (in any):** Doesn’t show the result on the tag you have included on your field. **For example,** if you have selected the tag “Student” it will show you the results of contacts that don’t have the tag “Student”.
+ * **includes all of:** will display the contacts for you according to the tag you entered. **For example,** if you input two tags like “Shirt” and “T-shirt” you will see the contacts that have these two tags.  
+ * **includes none of (match all):** Includes only the tags you have given and will not show in the result.
+ * **Empty** and **Not Empty:** Tags and Lists also offer these two conditions, to find contacts with no tags (or lists) or with at least one.
 
 ![contacts fluentcrm](/grow-your-audience/advanced-filter/Contacts-FluentCRM.webp)
 

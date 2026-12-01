@@ -38,6 +38,9 @@ To add company details, simply click the **\+ Add Company** button and a pop-up 
 You can also import company details from a CSV file by clicking the **More Actions > Import** button.  
 Or, conveniently export company details to a CSV file by clicking the **More Actions > Export** button.
 
+>[!Note]
+> Importing and exporting companies requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license) Without Pro, **Import** shows a **Pro Feature** prompt, and **Export** does not produce a file.
+
 ![add company, import, and export button](/grow-your-audience/company-module/Add-company-Import-and-Export-button-scaled.webp)
 
 After providing all the necessary information, click the **Create Company** button.
@@ -47,23 +50,23 @@ After providing all the necessary information, click the **Create Company** butt
 >[!Note]
 > When the Company Module is enabled, new contacts created through a Fluent Forms submission are also synced with their company, so you don't have to assign them by hand.
 
-Once you add the company, you will get Three major options. These are:
+Once you add the company, you will see two tabs, **Contacts** and **Notes & Activities**. Custom fields sit in a **Custom Data** panel in the company sidebar.
 
-> **Contacts** is for adding and organizing the contacts under a single company, and **Notes & Activities** and **Custom Fields** for adding the essential information to the company.
+> **Contacts** is for adding and organizing the contacts under a single company. **Notes & Activities** and **Custom Data** hold the essential information for the company.
 
 -   Contacts
 -   Notes & Activities
--   Custom Fields
+-   Custom Data
 
 ### Contacts 
 
 Now, you can easily add contacts for the added companies. To learn how to add contacts, follow the screenshots below – 
 
-Click the **+** **Contacts** button, and a pop-up will appear. 
+Click the **Add Contact** button, and the **Add Contact & Assign** dialog will appear. 
 
 ![+ contacts button](/grow-your-audience/company-module/Contacts-button-scaled.webp)
 
-Here, you can **Add Existing contacts** or **Create new** ones for the company from the pop-up window.
+Here, you can use the **Add Existing** or **Create New** tab to add existing contacts or create new ones for the company from the pop-up window.
 
 ![add existing or create new button](/grow-your-audience/company-module/Add-Existing-or-Create-New-button-scaled.webp)
 
@@ -82,14 +85,14 @@ Here, you can add notes for the company from the pop-up window.
 
 ![create note popup page](/grow-your-audience/company-module/Create-note-popup-page-scaled.webp)
 
-### Custom Fields
+### Custom Data
 
 FluentCRM doesn’t have any designated field for adding additional data to your company details. But you can do it easily with the **Custom Field** feature of FluentCRM.
 
 > [!Note]
 > The data for the **Custom Fields under** **Companies** are **independent from** the **Individual Contacts’ Custom Fields** data.
 
-From the left sidebar, click the **Add Custom Fields** button, and a pop-up page will appear on the right-hand side.
+In the **Custom Data** panel in the left sidebar, click the **Configure** button, and a pop-up page will appear on the right-hand side.
 
 ![custom field button](/grow-your-audience/company-module/Custom-Field-button-scaled.webp)
 

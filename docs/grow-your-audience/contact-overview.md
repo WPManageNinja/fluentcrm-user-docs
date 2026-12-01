@@ -34,7 +34,7 @@ Located directly under the header, this section displays the segments the contac
 ### 3. Stats & External Info (Right Sidebar)
 
  * **Additional Information:** Shows the number of companies the contact is associated with.
- * **Course Enrollments:** If you use LearnDash or LMS this section shows active courses and their progress status (e.g., "Not Started" or "Completed").
+ * **Course Enrollments:** If you use LearnDash or LMS this section shows active courses and their progress status (e.g., "Not Started" or "Completed"). This section requires **FluentCRM Pro**.
 
 ## Information Tabs
 
@@ -59,9 +59,9 @@ The Emails tab is your command center for tracking and managing all email commun
 This section serves as a comprehensive log of every individual email the contact has received. It allows you to monitor engagement and verify delivery at a glance.
 
  * **Log Details:** You can view the Subject of the email, the Date and time it was sent, and its current Status (e.g., Sent, Opened, or Clicked).
- * **Filtering:** Use the **Filter** icon (indicated by the purple arrow in the image) to quickly sort through the history to find specific campaigns or transactional emails.
- * **One-to-One Communication:** By clicking the **Send Email** button, you can compose and send a personal, direct email to the contact immediately. Note that this feature is available only for contacts with a Subscribed status.
- * **Resending & Previewing:** By clicking the **three-dot** menu icon on any sent email, you have the option to preview the content exactly as it was sent or resend the email to the contact if they missed it.
+ * **Filtering:** Use the **Filter** icon (indicated by the purple arrow in the image) to narrow the history. The filter offers **All**, **Opened**, **Clicked** and **Unopened**.
+ * **One-to-One Communication:** By clicking the **Send Email** button, you can compose and send a personal, direct email to the contact immediately. The button appears only with FluentCRM Pro, and it is enabled only for contacts with a **Subscribed** or **Transactional** status.
+ * **Resending & Previewing:** By clicking the **three-dot** menu icon on any sent email, you have the option to preview the content exactly as it was sent or resend the email to the contact if they missed it. Resending requires **FluentCRM Pro**.
 
 ![email contact fluentcrm](/grow-your-audience/contact-overview/email-2.webp)
 
@@ -70,9 +70,12 @@ This section serves as a comprehensive log of every individual email the contact
 
 Email sequences are scheduled series of emails (drips) that go out over time. This section displays all sequences the contact is currently enrolled in or has previously completed.
 
- * **Tracking Progress:** The table shows the Sequence Name, when the contact Started At, the scheduled date for the Next Email, and the current Status.
+>[!Note]
+> The **Email Sequences** and **Automation** sections on the Emails tab require **FluentCRM Pro**. Without Pro, they do not appear. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
+ * **Tracking Progress:** The **Email Sequence** column names the sequence. The table also shows when the contact Started At, the scheduled date for the Next Email, and the current Status.
  * **Manually Adding a Sequence:** To enroll a contact in a new drip series, click the **Add Sequence** button. A popup will appear titled **Select Sequence**. Now, choose your desired sequence from the dropdown menu and click the **Add To Sequence** button.
- * **Removing from Sequence:** If you wish to stop a sequence for this specific contact, you can delete this sequence by clicking the three-dot icon Dlete option. 
+ * **Removing from Sequence:** If you wish to stop a sequence for this specific contact, you can delete this sequence by clicking the three-dot icon and choosing **Delete**.
 
 ![Email Sequences](/grow-your-audience/contact-overview/email-sequences-3.webp)
 
@@ -80,25 +83,29 @@ Email sequences are scheduled series of emails (drips) that go out over time. Th
 
 This section tracks the contact’s journey through your complex automation funnels, which trigger based on specific behaviors or conditions.
 
- * **Automation Status:** View the Automation Name, Started At date, the Next Step they are waiting for, and the overall Status (e.g., Completed or Active).
+ * **Automation Status:** View the automation progress (the first column header reads **Email Sequence**), Started At date, the Next Step they are waiting for, and the overall Status (e.g., Completed or Active).
  * **Manually Triggering an Automation:** If you want to force-start a contact into an automation funnel:
    - Click the **Add Automation** button.
    - In the **Select Automation** popup, choose the relevant **Automation Funnel** from the dropdown.
-   - Click **Add To Automation** to confirm.
- * **Managing Entry:** Just like sequences, you can manually remove a contact from any active automation by clicking the Delete icon if you no longer want them to proceed through the remaining steps.
+   - Click **Add to automation** to confirm.
+ * **Managing Entry:** Open the **More actions** menu on a row to **Advance Step**, **Resume**, **Cancel** or **Delete** the contact's run. Use **Delete** to remove the contact from an automation if you no longer want them to proceed through the remaining steps.
 
 ![Automation contact fluentcrm](/grow-your-audience/contact-overview/Automation-4.webp)
 
-### SMS
+### Message
 
-The SMS tab allows you to view and manage all SMS activities for a specific contact.
+>[!Note]
+> This tab requires **FluentCRM Pro**. It is part of the Pro Messaging module and appears only when a messaging channel (SMS or WhatsApp) is active. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
-On the left side, you will see the SMS Stats, which show the total number of messages sent under different categories:
+The **Message** tab allows you to view and manage SMS activities for a specific contact. When both SMS and WhatsApp are active, an **SMS** / **WhatsApp** switch at the top picks the channel. The rest of this section describes the **SMS** channel.
 
- * **All SMS:** Total messages sent
+Use the type filter to narrow the history by message type:
+
+ * **All Types:** Every message
  * **Campaign:** Messages sent through campaigns
  * **Automation:** Messages sent through automation workflows
  * **Custom SMS:** Messages sent manually
+ * **Incoming:** Messages the contact sent to you
 
 In the main section, you can view the contact’s SMS history. If no messages have been sent yet, it will display a message saying no SMS history is available for this contact.
 
@@ -107,6 +114,7 @@ At the bottom, there is a message box where you can write and send a new SMS dir
 >[!Note]
 > To send SMS, you must have an active SMS gateway integration (like Twilio or amazon SNS) configured in your FluentCRM settings. Additionally, the contact must have an SMS Subscribed status to receive marketing messages.
 
+<!-- TODO(screenshots): sms-5.webp is outdated: the tab is now titled Message, and the left-side SMS Stats counts are replaced by an All Types filter. Retake. Update later. -->
 ![SMS](/grow-your-audience/contact-overview/sms-5.webp)
 
 ### Purchases
@@ -132,7 +140,7 @@ The main table in the center lists every single order.
  * **Status:** Tells you if the order is Processing, Completed, or still a Checkout Draft (meaning they started to buy but didn't finish).
  * **Total:** Shows how much they paid and how many items were in that order.
  * **View Order:** Click the small **Link** icon to go directly to the full order page in WooCommerce.
- * **Re-Sync:** Click this button to make sure the information is up-to-date if you just made a change.
+ * **Re-Sync:** Click this button to make sure the information is up-to-date if you just made a change. The button requires **FluentCRM Pro**.
 
 ![Purchase](/grow-your-audience/contact-overview/purchase-6.webp)
 
@@ -158,10 +166,10 @@ The Notes tab is like a digital notebook for each contact. It allows you to keep
 
 #### Contact Notes & Activities
 
-This area keeps a history of all the notes you have added. If you haven't added any yet, the screen will say "No Note found."
+This area keeps a history of all the notes you have added. If you haven't added any yet, the screen will say "No notes found. Please add the first note."
 
  * **Search:** Use the magnifying glass icon to quickly find a specific note.
- * **Export:** Click the export icon (next to the search icon) to download all your notes.
+ * **Export:** Click the export icon (next to the search icon) to download all your notes. Exporting notes requires **FluentCRM Pro**. Without Pro, the icon shows *Exporting notes is only available in the Pro version.*
  * **Add Note:** Click the + Add Note button to write a new one.
  * **Edit or Delete:** Also, you can edit or delete your notes by clicking the edit or delete icon from the right side.
 
@@ -181,6 +189,9 @@ Once you are done, just click the **Create** button to save it.
 ![Create a Note](/grow-your-audience/contact-overview/create-a-note-8.webp)
 
 ### Courses
+
+>[!Note]
+> The Courses tab requires **FluentCRM Pro** and an active LMS plugin. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 If you use a Learning Management System (LMS) like LearnDash, the Courses tab helps you track a contact's learning progress. This is very useful for seeing how much of your training material a student has finished.
 

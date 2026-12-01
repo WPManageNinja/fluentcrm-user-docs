@@ -24,12 +24,12 @@ Bounce handlers allow you to manage bounced contacts without manual intervention
 To configure Bounce Handlers for available services please check each relevant documentation:
 
 1.  [Amazon SES](/bounce-handler-with-amazon-ses)
-2.  [Mailgun](/bounce-handling-with-mailgun)
-3.  [SendGrid](/bounce-handling-with-sendgrid)
+2.  [ToSend](/bounce-handling-with-tosend)
+3.  [Mailgun](/bounce-handling-with-mailgun)
 4.  [Pepipost](/bounce-handling-with-pepipost)
 5.  [PostMark](/bounce-handling-with-postmark)
-6.  [Sparkpost](/bounce-handling-with-sparkpost)
-7.  [SendGrid](/bounce-handling-with-sendgrid)
+6.  [SendGrid](/bounce-handling-with-sendgrid)
+7.  [Sparkpost](/bounce-handling-with-sparkpost)
 8.  [Elastic Email](/bounce-handling-with-elastic-email)
 9.  [Postal Server](/bounce-handling-with-postal-server)
 10.  [SMTP2Go](/bounce-handling-with-smtp2go)

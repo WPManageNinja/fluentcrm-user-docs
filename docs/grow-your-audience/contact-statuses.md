@@ -26,9 +26,10 @@ In FluentCRM, a contact can be assigned one of the following seven statuses:
 You can manually update the status of multiple contacts directly from the **All Contacts** dashboard:
 
 1.  Select the desired contacts using the checkboxes.
-2.  Click the **Change Contact Status** dropdown menu.
-3.  Choose the new status (e.g., **Subscribed**, **Pending**, or **Spammed**) and click **Confirm**.
+2.  Click the **Status** button in the floating bar at the bottom of the page.
+3.  Pick the new status (e.g., **Subscribed**, **Pending**, or **Spammed**), then click the apply button, which names the number of selected contacts and the status you picked (for example, *Set 3 contacts to Subscribed*).
 
+<!-- TODO(screenshots): contact-status-1.webp is outdated: it shows the old Change Contact Status dropdown; retake the floating bar with the Status panel open. Update later. -->
 ![Contact Status](/grow-your-audience/contacts-status/contact-status-1.webp)
 
 ### Best Practices for Status Management
