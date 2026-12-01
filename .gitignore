@@ -9,3 +9,8 @@
 
 # Raw PNGs from the screenshot runner (only the .webp in docs/public is committed)
 /scripts/screenshots/raw/
+
+# Claude Code files (local only, never pushed)
+.claude/
+CLAUDE.md
+**/CLAUDE.md
