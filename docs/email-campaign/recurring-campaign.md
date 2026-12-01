@@ -13,6 +13,9 @@ Another great feature of the FluentCRM is that you can send a recurring email ca
 
 In the following sections, we will be learning about How to Send Recurring Email Campaigns and what features we can utilize to send out automated recurring campaigns that will contain our latest posts and more.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. Without it, the **Recurring Campaigns** screen shows a promo. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 https://youtu.be/V1ddf9k0yTk?si=Fjq2FlHDfXioNLtX
 
 ## Create Recurring Campaign
@@ -67,7 +70,7 @@ In the next section, the recurring campaign subscribers should be selected. This
 
 ### By List & Tag
 
-Choose your **List & Tag**. You can select one list and one tag from the dropdown. To use multiple Lists and tags Please click on the **\+ (Plus)** icon or **– (Minus)** icon to remove any of them. You can also exclude contacts from the campaign based on a certain **List and Tag**.
+Choose your **List & Tag**. You can select one list and one tag from the dropdown. To use multiple Lists and tags, click the **Add More** button below the table. To remove a row, click the delete icon at the end of that row. You can also exclude contacts from the campaign based on a certain **List and Tag**.
 
 ### By Dynamic Segment
 
@@ -105,7 +108,7 @@ Here you can Drop a **JSON file** or **Upload** it from your device storage.
 
 ![upload recurring campaign 03](/email-campaign/recurring-campaign/upload-json-file-11.webp)
 
-To export, click the **Three dots** next to the campaign, select **Export Campaign**, and download the Recurring Campaign into JSON format. You can also **Delete** or **Edit** here you recurring campaign.
+To export, click the **Three dots** next to the campaign, select **Export**, and download the Recurring Campaign into JSON format. You can also **Delete** or **Edit** here you recurring campaign.
 
 ![export recurring campaign](/email-campaign/recurring-campaign/Export-recurring-campaign-scaled.webp)
 

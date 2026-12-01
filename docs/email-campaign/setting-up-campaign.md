@@ -26,10 +26,13 @@ From **Emails ➜ Campaigns**, you can create an email campaign by clicking on t
 
 A popup will appear asking for an **Internal Campaign Title**. This name is for your reference only and will not be seen by subscribers. After entering the title, choose your preferred editor:
 
- * **Default (Gutenberg):** The v3 Gutenberg-native editor with device preview, [Email Patterns](/email-patterns), and [AI Writing](/ai-model-setup).
- * **Visual Builder:** A drag-and-drop builder for highly designed layouts.
+ * **Default (Gutenberg):** The v3 Gutenberg-native editor with email preview, [Email Patterns](/email-patterns), and [AI Writing](/ai-model-setup).
  * **Classic Editor:** A simple, traditional text editor.
  * **Raw HTML:** For advanced users who want to paste custom code.
+ * **Visual Builder:** A drag-and-drop builder for highly designed layouts. See [Visual Builder](/fluentcrm-visual-builder).
+
+>[!Note]
+> The **Visual Builder** requires **FluentCRM Pro**. Without it, the option opens a promo screen instead of the builder. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 Click **Create Campaign** to move to the editor.
 
@@ -63,9 +66,12 @@ In this section, you will work on the various components of your email **Subject
 
 In the Subject field, enter a subject line for your email. The subject plays a very important role in whether the email will be opened by a user or will just ignore the email.
 
-You can **Enable A/B testing** to try different subject lines. Also, you can add multiple subjects for A/B testing. This will help you determine which subject is working best for your emails by checking the A/B test result. 
+You can tick **Enable A/B testing for email subjects** to try different subject lines. Also, you can add multiple subjects for A/B testing. This will help you determine which subject is working best for your emails by checking the A/B test result. 
 
 You can set a **Priority (%)** for each version; the system will send the variations to a portion of your list to see which performs best.
+
+>[!Note]
+> A/B testing for subject lines requires **FluentCRM Pro**. Without it, the checkbox shows an upgrade promo instead of the subject table. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 >[!Note]
 >The available data properties are discussed in the [SmartCode in Email Editor](/smartcodes-in-fluentcrm-email-editor).
@@ -73,9 +79,9 @@ You can set a **Priority (%)** for each version; the system will send the variat
 ![crm campaign ab](/email-campaign/setting-up-campaign/subject-and-settings-5.webp)
 
 
-#### Email Pre-Header
+#### Preview Text
 
-This is the "hook" text that appears next to the subject line in an inbox.
+The **Preview text** field holds the "hook" text that appears next to the subject line in an inbox. It is a plain text field; the SmartCode picker is only available on the subject line.
 
 
 #### UTM Parameters
@@ -92,7 +98,7 @@ When you are done with all the fields of **Subject & Settings**, you can send a 
 
 To send a test email from **Email Campaigns**, click the **Send a test email** button and input the email address where you want to receive the test email and click on the **Send** button as shown in the below screenshot.
 
-Once the email is sent successfully you will see a Success Message saying the Test email is sent successfully. on the top right corner. Click **Continue To Next Step [Recipients]** to proceed.
+Once the email is sent, a success notice appears in the top right corner: **Test email sent to [address]. Smartcodes may not be replaced in the test email.** Click **Continue** to proceed to the Recipients step.
 
 ![crm campaign testsend](/email-campaign/setting-up-campaign/send-a-test-email-7.webp)
 
@@ -108,22 +114,28 @@ Once you have configured all of the above depending on your requirements, you wi
 Now, define exactly who should receive this campaign. You can filter your audience using three methods:
 
 1.  By [List](/segment-your-audience#Lists) & [Tag](/segment-your-audience#Tags),
-2.  By [Dynamic Segment](/segment-your-audience#Dynamic-Segments) and
-3.  By [Advanced Filter](/advanced-filter).
+2.  By [Dynamic Segment](/segment-your-audience#Dynamic-Segments) (requires FluentCRM Pro) and
+3.  By [Advanced Filter](/advanced-filter) (requires FluentCRM Pro).
 
 #### **By List & Tag**
 
-Choose your **List & Tag**. You can select one list and one tag from the dropdown. To use multiple Lists and tags Please click on the **\+ (Plus)** icon or **\- (Minus)** icon to remove any of them. You can also exclude contacts from the campaign based on a certain **List and Tag**.
+Choose your **List & Tag**. You can select one list and one tag from the dropdown. To use multiple Lists and tags, click the **Add More** button below the table. To remove a row, click the delete icon at the end of that row. You can also exclude contacts from the campaign based on a certain **List and Tag**.
 
 #### **By Dynamic Segment**
+
+>[!Note]
+> This option requires **FluentCRM Pro**. Without it, the selector shows a promo. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 You can also run the campaign by dynamic segments, for example, WooCommerce Users or LearnDash, LifterLMS users, or any other dynamic segments you created in FluentCRM. Please visit the [General & Dynamic Segments](/segment-your-audience) documentation to know more details.
 
 #### **By Advanced Filter**
 
+>[!Note]
+> This option requires **FluentCRM Pro**. Without it, the filter builder does not appear. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 You can select custom contacts by using [Advanced Filter](/advanced-filter) and filter the contacts accordingly. This is a wide conditional section based on various Data Properties for Contacts and Activities inside FluentCRM.
 
-The system will show you the total number of contacts found based on your selection at the bottom of the page. Click **Continue To Next Step [Review and Send]**.
+The system will show you the total number of contacts found based on your selection at the bottom of the page. Click **Continue to Review and Send**.
 
 ![crm campaign recipients](/email-campaign/setting-up-campaign/crm_campaign_recipients-9.webp)
 
@@ -135,7 +147,7 @@ Once you are done choosing the **Recipients**, click continue to the Review & Se
 
 ## 5. Review & Send
 
-The final screen provides a full summary of your campaign. Review your Subject, Pre-header, Recipient count, and Email Body one last time.
+The final screen provides a full summary of your campaign. Review your Subject, Preview text, Recipient count, and Email Body one last time.
 
 If anything needs to change you can go back and edit. If everything has been set up correctly you can start the campaign right away.
 
@@ -168,11 +180,18 @@ Now when you are done with all the previous settings, you can either send the ca
 
 You can schedule the campaign also by selecting the date and time. You will be able to schedule it **After 1 Hour**, **Tomorrow**, **After 2 days**, and **After 1 Week** as a built-in option on the left of the calendar. 
 
-**The Send the Email Right Now** button will work as the immediate sending as the previous option. Please make sure to compare the time according to your needs with the WordPress Time settings. You will also be able to see the **Current Server Time** defined in the WordPress Settings.
+**The Send the Email Right Now** button will work as the immediate sending as the previous option. Please make sure to compare the time according to your needs with the WordPress Time settings. The hint under the date picker shows your site timezone and the current site time, for example **Times are in the site timezone (Asia/Dhaka). Current site time: …**.
 
 Once satisfied, click **Send Emails Now (or Schedule this campaign)**.
 
 ![crm campaign schedule](/email-campaign/setting-up-campaign/schdule-this-campaign-11.webp)
+
+#### Schedule Within a Date-Time Range
+
+>[!Note]
+> This option requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
+Choose **Schedule emails within a specified date-time range** and pick a start and end. FluentCRM then sends the emails at random times inside that range instead of all at once.
 
 ## Campaign Delivery
 

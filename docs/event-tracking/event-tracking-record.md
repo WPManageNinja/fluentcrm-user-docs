@@ -13,21 +13,27 @@ For example: you could track a "viewed-pricing" event, and when that event fires
 
 To create a Tracking Event Record, build an Automation Funnel and use the **Tracking Event Recorded** trigger.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 For Tracking Event Records create an Automation Funnel. Select **Tracking Event Recorded** automation Trigger. Click on the **Continue** button after that.
 
 ![Tracking Record](/event-tracking/event-tracking-record/tracking-record-1.webp)
 
 Here you’ll add your Automation name. You can also edit it.
 
- * **Event Key:** Put your Event Keywords.
+ * **Target Event Key:** Select or type the event key that starts this automation.
  * **Internal description:** Enter a Description of the description of your event.
- * **Minimum Occurrence:** To set a **Minimum Occurrence** count for the event, click the Plus “+” icon. By default, the count is set to 1.
+ * **Minimum number of occurrences of the selected event:** Enter how many times the event must be recorded before the automation starts. By default, the count is 1.
+ * **Advanced Event Tracking Conditions:** Optionally add conditions that check all tracking events for the contact.
+ * **Allow this event to restart the automation for the same contact:** Off by default. A contact who is still active in the automation doesn't restart.
 
 After that click the **save setting** button to store your Tracking Events Record.
 
 >[!Note]
-> The minimum occurrence count will only trigger if the contact is on the subscribed list.
+> This trigger only starts if the contact has the **Subscribed** status. Otherwise, the automation is skipped.
 
+<!-- TODO(screenshots): tracking-event-recorded-2.webp is outdated: it shows the old "Minimum Occurrence Count" label and a "Run the automation actions even if the contact status is not subscribed" checkbox that 3.3.5 no longer has. Retake. Update later. -->
 ![Tracking Event Recorded](/event-tracking/event-tracking-record/tracking-event-recorded-2.webp)
 
 Add an action by clicking the **Add Action/Goal** button. 
@@ -38,7 +44,7 @@ Now opens a new popup on the right side. Here select **Add Event Tracking** acti
 
 ![Add Event Tracking](/event-tracking/event-tracking-record/add-event-tracking-4.webp)
 
-Here appears a new popup and see **Add Event Tracking to contact profile**. Now Enter the **Internal Label**, **Internal Description**, **Tracking key**, **Event tracking Title**, and **Event value**. Then click the **Save Settings** button to save the action.
+Here appears a new popup and see **Add Event Tracking to contact profile**. Now Enter the **Internal Label**, **Internal Description**, **Event Tracking Key**, **Event Tracking Title**, and **Event Value**. **Keep one record per contact for this event** is ticked by default: if the contact already has an event with the same key and title, FluentCRM updates its value and increases its count instead of adding a new record. Then click the **Save Settings** button to save the action.
 
 ![Event Tracking](/event-tracking/event-tracking-record/add-event-tracking-5.webp)
 

@@ -15,7 +15,7 @@ This article explains the two types of SmartCodes, lists every available token, 
 
 FluentCRM organises SmartCodes into two groups:
 
-- **Primary SmartCodes** — built-in tokens for contact profile fields, general CRM/site values, and WordPress user data. These are always available.
+- **Primary SmartCodes** — built-in tokens for contact profile fields and general CRM/site values. These are always available. The **WP User** tokens are also listed here, but they need FluentCRM Pro.
 - **Additional SmartCodes** — tokens generated from your own Custom Fields and from third-party plugin integrations (LMS courses, membership levels, etc.). These appear automatically once you create custom fields or activate an integration.
 
 ## Where to find SmartCodes in the editor
@@ -74,6 +74,9 @@ These tokens pull from your FluentCRM settings, your WordPress site, or are comp
 
 ### WP User
 
+>[!Note]
+> These SmartCodes require **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 These tokens are available when a contact is also a registered WordPress user.
 
 | SmartCode | What it returns |
@@ -104,6 +107,6 @@ Available tokens depend on which integrations are active on your site. Head to *
 
 ## Practical tips
 
-- **Fallback values:** If a token might be empty for some contacts (for example, `first_name` is not always filled), consider writing your copy to work naturally even when the token returns nothing — for example, "Hi there" as a fallback greeting.
+- **Fallback values:** If a token might be empty for some contacts (for example, `first_name` is not always filled), add a fallback after a pipe character inside the braces: <code>&#123;&#123;contact.first_name|there&#125;&#125;</code> prints **there** when the first name is empty.
 - **Subject lines:** SmartCodes work in subject lines too. Personalising the subject with the contact's first name can noticeably improve open rates.
 - **Testing:** Use **Send a test email** from the editor toolbar and enter your own email address. Your own contact record values will be used, so you can verify that every token resolves correctly before sending.
