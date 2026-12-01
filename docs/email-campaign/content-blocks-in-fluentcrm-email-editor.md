@@ -56,7 +56,7 @@ These blocks help you manage the layout and interactive elements of your email:
 
 ## Conditional Content Blocks
 
-The **Conditional Section** allows you to show specific content only to selected subscribers. For more detail, see [Conditional Sections in the Email Editor](/conditional-sections-in-fluentcrm-email-editor).
+The **Conditional Section** allows you to show specific content only to selected subscribers. It requires **FluentCRM Pro**. For more detail, see [Conditional Sections in the Email Editor](/conditional-sections-in-fluentcrm-email-editor).
 
 * **Condition Type:** You can choose to “Show if in selected tags” or “Show if not in selected tags”.
 * **Tag Selection:** Select the specific tags that will trigger the visibility of this block.
@@ -65,7 +65,7 @@ The **Conditional Section** allows you to show specific content only to selected
 
 Depending on your active plugins, you may see specialized blocks:
 
-* **Latest Posts Block:** Automatically displays recent website posts. You can customize the number of posts and the layout. Use **Skip posts**, beside **Show posts**, to leave out the first posts of the matching list, for example to drop an article you already featured, or to split a list across two blocks. **Skip posts** is available with FluentCRM Pro. It doesn't apply to random order or to showing all posts.
+* **Latest Posts Block:** Automatically displays recent website posts. You can customize the number of posts and the layout. Use **Skip posts**, beside **Show posts**, to leave out the first posts of the matching list, for example to drop an article you already featured, or to split a list across two blocks. The Latest Posts Block itself, including **Skip posts**, requires **FluentCRM Pro**. **Skip posts** doesn't apply to random order or to showing all posts.
 
 ![Latest Post Blocks](/email-campaign/content-block/latest-post-block-7.webp)
 

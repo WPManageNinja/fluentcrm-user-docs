@@ -17,9 +17,9 @@ Before you start designing your email, make sure the basic details are set:
 
  * **Template Title:** Give your email a name to help you organize it later.
  * **Email Subject:** Write a clear and engaging subject line. You can click the **{} icon** to add SmartCodes, such as the contact’s first name, to make it more personal.
- * **Email Pre-Header:** Add a short preview text that appears next to the subject line in the inbox. This helps encourage people to open your email.
+ * **Preview text:** Add a short preview text that appears next to the subject line in the inbox. This helps encourage people to open your email.
 
-> **Important:** FluentCRM v3 ships with a **Gutenberg-native email builder** as the default editor. It supports device preview, the WordPress media library, [reusable Email Patterns](/email-patterns), and [AI Writing](/ai-model-setup) – so you can compose, personalise, and reuse email designs without leaving the editor.
+> **Important:** FluentCRM v3 ships with a **Gutenberg-native email builder** as the default editor. It supports email preview (desktop, tablet, and mobile), the WordPress media library, [reusable Email Patterns](/email-patterns), and [AI Writing](/ai-model-setup) – so you can compose, personalise, and reuse email designs without leaving the editor.
 
 ![Email Template](/email-campaign/compose-email-in-fluentcrm/email-template-1.webp)
 
@@ -61,21 +61,20 @@ There are three easy ways to add SmartCodes while you are composing your email:
 
  * **The Sidebar Tool:** Open the **Email-Body sidebar** on the right and click the **SmartCode** icon (the < > symbol). Here, you can search for a specific code and click the **Copy** button to paste it anywhere in your email.
  * **The Keyboard Shortcut:** While typing in any text block, simply type the **"@"** symbol. A dropdown list will appear with common contact data like First Name, Last Name, and Email.
- * **Subject Line Personalization:** Click the small **{}** icon inside the **Email Subject or Pre-Header** fields to instantly add a SmartCode to your subject line.
+ * **Subject Line Personalization:** Click the small **{}** icon inside the **Email Subject** field to instantly add a SmartCode to your subject line. The **Preview text** field is plain text and has no SmartCode picker.
 
 #### Available SmartCode Categories
 
-The sidebar organizes SmartCodes into categories so you can find exactly what you need:
+The sidebar groups SmartCodes under headings named after each group, such as **Contact Smartcodes**, **Custom fields Smartcodes**, and **General Smartcodes**. A search box at the top filters them.
 
- * **Contact Information:** Pull in basic details like <code>&#123;&#123;contact.first_name&#125;&#125;</code>, <code>&#123;&#123;contact.last_name&#125;&#125;</code>, or <code>&#123;&#123;contact.full_name&#125;&#125;</code>.
- * **Address Details:** Insert specific location data such as <code>&#123;&#123;contact.city&#125;&#125;</code>, <code>&#123;&#123;contact.state&#125;&#125;</code>, or <code>&#123;&#123;contact.country&#125;&#125;</code>.
- * **WooCommerce Data:** For online stores, you can pull in financial info like <code>&#123;&#123;woo.total_spent&#125;&#125;</code>, <code>&#123;&#123;woo.total_order_count&#125;&#125;</code>, or the date of their <code>&#123;&#123;woo.last_order_date&#125;&#125;</code>.
- * **General Business Info:** Always include your <code>&#123;&#123;crm.business_name&#125;&#125;</code> and <code>&#123;&#123;crm.business_address&#125;&#125;</code> in the footer to stay compliant with email regulations.
- * **Links:** Easily add required links like <code>&#123;&#123;crm.unsubscribe_url&#125;&#125;</code> or <code>&#123;&#123;crm.manage_subscription_url&#125;&#125;</code>.
+ * **Contact:** Pull in basic details and location data like <code>&#123;&#123;contact.first_name&#125;&#125;</code>, <code>&#123;&#123;contact.last_name&#125;&#125;</code>, <code>&#123;&#123;contact.city&#125;&#125;</code>, or <code>&#123;&#123;contact.country&#125;&#125;</code>.
+ * **Custom fields:** Your own contact custom fields, listed once you have created some.
+ * **General:** Business details and links. Always include your <code>&#123;&#123;crm.business_name&#125;&#125;</code> and <code>&#123;&#123;crm.business_address&#125;&#125;</code> in the footer to stay compliant with email regulations, plus links like <code>&#123;&#123;crm.unsubscribe_url&#125;&#125;</code> or <code>&#123;&#123;crm.manage_subscription_url&#125;&#125;</code>.
+ * **WooCommerce customer:** For online stores, financial info like <code>&#123;&#123;woo_customer.total_spent&#125;&#125;</code>, <code>&#123;&#123;woo_customer.total_order_count&#125;&#125;</code>, or <code>&#123;&#123;woo_customer.last_order_date&#125;&#125;</code>. This group requires **FluentCRM Pro**.
 
 >[!TIP]
 >If a contact does not have a first name, use a fallback value so your message still reads naturally.  
->Use: <code>Hi &#123;&#123;contact.first_name | default: "friend"&#125;&#125;,</code>  
+>Put the fallback after a pipe character: <code>Hi &#123;&#123;contact.first_name | friend&#125;&#125;,</code>  
 >This shows **Hi John,** when the name exists, or **Hi friend,** when it does not.
 
 ![smartcodes in the email-body](/email-campaign/compose-email-in-fluentcrm/smartcode-in-the-email-body-4.webp)
@@ -95,11 +94,13 @@ To build your email, click the **+ (Plus)** icon at the top left or simply type 
 
 If you need more control or want to switch your workflow, click the **three dots (⋮)** at the top right:
 
- * **Switch Editor:** Stay on the Gutenberg-native default, or switch to the **Visual Builder**, **Classic Editor**, or **Raw HTML** for custom code.
- * **Insert Pattern:** Drop in a saved [Email Pattern](/email-patterns) so you don't have to rebuild common sections (header, hero, footer) every time.
- * **Import/Use Templates:** If you’ve already made a great design, click Import to bring it into your current draft.
+ * **Save Draft:** Save your work without leaving the editor.
  * **Save as Template:** If you've created a layout you love, save it so you can use it as a starting point for future emails.
- * **Device Preview:** Toggle between Desktop and Mobile preview from the editor toolbar to confirm the layout works on both.
+ * **Browse Templates:** Open the **Select Template** dialog to bring a saved design into your current draft.
+ * **Switch Editor:** Stay on the Gutenberg-native default, or switch to the **Classic Editor**, **Raw HTML**, or the **Visual Builder** (requires **FluentCRM Pro**).
+ * **Fullscreen mode** and **Help:** Toggle fullscreen, or open the help page in a new tab.
+
+For reusable sections, see [Email Patterns](/email-patterns).
 
 ![Advanced Editor](/email-campaign/compose-email-in-fluentcrm/advanced-editor-6.webp)
 
@@ -126,13 +127,13 @@ To do this, go to the **Settings** tab and click on **Global Email Settings**. S
 
 One of the most helpful features of FluentCRM is the **Preview**. By clicking on the Eye button you can preview the composed email to see how it may look in the recipient's email client. Please remember that there are numerous email clients that are Web, Desktop or Mobile based. The email content you composed may look slightly different on different devices. You should add mobile device-specific CSS codes too so that the email content looks better on Mobile devices as well.
 
-> **Tip:** Use the **Device Preview** toggle in the toolbar to switch between Desktop and Mobile views and verify how your design will look on both. Some block-level customisation is bound by Gutenberg's own constraints – when in doubt, switch to the [Visual Builder](/fluentcrm-visual-builder) for drag-and-drop fine control.
+> **Tip:** The **Email Preview** has **Desktop Preview**, **Tablet Preview**, and **Mobile Preview** buttons. Check all three to verify how your design will look. Some block-level customisation is bound by Gutenberg's own constraints – when in doubt, switch to the [Visual Builder](/fluentcrm-visual-builder) for drag-and-drop fine control.
 
 ![crm email editor preview](/email-campaign/compose-email-in-fluentcrm/email-preview-10.webp)
 
 ### Sending test Email
 
-Once you are done composing the email content you should test the email content to your own email to see how they are rendered in Email Client. **Remember that,** Using ShortCodes that fetch contact data will not be rendered in the test email as the test email will not have generated email that assigns an email with the relevant contact by unique parameters and renders the contact data.
+Once you are done composing the email content you should test the email content to your own email to see how they are rendered in Email Client. SmartCodes are filled in from the contact whose email matches the test address, or from a sample contact if none matches. SmartCodes that only work inside a contact's own email, such as password reset links, are not filled in and show their fallback; FluentCRM lists them in a warning after you send.
 
 ![crm email sequence send test email](/email-campaign/compose-email-in-fluentcrm/crm_email_sequence_send_test_email-11.webp)
 

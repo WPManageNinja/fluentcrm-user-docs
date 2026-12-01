@@ -9,6 +9,9 @@ order: 0
 
 FluentCRM’s **Conditional Section** block is a powerful tool for advanced personalization. Instead of creating multiple separate emails for different audiences, you can design a single email that "shifts" its content based on who is reading it. This ensures that every subscriber only sees the information that is relevant to them.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. Without it, the block shows **Conditional Section requires FluentCRM Pro.** and its tag field is disabled. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 https://youtu.be/zYIXoMgLlxM
 
 ## Add a Conditional Section
@@ -19,9 +22,8 @@ Once the block is added, you will see a highlighted area (yellow in the editor) 
 
 ## Configuring Visibility Settings
 
-When the Conditional Section is selected, the **Block** settings sidebar on the right will show the **Conditional Visibility** options:
+When the Conditional Section is selected, the **Block** settings sidebar on the right shows a **Conditional Settings** panel. The rules apply as soon as you pick tags; there is no toggle to switch on.
 
-**Enable conditional visibility:** **Toggle** this switch to On to start applying rules to the section.
 **Condition Type:** Choose how you want the tags to trigger the content:
   * **Show if in selected tags:** The content will only be visible to subscribers who have the tags you specify.
   * **Show if not in selected tags:** The content will be hidden from anyone who has the selected tags but shown to everyone else.
@@ -30,6 +32,10 @@ When the Conditional Section is selected, the **Block** settings sidebar on the 
 
 Once you sent the email as an Email Campaign, you will then be able to see the actual email that was generated and delivered to the recipients.
 
+<!-- TODO(screenshots): crm_email_editor_conditional_block.png is outdated: it shows the Conditional Visibility toggle for a Paragraph block and the old Email Pre-Header label. Retake with the Conditional Section selected (Conditional Settings panel). Update later. -->
 ![crm email editor conditional block](/email-campaign/conditional-sections-in-fluentcrm-email-editor/crm_email_editor_conditional_block.png)
 
-Remember that, The Conditional Sections do not support nesting. You can add one single block to each conditional block from any of the [Text](/content-blocks-in-fluentcrm-email-editor/#Text-Content-Blocks), [Media](/content-blocks-in-fluentcrm-email-editor/#Media-Content-Blocks), [Design](/content-blocks-in-fluentcrm-email-editor/#Design-Content-Blocks), or [Widget Blocks](/content-blocks-in-fluentcrm-email-editor/#Widgets-Content-Blocks).
+>[!Note]
+> The **Conditional Visibility** panel with an **Enable conditional visibility** toggle belongs to every other block. Use it to show or hide a single block by tags without wrapping it in a Conditional Section. It also requires **FluentCRM Pro**; without it the panel shows **Conditional visibility requires FluentCRM Pro.**
+
+Remember that, The Conditional Sections do not support nesting. You can place any number of blocks inside a Conditional Section, from any of the [Text](/content-blocks-in-fluentcrm-email-editor/#Text-Content-Blocks), [Media](/content-blocks-in-fluentcrm-email-editor/#Media-Content-Blocks), [Design](/content-blocks-in-fluentcrm-email-editor/#Design-Content-Blocks), or [Widget Blocks](/content-blocks-in-fluentcrm-email-editor/#Widgets-Content-Blocks).

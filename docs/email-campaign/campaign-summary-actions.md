@@ -25,37 +25,40 @@ To view your campaign data properties, navigate to the central analytics hub:
 Clicking on a specific campaign opens a detailed report divided into visual summaries and deep-dive tabs.
 
  * **Campaign Performance:** Displays the total count of **Sent Emails**.
- * **Emails Stats:** A progress-bar style breakdown showing the percentage of emails **Sent**, **Opened**, **Clicked**, and **Unsubscribed**.
- * **Link Activity:** Logs unique clicks for every URL included in the email body to identify your most engaging content.
+ * **Email Stats:** A progress-bar style breakdown showing the percentage of emails **Sent**, **Opened**, **Clicked**, **Unsubscribed**, and **Bounced**.
+ * **Link Activity:** Logs unique clicks for every URL included in the email body to identify your most engaging content. Without **FluentCRM Pro**, this widget shows an upgrade notice instead of the click list.
 
 ## Detailed Report Tabs
 
-The bottom section of the analytics page provides granular data across three tabs:
+The bottom section of the analytics page provides granular data across these tabs. **Campaign Details**, **Emails & Actions** (or **Emails** and **Actions**), and **Contact Selections** always appear. **Unsubscribed Contacts**, **A/B Testing Result**, and **Revenue Report** appear only when the campaign has that data.
 
 ### 1. Campaign Details
 
 This tab provides a summary of the campaign's configuration:
 
- * **Title:** The campaign name.
- * **Scheduled on:** The specific date and time the campaign was delivered.
  * **Subject:** The email subject line used.
  * **Total Recipients:** The final count of contacts reached.
+ * **Scheduled On:** The specific date and time the campaign was delivered.
  * **Sent By:** Identifies the WordPress user who initiated the broadcast.
+ * **UTM Parameters** and **Email Preview:** The UTM values applied, and a preview of the email.
 
 ![Campaign Details](/email-campaign/campaign-summary-actions/email-capaign-2.webp)
 
 ### 2. Emails & Actions
 
-This tab lists every recipient of the campaign and lets you act on them in bulk. Since FluentCRM 3.3.0 it replaces the separate **Emails** and **Actions** tabs.
+This tab lists every recipient of the campaign and lets you act on them in bulk. It appears as **Emails & Actions** for campaigns that are sent, sending, or paused. For other campaigns, the same content is split into separate **Emails** and **Actions** tabs, and the bulk actions below are not available.
 
  * **Tags:** A **Tags** column shows each contact's current tags: the first two in alphabetical order, with a **+N more** badge for the rest. Hover over a tag or the badge to see full names. The column reflects the contact's tags today, so a change made after the campaign went out appears the next time the table loads.
- * **Filter Options:** Refine the list with **All**, **Clicked**, **View** (opened), or **Unopened**, or use the search icon to find a recipient.
+ * **Filter Options:** Refine the list with **All**, **Clicked**, **Opened**, or **Unopened** (plus **Failed** when some emails failed), or use the search icon to find a recipient.
  * **Data Fields:** See each contact's name and email, their opens and clicks under **Actions**, the send **Date**, and the delivery **Status**.
- * **Per-email buttons:** **Preview** shows the email the contact received, and **Resend** sends it to that contact again.
+ * **Per-email buttons:** **Preview** shows the email the contact received, and **Resend** sends it to that contact again. Resend requires **FluentCRM Pro**.
 
 ![Screenshot of the Emails & Actions tab listing campaign recipients](/email-campaign/campaign-summary-actions/emails-and-actions-tab.webp)
 
 #### Act on several recipients at once
+
+>[!Note]
+> Selecting recipients and the bulk action bar require **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 Tick the checkbox beside each recipient you want, or tick the checkbox in the header to select the whole page. When more recipients match than fit on one page, you can extend the selection to every matching recipient. A bar appears at the bottom of the screen with these actions:
 
