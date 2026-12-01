@@ -45,7 +45,7 @@ With your MailerLite API token copied, head over to your WordPress dashboard to 
 
 ![Mailerlite](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailerlite/mailerlite-5.webp)
 
-4.  Choose the **MailerLite** logo from the list of available marketing software and click **Next (Connect)**.
+4.  Choose the **MailerLite** logo from the list of available marketing software and click **Next: Connect**.
 
 ![Mailerlite](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailerlite/mailerlite-6.webp)
 
@@ -54,7 +54,7 @@ With your MailerLite API token copied, head over to your WordPress dashboard to 
 Now, you'll paste the token you generated in Step 1 to bridge the two systems.
 
 1.  Paste your copied **MailerLite API Key** into the provided field.
-2.  Click the **Continue [Map Data]** button. FluentCRM will now connect to MailerLite and pull in your list information.
+2.  Click the **Continue to Map Data** button. FluentCRM will now connect to MailerLite and pull in your list information.
 
 ![Mailerlite](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailerlite/mailerlite-7.webp)
 
@@ -68,7 +68,7 @@ This step tells FluentCRM how to properly structure the information it is pullin
 
 > **💡 Pro Tip:** We recommend checking the box labeled *"Import only active subscribers from MailerLite"*. This ensures you only bring over engaged users and keeps your email deliverability healthy.
 
-Once everything is configured, click **Continue [Review and Import]**.
+Once everything is configured, click **Continue to Review and Import**.
 
 ![Mailerlite](/migrating-from-other-platforms/migrating-into-fluentcrm-from-mailerlite/mailerlite-8.webp)
 
