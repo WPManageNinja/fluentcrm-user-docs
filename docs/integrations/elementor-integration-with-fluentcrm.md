@@ -7,7 +7,13 @@ order: 0
 
 # Elementor Integration with FluentCRM
 
-**FluentCRM** is a Self Hosted Email Marketing Automation Plugin for WordPress. This plugin provides easy solutions to make your email marketing & customer relationship smooth. Now you can integrate the Elementor page builder native forms with FluentCRM.
+**FluentCRM** is a Self Hosted Email Marketing Automation Plugin for WordPress. This plugin provides easy solutions to make your email marketing & customer relationship smooth. Now you can integrate the Elementor Pro native forms with FluentCRM.
+
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
+>[!Note]
+> The FluentCRM form action appears only when **Elementor Pro** (which provides the Form widget) is active.
 
 Just follow this simple guide to learn how to integrate Elementor with FluentCRM.
 
@@ -36,7 +42,7 @@ Locate the **Actions After Submit** section. Click on the **Add Action field** (
 After adding the action, a new section titled FluentCRM will appear below "Actions After Submit." Click it to configure the data mapping:
 
  * **Fields Mapping:** Match your Elementor form fields to your FluentCRM fields (e.g., map the 'Email' form field to the 'Email' CRM field).
- * **Select List/Tags:** You can also choose which specific Lists or Tags the contact should be assigned to upon submission.
+ * **Select Lists** and **Select tags:** Choose which Lists and Tags the contact should be assigned to upon submission.
 
 ![Map Your CRM Fields](/integrations/elementor-integration-with-fluentcrm/map-crm-field-4.webp)
 

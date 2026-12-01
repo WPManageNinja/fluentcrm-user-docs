@@ -9,6 +9,9 @@ order: 0
 
 TutorLMS is one of the most popular LMS plugins for WordPress. If you have created an eLearning course platform on WordPress using TutorLMS, FluentCRM can help you automate your course marketing with activity monitoring contact segmentation, email marketing, and more. Follow these simple steps to integrate FluentCRM with TutorLMS.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 ## Integration Settings
 
 To enable the integration and sync TutorLMS with FluentCRM, click the **Settings** icon in the top-right corner of the FluentCRM navbar, select **Integrations** from the left sidebar, and click **Manage** next to **TutorLMS**.
@@ -17,9 +20,9 @@ To enable the integration and sync TutorLMS with FluentCRM, click the **Settings
 
 On the **TutorLMS Setting** page, set the defaults FluentCRM applies to your TutorLMS students so you can segment them right away:
 
--   **Default List to Contact (Optional):** Select the list to add students to. Leave it blank if you don't want to filter campaigns by list.
--   **Default Tag for Contact (Optional):** Select the tag to apply to students. Leave it blank if you don't want to filter campaigns by tag.
--   **Default Contact Status (For new contacts):** Choose the status new contacts get. The default is **Subscribed**.
+-   **Default Lists for Contacts (Optional):** Select the lists to add students to. Leave it blank if you don't want to add contacts to any list.
+-   **Default Tags for Contacts (Optional):** Select the tags to apply to students. Leave it blank if you don't want to apply any tags.
+-   **Default Contact Status (for new contacts):** Choose the status new contacts get. The default is **Subscribed**.
 
 Click **Sync TutorLMS Students** to import your existing students and automatically segment future students with the selected list, tag, and contact status.
 
@@ -66,9 +69,9 @@ A settings panel opens on the right. The screenshot below shows the **Course Enr
 
 -   Edit the **Automation Name** and add an **Internal Description**.
 -   Select the **Subscription Status** contacts need to run through the automation. Check **Run the automation actions even if the contact status is not subscribed** to include other statuses.
--   Under **Conditions**, choose what happens if the contact already exists: **Update if Exist** or **Skip this automation if contact already exist**.
+-   Under **Conditions**, use **If the contact already exists** to choose what happens when the contact is already in FluentCRM: **Update if Exists** or **Skip this automation if the contact already exists**.
 -   Select **Target Courses** to run the automation only for those courses. Leave it blank to run it for any course enrollment.
--   Check **Restart the Automation Multiple times for a contact for this event** if you want the automation to restart for a contact who is already in it. Otherwise, FluentCRM skips contacts who already exist in the automation.
+-   Check **Allow this event to restart the automation for the same contact** if you want the automation to restart for a contact who is already in it. Otherwise, FluentCRM skips contacts who already exist in the automation.
 
 Click **Save Settings** to save all your changes.
 
@@ -86,18 +89,18 @@ A panel opens on the right with the available action blocks. You can select any 
 
 Under the **TutorLMS** group, FluentCRM offers two action blocks designed for TutorLMS marketing automation.
 
-**Enroll To Course:** Enrolls the contact in a specific LMS course.
+**Enroll in Course:** Enrolls the contact in a specific LMS course.
 
 **Remove From a Course:** Removes the contact from a specific LMS course.
 
 ![tutorlms two trigger in fluentcrm](/integrations/tutorlms-integration-with-fluentcrm/TutorLMS-two-Trigger-in-FluentCRM.webp)
 
-Select **Enroll To Course** and a panel opens on the right. In this panel:
+Select **Enroll in Course** and a panel opens on the right (titled **Enroll in a Course**). In this panel:
 
 -   Enter an **Internal Label** and an **Internal Description**.
 -   Select the course from **Select Course to Enroll**.
--   Check **Do not enroll the course if contact is not an existing WordPress User** to skip contacts who don't have a WordPress account.
--   Leave **Send default WordPress Welcome Email for new WordPress users** checked to send the welcome email. If no user exists with the contact's email address, FluentCRM creates a WordPress user.
+-   Check **Do not enroll if the contact is not an existing WordPress user** to skip contacts who don't have a WordPress account.
+-   Leave **Send the default WordPress welcome email to new WordPress users** checked to send the welcome email. If no user exists with the contact's email address, FluentCRM creates a WordPress user.
 
 Click **Save Settings**.
 
@@ -152,10 +155,10 @@ Select **TutorLMS** in the property list, then choose a filter option. You can a
 -   Last Enrollment Date
 -   First Enrollment Date
 -   Enrollment Courses
+-   Completed Lessons
 -   Enrollment Categories
 -   Enrollment Tags
--   Is a Student
--   Completed Lessons
+-   Is a student?
 
 Set the operator and value for each property, then click **Apply Filters**. To keep the result for later, click **Save as Segment**.
 
@@ -170,7 +173,7 @@ To reach students who finished a particular TutorLMS lesson, or the ones who hav
 
 ## Advanced Reports
 
-To view your course enrollment report, select **Reports** from the FluentCRM navbar. Then, click **TutorLMS** in the left sidebar to open **TutorLMS - Advanced Reports**. It shows your **Total Students** and **Total Course Enrollments**, with **Enrollments** and **Students Growth** tabs to chart them over a date range.
+To view your course enrollment report, select **Reports** from the FluentCRM navbar. Then, click **TutorLMS** in the left sidebar to open **TutorLMS - Advanced Reports**. It shows your **Total Students** and **Total Course Enrollments**, with **Enrollments** and **Student Growth** tabs to chart them over a date range.
 
 ![tutorlms reports](/integrations/tutorlms-integration-with-fluentcrm/TutorLMS-Reports.webp)
 

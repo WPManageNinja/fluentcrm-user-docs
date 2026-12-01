@@ -11,11 +11,14 @@ SureCart Plugin makes e-commerce easy for businesses. It is feature-rich and has
 
 FluentCRM automatically integrates with Surecart. It lets you automate some marketing automation [triggers](/fluentcrm-automation-triggers). Follow these steps to learn how to use marketing automation with SureCart.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 ## Marketing Automation Trigger for Surcart
 
 FluentCRM provides two triggers specifically for SureCart:
 
-#### **New Order Success**
+#### **SureCart - New Order Success**
 
 This trigger activates whenever a new order is successfully placed on SureCart. It works similarly to the WooCommerce Order Completion trigger, enabling you to automate follow-up actions after a purchase.
 
@@ -27,7 +30,7 @@ This trigger activates whenever a new order is successfully placed on SureCart. 
 ![image](/integrations/surecart-automation-with-fluentcrm/image.png)
 ![image](/integrations/surecart-automation-with-fluentcrm/image-1.png)
 
-#### **Order Revoked**
+#### **SureCart - Order Revoked**
 
 This trigger is intended to assist you in re-engaging clients who cancel or withdraw their orders. It's critical to develop win-back strategies to re-engage such consumers.
 
@@ -43,7 +46,7 @@ This trigger is intended to assist you in re-engaging clients who cancel or with
 
 To configure the automation funnel for SureCart, follow these steps:
 
-Go to Automation from the FluentCRM dashboard Click on the **New Automation** button to proceed with the New Order Success trigger.
+Go to Automation from the FluentCRM dashboard Click on the **New Automation** button to proceed with the **SureCart - New Order Success** trigger.
 
 ![image](/integrations/surecart-automation-with-fluentcrm/image-4.png)
 
@@ -55,7 +58,7 @@ Another pop-up will appear from the side here you can change the **Automation Na
 
 In the Conditions section, specify the products for which this automation will run using the **Target Products** option. Leaving it blank will apply automation to any product purchase.
 
-If you want to restart the automation for the same contact multiple times then check **Restart the Automation multiple times for a contact for this events** box.
+If you want to restart the automation for the same contact multiple times then check the **Allow this event to restart the automation for the same contact** box.
 
 Now click the **Save Settings** to save the automation.
 
@@ -89,7 +92,7 @@ If you want to use other goals or benchmarks check our [documentation](/goals-or
 
 ## Conditions
 
-**Condition Blocks** provide conditional logic for automating various actions based on If/Else situations. FluentCRM allows you to automate various activities in SureCart based on two specific conditions. Use conditionals to tailor your automation based on specific conditions.
+**Condition Blocks** provide conditional logic for automating various actions based on If/Else situations. FluentCRM doesn't add SureCart-specific conditions. Use the general **Check Condition** block to tailor your automation based on contact data.
 
 ![image](/integrations/surecart-automation-with-fluentcrm/image-10.png)
 

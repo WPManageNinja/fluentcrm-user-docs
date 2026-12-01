@@ -9,21 +9,24 @@ order: 0
 
 The Paid Memberships Pro plugin is designed to manage subscription-based memberships. By integrating it with FluentCRM, you can automate email campaigns and manage member communication through tags and lists. FluentCRM automatically integrates with Paid Memberships Pro.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 In this article, we’ll guide you through creating automation and managing tags and lists for your contacts.
 
-## Automation Funnel For Paid Membership Pro
+## Automation Funnel For Paid Memberships Pro
 
 Go to the FluentCRM dashboard and select **Automation** from the navbar then create or edit an **Automation Funnel** that you want to run for your site.
 
 ![New Automation](/integrations/paid-memberships-pro-integration-with-fluentcrm/image-8-1.webp)
 
-A popup will appear here. Now, choose **Paid Membership Pro** from the left sidebar. 
+A popup will appear here. Now, choose **Paid Memberships Pro** from the left sidebar. 
 
 Now select the Trigger for this Automation. Here you’ll see available triggers. These are:
 
- **Memberships Enrolled:** This funnel runs when a member is added to a membership level.
- **Memberships Level Expired:** This funnel runs when a membership expires.
- **Membership Level Cancelled:** This funnel runs when a membership level is canceled.
+ **Membership Enrolled:** This funnel runs when a member is added to a membership level.
+ **Membership Level Expired:** This funnel runs when a membership expires.
+ **Membership Level Canceled:** This funnel runs when a membership level is canceled.
 
 After selecting an Automation Trigger click on the **Continue** button.
 
@@ -34,10 +37,10 @@ Here also opens a popup and you’ll see **Enrollment in a Membership Level in P
  **Automation Name:** Enter an Automation name.
  **Internal Description:** Put an Internal Description for this Automation
  **Subscription Status:** Choose the subscription status- subscribed, pending, or unsubscribed.
- **Conditions:** In the conditions sections, you can specify what will happen if the subscriber is already in your database. You can select **update if it exists** or **skip this automation if it already exists.**
- **Target Memberships Level:** Here you can choose your Paid Membership Pro Levels. You can also keep it blank to run to any level.
+ **If the contact already exists:** In the conditions section, specify what happens if the subscriber is already in your database. You can select **Update if Exists** or **Skip this automation if the contact already exists**.
+ **Target Membership Levels:** Here you can choose your Paid Memberships Pro levels. You can also keep it blank to run to any level.
 
-If you want to restart the automation for a contact multiple times check the **Restart the Automation Multiple times for a contact for this event** options.
+If you want to restart the automation for a contact multiple times check the **Allow this event to restart the automation for the same contact** option.
 
 After that click **Save Settings** to save it.
 

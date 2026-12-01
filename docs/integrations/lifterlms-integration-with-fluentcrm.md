@@ -9,6 +9,9 @@ order: 0
 
 LifterLMS is one of the most popular LMS plugins for WordPress. If you have created an eLearning course platform on WordPress using LifterLMS, FluentCRM can help you automate your course marketing with activity monitoring, contact segmentation, email marketing, and many more. Follow this simple guide to learn how to automate these tasks with FluentCRM!
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 ### Lead generation and segmentation
 
 FluentCRM lets you capture your LifterLMS students as leads and tag contacts based on course enrollment and completion.
@@ -84,7 +87,10 @@ The **Check Condition** block allows you to segment contacts in your automation 
 
 ![Conditional](/integrations/lifterlms-integration-with-fluentcrm/conditional-7.webp)
 
-To configure this, click **Add Property** and select **LifterLMS** from the dropdown. You can then define conditions using properties such as **Enrollment Courses**, **Course Completed**, **Enrollment Memberships**, **Last Enrollment Date**, and **First Enrollment Date**.
+To configure this, click **Add Property** and select **LifterLMS** from the dropdown. You can then define conditions using properties such as **Enrollment Courses**, **Course Completed**, **Enrollment Memberships**, **Last Enrollment Date**, **First Enrollment Date**, **Enrollment Categories**, and **Enrollment Tags**.
+
+>[!Note]
+> Until you enable LifterLMS data sync (the **Sync LifterLMS Students** button on the LifterLMS integration settings page), the group reads **LifterLMS (Sync Required)**, the date, category, and tag properties are disabled, and FluentCRM doesn't assess LifterLMS conditions.
 
 Once the conditions are set, contacts will proceed through different paths in the automation based on whether they meet the defined criteria.
 

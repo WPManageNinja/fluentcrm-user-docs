@@ -13,6 +13,9 @@ https://youtu.be/uNys-7rY6wA
 
 FluentCRM automatically integrates with WooCommerce and lets you automate various tasks including contact creation, segmentation, and marketing automation. Just follow this simple guide to learn how to automate these tasks with FluentCRM!
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 **Tutorial**: [Beginners Guide to WooCommerce Email Marketing Automation](https://fluentcrm.com/beginners-guide-to-woocommerce-email-marketing/)
 
 ### WooCommerce Opt-In Checkbox
@@ -21,18 +24,20 @@ Whenever a user places an order from WooCommerce, they can be imported automatic
 
 ![woocommerce checkout page ](/integrations/woocommerce-automation-with-fluentcrm/WooCommerce-Checkout-page-.webp)
 
-To add WooCommerce checkout subscription field, go to **Settings**\>**General Settings** and choose to **Enable Subscriber Checkout to WooCommerce Checkout Page**.
+To add WooCommerce checkout subscription field, go to **Settings > General Settings**, find the **WooCommerce Checkout Subscription Field** card, and check **Add a subscription checkbox to the WooCommerce checkout page**. The card shows these settings only with FluentCRM Pro. Without Pro it shows an upgrade prompt instead.
 
+<!-- TODO(screenshots): General-Settings-FluentCRM-1.webp is outdated: retake the WooCommerce Checkout Subscription Field card with the v3.3.5 labels (Add a subscription checkbox to the WooCommerce checkout page, Checkout Checkbox Label, Check the checkout page checkbox by default). Update later. -->
 ![general settings fluentcrm 1](/integrations/woocommerce-automation-with-fluentcrm/General-Settings-FluentCRM-1.webp)
 
 Here are the details for the other settings:
 
--   **Checkout Label:** Give a label for the checkbox.
+-   **Automatically fill checkout fields with the current contact's details:** Prefill the checkout form for a customer FluentCRM already knows.
+-   **Checkout Checkbox Label:** Give a label for the checkbox.
 -   **Assign List**: Assign the contacts to your particular contact List.
 -   **Assign Tags**: Assign the contacts to your particular contact Tags.
--   **Auto Checked**: Enable the checkbox automatically for the customer.
--   **Do not show Checkbox**: Hide the checkbox for the customer if he is already added in the FluentCRM subscription list.
--   **Double Opt-in**: Enable double [Opt-in email](/fluentcrm-global-settings#4-toc-title) from the contacts.
+-   **Check the checkout page checkbox by default**: Enable the checkbox automatically for the customer.
+-   **Do not show the checkbox if the current user is already subscribed**: Hide the checkbox for a customer who is already subscribed in FluentCRM.
+-   **Double Opt-in**: Check **Enable double opt-in email confirmation** to send a double [Opt-in email](/fluentcrm-global-settings#4-toc-title) to the contacts.
 
 ### Contact Segmentation
 
@@ -69,12 +74,12 @@ You will notice a pop-up window appear. And then select **WooCommerce** from the
 
 From here, you can select one of four available triggers. Currently, available [WooCommmerce Triggers](/fluentcrm-automation-triggers#2-toc-title) are
 
-1.  **New Order(Processing)** - This will trigger the automation funnel once a new order is placed on WooCommerce for the targetted products, product category or all products.
+1.  **New Order (Processing)** - This will trigger the automation funnel once a new order reaches Processing, or goes directly to Completed, on WooCommerce for the targetted products, product category or all products.
 2.  **Order Completed** - This will trigger the automation funnel once an order has been marked as completed in your WooCommerce store for the targetted products, product category or all products.
 3.  **Order Refunded**: This will trigger an automation funnel once an order gets refunded for the targetted products, product category or all products.
 4.  **Order Status Changed**: This will trigger an automation funnel when an Order status changes.
 
-For demonstration purposes, we are using the **New Order(Processing)** trigger. So, this funnel will start once a new order is added as processing. Click on the **Continue** button.
+For demonstration purposes, we are using the **New Order (Processing)** trigger. So, this funnel will start once a new order reaches Processing or goes directly to Completed. Click on the **Continue** button.
 
 ![automations fluentcrm 1](/integrations/woocommerce-automation-with-fluentcrm/Automations-FluentCRM-1.webp)
 
@@ -82,7 +87,7 @@ Next, a pop-up box will appear with some options to set up the funnel automation
 
 In the **Conditions** section, choose for which products this automation will run using the **Target Products** option. You can also keep it blank to run to any product purchase. With **Target Product Categories,** you can select from which product category the automation will run.
 
-Choose the **Purchase Type** for what type of purchase you want to run this funnel. There are three options; **Any type of purchase, Only for first purchase & From 2nd Purchase.** Click the **Save Settings** button when you're satisfied with the trigger configuration.
+Choose the **Purchase Type** for what type of purchase you want to run this funnel. There are three options; **Any type of purchase, Only for first purchase & From second purchase.** Click the **Save Settings** button when you're satisfied with the trigger configuration.
 
 ![triggers condition ](/integrations/woocommerce-automation-with-fluentcrm/Triggers-Condition-.webp)
 
@@ -135,6 +140,9 @@ If you want to use other conditionals please check out [this documentation](/con
 FluentCRM also allows you to add products to your email templates with ease. If you’re using WooCommerce, you’ll notice two **Product Blocks** are arrive. This blocks allows you automatically fetch WooCommerce products within your email template with a purchase button.
 
 ![Product Block](/integrations/woocommerce-automation-with-fluentcrm/image-9.webp)
+
+>[!Note]
+> The single WooCommerce product block works in the free plugin. The multi-product block requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
 
 To add a product block for selling your products on WooCommerce, select any product block that your needs. Next, you’ll be asked to select your product. Choose the product you want to add and hit **Done**.
 

@@ -15,7 +15,7 @@ In this article, you’ll learn how the FluentCommunity and FluentCRM integratio
 
 First, go to **Settings** in your FluentCommunity dashboard. Open the **Features & Addons** tab and locate the **Recommended Plugins** section. Then, click **Install FluentCRM** to automatically set up the integration.
 
-> **Note:** The free version of FluentCRM is sufficient to perform all automated tasks for FluentCommunity.
+> **Note:** You don't need FluentCRM Pro for the FluentCommunity integration. Several building blocks (marked below) need **FluentCommunity Pro**. Without it, FluentCommunity shows those actions as locked **Upgrade to FluentCommunity Pro** blocks.
 
 ![install and activate 1](/integrations/fluentcommunity-integration-with-fluentcrm/install-and-activate-1-scaled.webp)
 
@@ -30,13 +30,15 @@ To access these, go to **FluentCRM → Automations**, click **\+ New Automation*
 ### Available Automation Triggers
 
 -   **Joined in a Space:** Triggered when a member joins a specific Space. Perfect for sending automated "Welcome" guides or specialized onboarding emails.
--   **Left from a Space:** If you select this trigger, automation will start when a user leaves a Space in FluentCommunity. 
--   **User Level (Leaderboard) Upgraded:** Triggered when a member reaches a new level. Ideal for sending congratulatory messages, awarding badges, or unlocking special offers.
--   **Enrolled in a Course:** If you select this trigger, automation will start when a user enrolls in a course in FluentCommunity.
+-   **Left from a Space** (FluentCommunity Pro): If you select this trigger, automation will start when a user leaves a Space in FluentCommunity. 
+-   **User Level (Leaderboard) Upgraded** (FluentCommunity Pro): Triggered when a member reaches a new level. Ideal for sending congratulatory messages, awarding badges, or unlocking special offers.
+-   **Enrolled in a course:** If you select this trigger, automation will start when a user enrolls in a course in FluentCommunity.
 -   **Completed a course:** Triggered once a user finishes a course.
--   **Unenrolled from a Course:** Initiated if a user unenrolls, helping you automate follow-ups or administrative cleanup.
+-   **Unenrolled from a course** (FluentCommunity Pro): Initiated if a user unenrolls, helping you automate follow-ups or administrative cleanup.
 -   **Section/Topic Completed:** Runs when a student completes a specific section or topic within a course.
 -   **Lesson Completed:** Runs when a student completes an individual lesson.
+
+The course triggers appear only when the course module is enabled in FluentCommunity.
 
 Once you select your desired **Trigger**, click the **Continue** button. Also, you can give a **Title** to your Automation in the **Internal Label** field for easy referencing later. But if you leave it blank, the title will be automatically set based on your chosen trigger.
 
@@ -52,11 +54,14 @@ Click the **Plus (+) icon**, or hover over it and select **Add Action / Goal**, 
 
 ### Available Automation Actions
 
+All FluentCommunity actions need **FluentCommunity Pro**. The course actions appear only when the course module is enabled in FluentCommunity.
+
 -   **Add to Space:** This action allows you to automatically add a user to a specific Space within your community.
 -   **Change Space Membership Status:** Use this to activate or block a user's membership within a Space.
 -   **Remove from Space:** This action automatically removes a user from a designated Space.
 -   **Remove Courses:** This enables you to remove a user from specific selected courses.
 -   **Enroll to Courses:** This action automatically adds a user to your selected community courses.
+-   **Reset Course Progress:** Resets the user's progress in the selected courses. The user stays enrolled.
 -   **Add Badge To User:** This allows you to award a specific badge to a user's community profile as they progress through the funnel.
 -   **Remove Community Badge:** Use this action to remove a specific badge from a user's profile.
 -   **Add or Remove Verification Sign (Blue Badge) To User:** This specific action allows you to grant or revoke the verification "Blue Badge" for a user's profile.
@@ -69,14 +74,16 @@ You can manage community access directly from your **contact** list without sett
 
 First, go to **Contacts → All Contacts** from the FluentCRM navigation menu. Next, select the contacts you want either individually by checking the boxes or all at once by clicking the checkbox before the **Email** column.
 
-Then, open the **Select Action** dropdown and choose the FluentCommunity action you want to apply.
+Then, open **More** (or **Actions** on a narrow screen) in the bulk bar and choose the FluentCommunity action you want to apply. The bulk actions need **FluentCommunity Pro**.
 
+<!-- TODO(screenshots): crm-contact-6-scaled.webp is outdated: it shows the old Bulk Action dropdown; the 3.3.5 bulk bar uses More / Actions. Retake. Update later. -->
 ![crm contact 6](/integrations/fluentcommunity-integration-with-fluentcrm/crm-contact-6-scaled.webp)
 
 After selecting the desired action, select the desired **Space/Course** where you want to **Add/Remove** the contacts using the Dropdown list.
 
-Finally, click the **Confirm** button to add to selected space.
+Finally, click the apply button, which shows the action and the number of contacts, for example **Add to selected Space · 3 contacts**.
 
+<!-- TODO(screenshots): add-to-selected-space-7-scaled.webp is outdated: it shows the old Confirm button; the apply button now reads e.g. Add to selected Space · 3 contacts. Retake. Update later. -->
 ![add to selected space 7](/integrations/fluentcommunity-integration-with-fluentcrm/add-to-selected-space-7-scaled.webp)
 
 ## Targeted Email Campaigns
@@ -101,6 +108,9 @@ You can target community members by utilizing **Automation** to apply specific L
 ![by list and tag 9](/integrations/fluentcommunity-integration-with-fluentcrm/by-list-and-tag-9-scaled.webp)
 
 #### By Advanced Filter (Pro Feature)
+
+>[!Note]
+> The Advanced Filter requires **FluentCRM Pro**, and the FluentCommunity filters require **FluentCommunity Pro**.
 
 With [**FluentCRM Pro**](/how-to-install-upgrade-and-activate-license), you can target members even more precisely without manual tagging. Now, click on the **\+ Add** button to start the filtering where you will get two options **Space Membership** and **Course Enrollment** for **FluentCommunity**.
 

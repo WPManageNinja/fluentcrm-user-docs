@@ -8,13 +8,16 @@ order: 0
 # BuddyBoss integration with FluentCRM
 BuddyBoss is a very popular open-source solution for building online communities within no time! FluentCRM's BuddyBoss Integration allows you to import your BuddyBoss members, view people's BuddyBoss groups, and segment them by lists and tags. You can also create email campaigns, sequences, and tag-based automation to automate email marketing for your online community that's powered by BuddyBoss.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 ### Importing BuddyBoss members
 
 Importing your BuddyBoss members is easier with FluentCRM’s contact importing system. First, go to your FluentCRM dashboard and hit the **Import** button. This brings up a contact import pop-up from where you can choose **BuddyBoss** as the source of your import and click **Next**.
 
 ![buddyboss contact import](/integrations/buddyboss-integration-with-fluentcrm/oYf9NveZb0DM_Plsv-cQBcrSggoL_P3C-S-DahnmT7HTwky8KgMp8B36dG5_N9ftyh89nYbbNFbwbN1yf9VpAhMBBodw6etp833knRch64HNSyOtZTeH4YK6B0fO7yh_3rgBh2QO-s1600.png)
 
-In the next step, choose whether you want to **Import by Member Type** or by **Member Groups**. You’ll be also required to select **BuddyBoss Member Type**/**Group** depending on your selection. Make sure to select FluentCRM tags that you want to apply.
+In the next step, choose whether you want to **Import By Member Type** or **Import By Member Groups**. You’ll be also required to select **BuddyBoss Member Type**/**Group** depending on your selection. Make sure to select FluentCRM tags that you want to apply.
 
 ![buddyboss contact import](https://lh3.googleusercontent.com/UE2SWHbwUHEorW9ucmmoW_wjIhgfkS7aRNscdIc3rNyiXvPRuOYAViI7npdu8H1YyRsTwvQRfkfBZBqGVO4DO3knMuHuSDZiT3C5sklGSOixii2PZoHTQIsQeEM1Mbd4h6ytmqf_=s1600)
 
@@ -22,7 +25,7 @@ In the next step, FluentCRM will import all your BuddyBoss contacts. You can als
 
 ![buddyboss contact import](/integrations/buddyboss-integration-with-fluentcrm/_2mpuFD0k8HuxbUnVupfjLqomXXrEeMpb_B05FN4yG2IcgUXsFke9IXxWQh49EogtN6T80tC8qh0KJUXydojDuHkey5ZbitXDSLgCUQ-Hh6cIQp9eqeeyOTI1MSTO4qG-us4go3I-s1600.png)
 
-If you have any automation running for the tags you applied to the new contacts you can also disable any list/tag-based automation by keeping the **Do Not Trigger Automations** radio button checked.
+If you have any automation running for the tags you applied to the new contacts you can also disable any list/tag-based automation by keeping the **Do Not Trigger Automations (Tag and List Events)** radio button checked.
 
 ### **Contact Segmentation**
 

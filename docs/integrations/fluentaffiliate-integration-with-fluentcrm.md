@@ -40,12 +40,11 @@ After selecting the **Affiliate Account Approved** trigger from the automation b
 
 First, you can set the **Automation Name**, which is the primary label for your funnel, and add an optional **Internal Description** for your own reference.
 
-Next, configure the **Subscription Status**. By default, contacts entering this automation will be set to **Subscribed**. You can also check the box to **Run the automation actions even contact status is not in subscribed status,** if you need the automation to run for contacts with other statuses like "**Pending**" or "**Unsubscribed**".
+Next, configure the **Subscription Status**. By default, contacts entering this automation will be set to **Subscribed**. You can also check the box to **Run the automation actions even if the contact status is not subscribed**, if you need the automation to run for contacts with other statuses like "**Pending**" or "**Unsubscribed**". Choose **Pending** as the status if new contacts should receive a double opt-in email first.
 
 The **Conditions** section determines how the automation handles contacts who already exist in your FluentCRM database:
 
--   **Update if Exist:** This is the default behavior. If an existing contact triggers this automation, their profile information will be updated.
--   **Skip this automation if contact already exist:** Check this box to prevent the automation from running for any contact that is already in your database.
+-   **If Contact Already Exist?:** Choose one option. **Update if Exists** is the default: if an existing contact triggers this automation, their profile information is updated. **Skip this automation if the contact already exists** prevents the automation from running for any contact that is already in your database.
 -   **Restart the Automation Multiple times for a contact for this event:** Enable this option if you want a contact to be able to re-enter this automation every time the trigger event occurs. If this is disabled, a contact can only go through this specific automation funnel once.
 
 Once you have configured the settings, click the **Save Settings** button to finalize the trigger and continue building your automation workflow.
@@ -70,7 +69,7 @@ After adding the **Create Affiliate Account** action to your funnel, a settings 
 
 **A. Internal Label & Description:** These are for your reference inside the automation builder to help you identify and understand this step.
 
-**B. Affiliate Status:** Set the initial status for the new affiliate account. You can choose to have them automatically **Approved** or set them as **Pending** for manual review.
+**B. Affiliate Status:** Set the initial status for the new affiliate account. You can choose to have them automatically **Approved**, set them as **Pending** for manual review, or mark them **Rejected**.
 
 **C. Rate Type:** Select the commission structure for this affiliate. You can use the **Default** rate from your main FluentAffiliate settings or specify a custom **Percentage** or **Fixed Amount** commission.
 
@@ -86,6 +85,9 @@ Once you have configured all the settings, click **Save Settings** to confirm th
 
 ### **Contact Segmentation & Filtering with FluentAffiliate Data**
 
+>[!Note]
+> The Advanced Filter requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 The integration allows you to filter and segment your contacts in FluentCRM based on their data in FluentAffiliate. This is useful for sending targeted email campaigns or for viewing specific groups of contacts.
 
 You can find these filtering options in Advance Filters:
@@ -97,7 +99,7 @@ The available FluentAffiliate conditions for segmentation are:
 -   **Is Affiliate:** Filter contacts based on whether they are an affiliate or not.
 -   **Affiliate ID:** Find a specific contact by their unique Affiliate ID.
 -   **Total Referrals:** Segment contacts based on the number of referrals they have generated (e.g., more than 10, less than 5).
--   **Status:** Filter affiliates by their current account status (e.g., Active, Pending, Rejected).
+-   **Status:** Filter affiliates by their current account status (**Active**, **Inactive**, or **Pending**).
 -   **Earnings:** Segment contacts based on their total lifetime earnings.
 -   **Unpaid Earnings:** Filter contacts by their current unpaid earnings balance.
 -   **Registration Date:** Find affiliates who registered within a specific date range.

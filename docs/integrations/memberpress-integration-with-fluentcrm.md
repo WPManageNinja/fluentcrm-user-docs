@@ -11,6 +11,9 @@ Integrating MemberPress with FluentCRM allows you to build automated marketing f
 
 The best part? FluentCRM integrates with MemberPress automatically! Just ensure both plugins are installed on your WordPress site, and follow these straightforward steps to set up MemberPress automation.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 ## Creating a New Automation
 
 In your FluentCRM dashboard, click on **Automation** from the navbar. This will take you to the Automation page. From there, click on the **New Automation** button to get started.
@@ -25,7 +28,7 @@ If you'd prefer to create your own funnel, you can start from scratch by clickin
 
 Now enter an **Internal Label** for the automation funnel, select the **MemberPress** category to see the available triggers for the MemberPress, now choose the trigger that suits your needs. There are two [Memberpress Triggers](/fluentcrm-membership-triggers).
 
-1.  **Membership Enrollment:** When a member enrolls at a membership level.
+1.  **Membership Enrolled:** When a member enrolls at a membership level.
 2.  **Subscription Expired:** when members' subscriptions expire this trigger will start.
 
 Click the **Continue** button for the next step.
@@ -35,8 +38,8 @@ Click the **Continue** button for the next step.
  * **Automation Name**: Start by giving your automation a name. You can also add an internal description if needed.
  * **Subscription Status**: Set the subscription statuses for enrolled or expired members. For example, if you select **"Subscription Status: Pending"**, a double opt-in email will automatically be sent to new subscribers.
  * **Run Actions for Non-Subscribed Contacts**: If you check the **"Run the automation actions even if the contact status is not subscribed"** box, the automation will execute even for contacts who are not subscribed.
- * **Condition**: To run the automation for specific courses, click on the dropdown field. You'll see the list of courses you’ve previously created in MemberPress. Select the specific course(s) you want the automation to target.
- * **Restart Automation for a Contact**: Enable the **'Restart the Automation Multiple Times for a Contact for This Event'** option if you want the automation to restart for a contact who’s already in it. If left unchecked, the automation will skip the contact if they already exist in the funnel.
+ * **Target Membership Levels**: To run the automation for specific membership levels, click the dropdown field and select the MemberPress membership levels you want the automation to target. Leave it blank to run for any level enrollment.
+ * **Restart Automation for a Contact**: Enable the **Allow this event to restart the automation for the same contact** option if you want the automation to restart for a contact who’s already in it. If left unchecked, the automation will skip the contact if they already exist in the funnel.
 
 ![memberpress integration fluentcrm 4](/integrations/memberpress-integration-with-fluentcrm/Memberpress-Integration-FluentCRM-4-scaled-4.webp)
 

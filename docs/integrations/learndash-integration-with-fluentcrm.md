@@ -11,6 +11,9 @@ Learndash is one of the most popular LMS plugins for WordPress. If you have crea
 
 Follow these simple guides to learn how to integrate Learn Dash with FluentCRM.
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 https://www.youtube.com/watch?v=H3JY6gWEYjs
 
 **Tutorial:** [Learndash email marketing automation with FluentCRM](https://fluentcrm.com/learndash-email-marketing-automation-tutorial/)
@@ -27,14 +30,15 @@ Navigate to FluentCRM Settings from the top menu. From the left-hand sidebar, cl
 
 ### Configuring Global Sync Settings
 
-Once the popup appears, you can define how LearnDash students are imported into FluentCRM:
+**Manage** opens the LearnDash settings in the page itself (breadcrumb **Integrations > LearnDash**). You can define how LearnDash students are imported into FluentCRM:
 
- * **Default Contact Status:** Select the status (e.g., Subscribed) that should be assigned to students upon sync.
- * **Default Lists:** Choose the specific List(s) where all synced students will be added.
- * **Default Tags:** Choose the Tag(s) that should be applied to every LearnDash student.
+ * **Default Lists for Contacts (Optional):** Choose the specific List(s) where all synced students will be added.
+ * **Default Tags for Contacts (Optional):** Choose the Tag(s) that should be applied to every LearnDash student.
+ * **Default Contact Status (for new contacts):** Select the status (e.g., Subscribed) that should be assigned to new contacts upon sync.
 
 After you have selected your preferred Lists and Tags, click the **Sync LearnDash Students** button. This will instantly update your existing student data and ensure that all future students are automatically segmented based on these global settings.
 
+<!-- TODO(screenshots): image-67.webp is outdated: field labels read Default List to Contact / Default Tag for Contact; 3.3.5 reads Default Lists for Contacts (Optional) / Default Tags for Contacts (Optional), in that order before the status. Retake. Update later. -->
 ![image](/integrations/learndash-integration-with-fluentcrm/image-67.webp)
 
 Your data syncing has been completed and you can re-sync data again or disable auto-syncing data here. To save your settings click the **Save** button from the top right corner.
@@ -74,7 +78,7 @@ You will notice a pop-up window appear. Add a suitable Internal Label and choose
 3.  **Course Completed:** This will let you trigger an automation funnel when someone completes a Learndash course.
 4.  **Lesson Completed:** This will let you trigger an automation funnel when someone Completes a lesson in a Learndash course.
 5.  **Topic Completed:** This will let you trigger an automation funnel when someone completes a topic in a Learndash course lesson.
-6.  **Group Enrollment:** This will let you trigger an automation funnel when someone enrolls in a group in Learndash.
+6.  **Group Enrolled:** This will let you trigger an automation funnel when someone enrolls in a group in Learndash.
 
 ![image](/integrations/learndash-integration-with-fluentcrm/image-72.webp)
 
@@ -84,7 +88,7 @@ When you select a trigger and click **Continue**, a pop-up box will appear with 
 
 Also, you can change your **Subscription Status** and **conditions**, and select the specific courses to run this Automation with the **Target Courses field**.
 
-If you enable the **Restart the Automation Multiple Times** option for this event, it will restart the automation for a contact already in an automation.
+If you enable the **Allow this event to restart the automation for the same contact** option for this event, it will restart the automation for a contact already in an automation.
 
 Once you’re done setting up the trigger click on the **Save Settings** button, now you can use Actions, Goals, and Conditionals to design your marketing automation Funnel.
 
@@ -102,11 +106,11 @@ Then you will notice a pop-up with a set of Action blocks to choose from. If you
 
 From here, you can choose any type of action block. Please check our funnel action blocks documentation to learn how to use [funnel action blocks](/primary-automation-actions).
 
-**Enroll To Course:** This action enrolls the contact into a specific LearnDash course.
+**Enroll in Course:** This action enrolls the contact into a specific LearnDash course.
 
 **Remove From Course:** This action removes the contact from a particular LearnDash course.
 
-**Enroll To Group:** This action enrolls the contact into a certain LearnDash group.
+**Enroll in Group:** This action enrolls the contact into a certain LearnDash group.
 
 **Remove From Group:** This action removes the contact from a specific LearnDash group.
 
@@ -116,7 +120,7 @@ From here, you can choose any type of action block. Please check our funnel acti
 
 [Goals/Trigger blocks](/goals-or-benchmark-actions) are goal or trigger items that your user might do. They let you measure these steps and automate the funnel based on goal completion.
 
-Click on the plus icon(+) to open the pop-up for selecting the **Add Action/Goals**. For Learndash, you can choose **List Applied goal.** 
+Click on the plus icon(+) to open the pop-up for selecting the **Add Action/Goals**. For Learndash, you can choose the **Contact Added to List** goal. 
 
 ![image](/integrations/learndash-integration-with-fluentcrm/image-76.webp)
 
@@ -142,7 +146,7 @@ Once you've completed these steps, you'll see a report of your course enrollment
 
 Advanced filtering allows you to use a variety of essential data points, including the latest enrollment date, beginning enrollment data, courses enrolled, enrolled categories, and enrollment tags. This makes it simple to send hyper-targeted emails and implement automation.
 
-Now, you may filter your course data. To perform filtering, navigate to your **FluentCRM contact** area and click the **Advanced filter** button. Next, select the **Add** button to begin filtering data. 
+The Advanced Filter requires **FluentCRM Pro**. To filter your course data, navigate to your **FluentCRM contact** area and click the **Advanced filter** button. Next, select the **Add** button to begin filtering data. 
 
 Here you can add multiple filters by clicking the **+OR** icon. Also, you can delete your advanced data filter by clicking the **delete** icon on the left sidebar.
 
@@ -152,11 +156,11 @@ You must choose **Learndash** for data filtering. Then click the **Filter** opti
 
 -   **Last Enrollment Date**
 -   **First Enrollment Date**
--   **Enrollment Course**
--   **Enrollment Group**
+-   **Enrollment Courses**
+-   **Enrollment Groups**
 -   **Enrollment Categories**
 -   **Enrollment Tags**
--   **Is a Student?**
+-   **Is a student?**
 -   **Completed Lessons**
 
 ![image](/integrations/learndash-integration-with-fluentcrm/image-79.webp)

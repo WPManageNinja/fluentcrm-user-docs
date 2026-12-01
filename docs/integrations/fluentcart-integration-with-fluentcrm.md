@@ -48,13 +48,13 @@ After selecting the **Order Paid (Payment/Subscription)** trigger from the autom
 
 First, you can set the **Automation Name**, which is the primary label for your funnel, and add an optional **Internal Description** for your own reference.
 
-Next, configure the **Subscription Status**. By default, contacts entering this automation will be set to **Subscribed**. You can also check the box to **Run the automation actions even contact status is not in subscribed status**, if you need the automation to run for contacts with other statuses like “**Pending**”, “**Transactional**”, or “**Unsubscribed**“.
+Next, configure the **Subscription Status**. By default, contacts entering this automation will be set to **Subscribed**. You can also check the box to **Run the automation actions even if the contact status is not subscribed**, if you need the automation to run for contacts with other statuses like “**Pending**”, “**Transactional**”, or “**Unsubscribed**“.
 
 The **Conditions** section allows you to target the trigger with precision:
 
 -   **Target Products:** Start the automation only when specific products are purchased. Leave it blank to run for any product purchase.
 -   **Or Target Product Categories:** Alternatively, start the automation only when a product from a specific category is purchased. Leave it blank to run for any category.
--   **Restart the Automation Multiple times for a contact for this event:** Enable this option if you want a contact to re-enter this automation every time they make a qualifying purchase. If this is disabled, a contact can only go through this specific automation funnel once.
+-   **Allow this event to restart the automation for the same contact:** Enable this option if you want a contact to re-enter this automation every time they make a qualifying purchase. If this is disabled, a contact can only go through this specific automation funnel once.
 
 Once you have configured the settings, click the **Save Settings** button to finalize the trigger and continue building your automation workflow.
 
@@ -64,7 +64,9 @@ Once you have configured the settings, click the **Save Settings** button to fin
 
 ## **Automation Actions for FluentCart**
 
-After a FluentCart trigger starts an automation, you can use any of FluentCRM's core action blocks to build a powerful and customized workflow. There are no specific "FluentCart" actions because the integration is designed to work seamlessly with all of FluentCRM's native features.
+After a FluentCart trigger starts an automation, you can use any of FluentCRM's core action blocks to build a powerful and customized workflow. The integration also adds one FluentCart action:
+
+-   **Create Coupon:** Creates a FluentCart coupon code for the contact who reaches this step. You can then use the matching <code>&#123;&#123;cart_coupon.*&#125;&#125;</code> SmartCode in a later email to send them their code.
 
 For example, after an **Order Paid** trigger, you could:
 
@@ -74,6 +76,10 @@ For example, after an **Order Paid** trigger, you could:
 -   Use **Add Notes & Activity** to add a record of the purchase to the contact's profile.
 
 If you want to know more about automation actions, check out our [documentation](/primary-automation-actions) for detailed steps.
+
+## **FluentCart goal**
+
+FluentCart also adds the **Order Paid (Payment/Subscription)** goal. Add it from **Add Action / Goal** to run a step when a new order is paid in FluentCart. It has the same **Target Products** and **Or Target Product Categories** options as the trigger.
 
 ## **FluentCart SmartCodes**
 
@@ -139,6 +145,9 @@ To insert one, open the email editor, click the **SmartCode** (`{}`) button in t
 
 The integration allows you to filter and segment your contacts in FluentCRM based on their purchase history and data from FluentCart. This is useful for sending targeted email campaigns or for creating dynamic contact segments.
 
+>[!Note]
+> The Advanced Filter requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 You can find these filtering options in **Advanced Filters**:
 
 1.  In the main **Contacts** dashboard, enable the **Advanced Filter** by clicking the **toggle** button. Next, click the **Add** button and select **FluentCart**. This will display all the available advanced filters. Simply choose the filters you need and configure them according to your requirements.
@@ -155,8 +164,13 @@ The available FluentCart conditions for segmentation are:
 -   **Product Categories:** Segment customers who have bought items from certain categories.
 -   **Used Coupons:** Find all contacts who have used a specific coupon code.
 -   **Active Licenses:** Filter based on currently active licenses.
+-   **Active Variation Licenses:** Filter based on active licenses for specific product variations.
 -   **Expired Licenses:** Find contacts with expired licenses.
+-   **Expired Variation Licenses:** Find contacts with expired licenses for specific product variations.
 -   **Has any active license?:** Segment contacts based on whether they have any active licenses or not.
+
+>[!Note]
+> The license filters appear only when the License module is active in FluentCart.
 
 >[!Note]
 > FluentCart purchase dates, such as **First Order Date** and **Last Order Date**, follow the date format set in your FluentCRM date preferences.
