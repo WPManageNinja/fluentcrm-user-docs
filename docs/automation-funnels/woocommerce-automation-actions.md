@@ -11,6 +11,9 @@ FluentCRM offers [Action](/primary-automation-actions) blocks (i.e., tasks that 
 
 ## Actions for WooCommerce Automation 
 
+>[!Note]
+> This feature requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 > Before you proceed, you need to **set up** the **WooCommerce** in your **WordPress** **Site** to get all the WooCommerce-related Triggers and Actions.  
 > **Additionally**, to get the **WooCommerce Subscription-related triggers**, install and activate the **WooCommerce Subscriptions** extension. See [WooCommerce Subscription Triggers](/woocommerce-subscription-triggers).
 
@@ -28,9 +31,12 @@ A pop-up page will appear with a set of Action blocks to choose from, scroll dow
 -   Add Order Note
 -   Create Coupon
 
+>[!Note]
+> **Change Order Status** and **Add Order Note** appear in the picker only when the automation's trigger is a WooCommerce order or subscription trigger. **Create Coupon** is always available.
+
 ![three woocommerce actions under actions blocks popup page](/automation-funnels/woocommerce-automation-actions/Three-WooCommerce-actions-under-Actions-Blocks-popup-page.webp)
 
-**A detailed explanation of the Actions mentioned above is given below –** 
+**A detailed explanation of the Actions mentioned above is given below –** 
 
 ### Changer Order Status
 
@@ -38,7 +44,7 @@ This action lets you **change the order status** in WooCommerce for the contacts
 
 A brief explanation of the options in the screenshot is given below:
 
--   **Interval Label**: A **Name** for the **Action** so that you may find it later easily.
+-   **Internal Label**: A **Name** for the **Action** so that you may find it later easily.
 -   **Internal Description**: A **description** of the **Action** that will be used as a **Subtitle**.
 -   **New Order Status**: Change the **Order** **Status** from the **Dropdown** list (e.g., pending payment, completed, canceled, etc.).
 
@@ -53,7 +59,7 @@ This action lets you **Add Notes** to the **Customer** in WooCommerce for the co
 
 A brief explanation of the options in the screenshot is given below:
 
--   **Interval Label**: Provide a **Name** for the **Action** so that you may find it later easily.
+-   **Internal Label**: Provide a **Name** for the **Action** so that you may find it later easily.
 -   **Internal Description**: Write a **description** for the **Action** that will be used as a **Subtitle**.
 -   **Order Note**: In this field, write your desired note. Also, you have the Smartcodes options on the right-hand side to include essential data automatically in your notes from the customers’ **Contacts**.
 -   **Order Note Type**: You have two options for adding notes either the **Private Note** for yourself or the **Note to Customer** for your WooCommerce Users.
@@ -72,10 +78,10 @@ https://youtu.be/Xv77Fd6Gifw?si=fW-HhjTLzDgbQfMC
 
 A brief explanation of the options in the screenshot is given below:
 
--   **Interval Label**: Provide a **Name** for the **Action** so that you may find it later easily.
+-   **Internal Label**: Provide a **Name** for the **Action** so that you may find it later easily.
 -   **Internal Description**: Write a **description** for the **Action** that will be used as a **Subtitle**.
 -   **Coupon Code Configuration Type**: Here, you will find two ways to configure Coupon Code. These are:  
-        1. **Configure From Scratch**    2. **Use** **Existing Coupon as Template**
+        1. **Configure From Scratch**    2. **Use** **Existing Coupon as Template**
 
 Now, select the **Type** of **Configuration** you want for your **Coupon Code** and click the **Continue** button.
 
@@ -105,7 +111,7 @@ All the options under the General tab are briefly explained below –
 
 -   **Coupon Code Prefix**: FluentCRM will generate a random coupon code for each contact. Use a prefix to make something like 'FluentCRM-XYZHS4'.
 -   **Discount Type:** In this option, you can select what type of **Discount** you want to include in your coupon. The discount can be based on **Percentage**, **Fixed** **Cart**, and **Fixed** **Products**.
--   **Amount:** Here, you can set the **Amount** for your coupon based on the discount types. You can set the amount as **Flat** or **Percentage**. 
+-   **Amount:** Here, you can set the **Amount** for your coupon based on the discount types. You can set the amount as **Flat** or **Percentage**. 
 -   **Coupon Expiry:** With this option, you can choose if your coupon should expire or not. Also, can set a **Fixed** expiration date. Plus you can set a limit for the expiration period (e.g., if you set it to 10 days, the coupon will expire after 10 days of its creation).
 -   **Allow Free Shipping**: Use **Yes** if you want to allow free shipping with your coupon. In this case, a free shipping method must be enabled in your shipping zone and be set to require "**a valid free shipping coupon**". Otherwise, keep it **No** if you do not want to allow free shipping.
 -   **Restrict the generated coupon to Contact Email Only:** Check the option if you want to restrict the use of the coupon to only those users who received the coupon via email and logged in using that email. If you leave it unchecked, anyone can use the service with the coupon code.
@@ -119,7 +125,7 @@ All the options under the **Restrictions & Limits** tab are briefly explained be
 -   **Minimum Spend**: This field grants you to set the minimum spend (subtotal) allowed to use the coupon.
 -   **Maximum Spend**: This field grants you to set the maximum spend (subtotal) allowed when using the coupon.
 -   **Products**: This field allows you to select the products where the coupon will be applied (i.e., selected products need to be in the cart for the "Fixed cart discount" to be applied.
--   **Exclude Products**: This field allows you to select the products where the coupon will not be applied. 
+-   **Exclude Products**: This field allows you to select the products where the coupon will not be applied. 
 -   **Product categories**: This field allows you to select the product categories where the coupon will be applied (i.e., selected product categories need to be in the cart for the "Fixed cart discount" to be applied).
 -   **Exclude Product categories**: Product categories that the coupon will not be applied to or need to be in the cart for the "Fixed cart discount" to be applied.
 -   **Individual use only:** Check this box if the coupon cannot be used with other coupons.
@@ -136,7 +142,7 @@ If you have any existing coupon, you can easily **configure it** by using this o
 
 To learn how to configure existing coupon code, follow the steps with screenshots below –
 
-First, select the **Use Existing Coupon as Template** option, now choose your coupon from the **Select your existing Coupon Code** dropdown field, and click the **Continue** button.
+First, select the **Use Existing Coupon as Template** option, now choose your coupon from the **Select an existing coupon code** dropdown field, and click the **Continue** button.
 
 Once you click continue, it will generate a **Dynamic Coupon Code** that you can copy and use as a SmartCode in emails or other actions.
 

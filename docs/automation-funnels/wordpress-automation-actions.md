@@ -10,6 +10,9 @@ FluentCRM provides several [Actions](/primary-automation-actions), **especially 
 
 > **Remember**, to use all the **WordPress** **Actions**, you need to have [FluentCRM Pro Plugin](/how-to-install-upgrade-and-activate-license) installed and activated in your WordPress Site.
 
+>[!Note]
+> Adding or changing **Create WordPress User**, **Update WordPress User Meta**, **Change WordPress User Role** and **Remove WordPress User Role** needs the WordPress `promote_users` capability. Without it, these blocks don't appear in the action list, and saving or importing an automation that contains them fails with "Only users with the promote_users capability can add or change...".
+
 ## All WordPress Actions
 
 Go to the **Automation** section from the **FluentCRM Navbar**, and open your **desired** **Automation** by clicking on its title.  
@@ -35,11 +38,11 @@ This action lets you **Create WordPress Users** with a role (if the user is not 
 
 #### Settings of Create WP User Action
 
--   **Interval Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it according to your needs.
+-   **Internal Label**: Here, a **Name** for the Action will be automatically added so you can easily find it later. You can change it according to your needs.
 
 -   **Internal Description**: A **description** **of the action** will also be automatically added as a Subtitle. You can also change it according to your needs.
 
--   **User Role**: Select available **WordPress** **User** **Roles** for the **CRM Contacts** using the **Dropdown** **Arrow**. To learn more about WordPress User Roles, read this [**Documentation**](https://wordpress.org/documentation/article/roles-and-capabilities/#summary-of-roles). 
+-   **User Role**: Select a **WordPress** **User** **Role** for the **CRM Contacts** using the **Dropdown** **Arrow**. The list leaves out **Administrator** and any role with admin-level capabilities (such as `manage_options`, `edit_users` or `install_plugins`). To learn more about WordPress User Roles, read this [**Documentation**](https://wordpress.org/documentation/article/roles-and-capabilities/#summary-of-roles). 
 
 -   **Password**: Check the **Generate Password Automatically** box for automatic password generation for WP Users. Or you can set a custom password manually by entering the custom text or using the [**SmartCodes**](/merge-codes-smart-codes-usage/#wp-user-codes) **Button** in the **Provide Custom User Password** field. 
 
@@ -55,7 +58,7 @@ Once you are done, click the **Save Settings** button to save all your changes. 
 
 ![Create WP user](/automation-funnels/wordpress-automation-actions/Create-WP-User-4.webp)
 
-### 2. Update WP User Meta
+### 2. Update WordPress User Meta
 
 This action lets you **Update WP User Meta Data** for the contacts within the automation funnel.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
@@ -66,22 +69,24 @@ Here are the Settings of the Update WordPress User Meta action:
    1.  **Meta Key**: The key is mapped to the Database as the Meta Key.
    2.  **Meta Value**: The value against the User Meta Key. You can use **SmartCodes** too as described in this **[SmartCode Documentation](/merge-codes-smart-codes-usage/#wp-user-codes).**
 
+    Protected keys (capabilities, user level, sessions, application passwords and similar) are skipped, and the action notes "These protected user meta keys were not updated: ..." in its activity.
+
 > To learn the use of first Two settings mentioned in the screenshot below, read this [**Section**](/wordpress-automation-actions/#settings-of-create-wp-user-action) as it works the same way.
 
 Once you are done, click the **Save Settings** button to save all your changes.
 
 ![Update WP user meta](/automation-funnels/wordpress-automation-actions/Update-WP-User-Meta-5.webp)
 
-### 3. Change WP User Role
+### 3. Change WordPress User Role
 
 This action lets you **Change** connected **WordPress User Roles** for the contacts within the automation funnel.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action. 
 
-Here are the Settings of the Change WP User Role action:
+Here are the Settings of the Change WordPress User Role action:
 
--   **User Role**: Select available **WordPress** **User** **Roles** for the **CRM Contacts** using the **Dropdown** **Arrow**. To learn more about WordPress User Roles, read this [**Documentation**](https://wordpress.org/documentation/article/roles-and-capabilities/#summary-of-roles). 
+-   **User Role**: Select a **WordPress** **User** **Role** for the **CRM Contacts** using the **Dropdown** **Arrow**. The list leaves out **Administrator** and any role with admin-level capabilities (such as `manage_options`, `edit_users` or `install_plugins`). To learn more about WordPress User Roles, read this [**Documentation**](https://wordpress.org/documentation/article/roles-and-capabilities/#summary-of-roles). 
 
--   **Replacing Existing Role**: Check this boxing you want the User Role selected will be replaced or updated for the user. If you do not check this, then the User Role you Selected will be appended to the User. 
+-   **Replace Existing Role**: Check **Replace user role** to replace the user's existing roles with the selected role. If you leave it unchecked, the selected role is added to the user's existing roles. FluentCRM never replaces an administrator's role. 
 
 > To learn the use of first Two settings mentioned in the screenshot below, read this [**Section**](/wordpress-automation-actions/#settings-of-create-wp-user-action) as it works the same way.
 
@@ -89,14 +94,14 @@ Once you are done, click the **Save Settings** button to save all your changes.
 
 ![Change WP user role](/automation-funnels/wordpress-automation-actions/Change-WP-User-Role-6.webp)
 
-### 4. Remove the Selected Role of User 
+### 4. Remove WordPress User Role
 
 This action lets you Select the WordPress Role that you want to remove from the targeted Contact.  
 After selecting this **Action**, a tab will appear on the right-hand side with options to set up your action.
 
-Here are the Settings of the Remove WP User Role action:
+Here are the Settings of the Remove WordPress User Role action (the settings panel is titled **Remove the selected WordPress user role**):
 
--   **User Role**: Select available **WordPress** **User** **Roles** for the **CRM Contacts** using the **Dropdown** **Arrow**. To learn more about WordPress User Roles, read this [**Documentation**](https://wordpress.org/documentation/article/roles-and-capabilities/#summary-of-roles). 
+-   **User Role**: Select the **WordPress** **User** **Role** to remove using the **Dropdown** **Arrow**. FluentCRM removes the role only if the user is not an administrator. If the user has no role left after the removal, FluentCRM adds the Subscriber role. To learn more about WordPress User Roles, read this [**Documentation**](https://wordpress.org/documentation/article/roles-and-capabilities/#summary-of-roles). 
 
 > To learn the use of first Two settings mentioned in the screenshot below, read this [**Section**](/wordpress-automation-actions/#settings-of-create-wp-user-action) as it works the same way.
 

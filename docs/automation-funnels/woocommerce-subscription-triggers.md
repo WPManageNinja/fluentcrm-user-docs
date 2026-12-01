@@ -21,30 +21,27 @@ These triggers are built into **FluentCRM Pro**. There is no separate FluentCRM 
 
 ## WooCommerce Subscription Triggers in FluentCRM
 
-With WooCommerce Subscriptions active, go to the **Automation** section from the **FluentCRM Navbar**, and click on the **\+ New Automation** button. 
+With WooCommerce Subscriptions active, go to the **Automation** section from the **FluentCRM Navbar**, and click on the **\+ New Automation** button. 
 
+<!-- TODO(screenshots): automation-2.webp is outdated if it shows the old button label; the button now reads New Automation. Update later. -->
 ![existing or new automatiton in fluent crm](/automation-funnels/woocommerce-subscription-triggers/automation-2.webp)
 
-Once you click the + New Automation button, a pop-up page will appear with all the Popular Pre-built Funnel Templates for creating automations.
+Once you click **New Automation**, the **Create an Automation** dialog opens on the trigger picker. (To start from a ready-made funnel, click **Pre-built Templates** instead.) Click **WooCommerce** in the left sidebar and you will find five subscription triggers alongside the WooCommerce order triggers:
 
-Now, you just need to click on the desired templates and it will redirect you to the [Automation Editor](/automation-editor/#automation-editor) where the full funnel diagram will be ready automatically. Alternatively, to get all the WooCommerce-related triggers, simply click on the **Create from Scratch** box.
-
-Here, another pop-up will appear for creating an Automation Funnel where you will find the WooCommerce options from the left sidebar.  
-Now click on **WooCommerce** and you will find five subscription triggers:
-
--   Subscription Activated
+-   Subscription activated
 -   Renewal Payment Received
--   Subscription Cancelled
+-   WooCommerce Subscription Canceled
 -   Renewal Payment Failed
 -   Renewal Subscription Expired
 
-Once you select your desired Subscription Trigger, put a **Label** under the **Internal Label** field for this automation funnel so that you can easily find it later. 
+Once you select your desired Subscription Trigger, click **Continue** to create the automation and open the editor. 
 
+<!-- TODO(screenshots): woo-subscription-triggers-3.webp is outdated if it shows the old create dialog and trigger names; retake the WooCommerce category. Update later. -->
 ![automations woocomerce](/automation-funnels/woocommerce-subscription-triggers/woo-subscription-triggers-3.webp)
 
-**A detailed explanation of the Triggers mentioned above is given below –** 
+**A detailed explanation of the Triggers mentioned above is given below –** 
 
-### Subscription Activated
+### Subscription activated
 
 This automation funnel will start once a WooCommerce subscription starts or changes to active. Once you select this trigger, a pop-up will appear with options to manage your funnel.
 
@@ -54,7 +51,8 @@ This automation funnel will start once a WooCommerce subscription starts or chan
 -   **Internal Description**: Write a description that will be used as a **Subtitle** in the **Block** **Diagram** in the [Automation Editor](/automation-editor/#automation-editor).
 -   **Contact Status**: Choose the status for the customer's contact if they aren't in FluentCRM yet. Selecting **Pending** sends a double opt-in email to new contacts. To learn more, see [Contact Status](/fluentcrm-contacts-status).
 -   **Target Products**: Select the **Products** for which this automation will run. Otherwise, **leave** this field **Blank** if you want this funnel **to** **run for all products**.
--   **Restart**: Check this option if you want the **automation to run multiple times** for the contact that triggers the automation.
+-   **Allow this event to restart the automation for the same contact**: Check this option if you want the **automation to run multiple times** for the contact that triggers the automation. It sits under the **Conditions** heading.
+-   **Also restart when a paused subscription is resumed**: Applies only when the restart checkbox is on. It restarts the automation when an on-hold subscription goes back to active without a renewal payment. Renewals and recovered payments never restart it.
 
 Once you are done, click the **Save Settings** button to save all your changes.
 
@@ -65,9 +63,9 @@ After selecting this trigger, a pop-up will appear with the same options as the 
 
 Once you are done, click the **Save Settings** button to save all your changes.
 
-### Subscription Cancelled
+### WooCommerce Subscription Canceled
 
-This funnel will start when a WooCommerce Subscription is canceled. After selecting this trigger, a pop-up will appear with the same options as above.
+This funnel will start when a WooCommerce Subscription is canceled. After selecting this trigger, a pop-up will appear with the same options as above, except the extra **Also restart when a paused subscription is resumed** checkbox, which only Subscription activated has.
 
 Once you are done, click the **Save Settings** button to save all your changes.
 
