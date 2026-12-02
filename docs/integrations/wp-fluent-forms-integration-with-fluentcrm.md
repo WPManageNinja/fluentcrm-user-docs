@@ -70,6 +70,9 @@ If you want to know more about how to create an automation, check out our [docum
 
 ### Available Automation Triggers
 
+>[!Note]
+> The **Subscription Canceled** and **Subscription Payment Received** triggers appear only when **Fluent Forms Pro** is active.
+
 -   **Subscription Canceled**This automation starts when a user cancels their subscription. It only applies to users who subscribed via Fluent Forms, and the cancellation must be done from the frontend by the user. If an admin cancels the subscription, this trigger won’t run.
 -   **Subscription Payment Received**This automation triggers when a user makes a subscription-based payment through Fluent Forms.
 -   **New Form Submission**This automation runs when a new form submission occurs.

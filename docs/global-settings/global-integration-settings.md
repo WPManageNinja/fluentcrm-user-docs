@@ -58,8 +58,8 @@ https://www.youtube.com/watch?v=RuAb-51Z4zs
 **WordPress Automations:**
 
 1.  WPFusion
-2.  [Zapier](/zapier-integration-with-fluentcrm)
-3.  [Webhooks (Incoming/Outgoing)](/webhook-integration)
+2.  [Zapier](/zapier-integration-with-fluentcrm) *(Pro)*
+3.  [Webhooks (Incoming/Outgoing)](/webhook-integration) *(Pro)*
 
 **Form Integrations:**
 

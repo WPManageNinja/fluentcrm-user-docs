@@ -107,6 +107,9 @@ The options available here to be selected are:
 
 FluentCRM allows you to import users from other WordPress plugins into FluentCRM contacts. The relevant importing guides are listed below:
 
+>[!Note]
+> Importing from the plugins listed below requires **FluentCRM Pro**. [See what's included →](/how-to-install-upgrade-and-activate-license)
+
 1.  **[Import contacts from WooCommerce](/import-contacts-to-fluentcrm-from-other-integrations/#Import-contacts-from-WooCommerce)**
 2.  **[Import contacts from Easy Digital Downloads (EDD)](/import-contacts-to-fluentcrm-from-other-integrations/#Import-contacts-from-Easy-Digital-Downloads)**
 3.  **[Import contacts from Learndash](/import-contacts-to-fluentcrm-from-other-integrations/#Import-contacts-from-Learndash)**

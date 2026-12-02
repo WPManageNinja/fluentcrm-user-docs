@@ -73,7 +73,7 @@ For example, after an **Order Paid** trigger, you could:
 -   Use the **Wait X Days/Hours** action to delay a follow-up.
 -   Use **Apply Tag** to segment the customer based on the product they purchased.
 -   Use **Send Custom Email** to send a thank you note with related product suggestions.
--   Use **Add Notes & Activity** to add a record of the purchase to the contact's profile.
+-   Use **Add Notes & Activity** to add a record of the purchase to the contact's profile (requires **FluentCRM Pro**).
 
 If you want to know more about automation actions, check out our [documentation](/primary-automation-actions) for detailed steps.
 

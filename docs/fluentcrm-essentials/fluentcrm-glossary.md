@@ -189,7 +189,7 @@ FluentCRM connects natively with these platforms. Each integration adds contact 
 ### Builders & Automation Tools
 - **Elementor**: *(Pro)* Capture Elementor form submissions as contacts. See [Elementor Integration](/elementor-integration-with-fluentcrm).
 - **Oxygen Builder**: Capture Oxygen form submissions as contacts. See [Oxygen Builder Integration](/oxygen-builder-integration-with-fluentcrm).
-- **Zapier**: Connect to 6,000+ third-party services through Zapier. See [Zapier Integration](/zapier-integration-with-fluentcrm).
+- **Zapier**: *(Pro)* Connect to 6,000+ third-party services through Zapier. See [Zapier Integration](/zapier-integration-with-fluentcrm).
 - **Webhook** *(Pro)*: Bidirectional HTTP endpoints for any external service. See [Webhook Integration](/webhook-integration).
 
 ---
