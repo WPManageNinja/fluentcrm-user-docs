@@ -1,5 +1,6 @@
 ---
 title: "WP-CLI Commands"
+description: "FluentCRM WP-CLI commands to activate a license, print stats, and sync WooCommerce or Easy Digital Downloads customers with chosen tags, lists and status."
 slug: "wp-cli-commands"
 category: "devloper"
 order: 0

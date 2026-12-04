@@ -1,5 +1,6 @@
 ---
 title: "Campaign Summary & Actions"
+description: "Read a sent campaign's report in FluentCRM, from open, click and bounce stats to link activity, and export or resend the email to selected recipients."
 slug: "campaign-summary-actions"
 category: "email-campaign"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Meta Cloud API Integration with FluentCRM"
+description: "Create a Meta app for WhatsApp, copy the phone number ID, business account ID, app secret, and permanent token to FluentCRM, then add the webhook."
 slug: "whatsapp-meta-cloud-api-integration"
 category: "whatsapp-module"
 order: 2

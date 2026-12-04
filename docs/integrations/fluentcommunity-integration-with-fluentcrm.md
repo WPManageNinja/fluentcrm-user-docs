@@ -1,5 +1,6 @@
 ---
 title: "FluentCommunity integration with FluentCRM"
+description: "Run FluentCRM automations when members join a FluentCommunity space, level up or finish a course, and add or remove users from spaces as actions."
 slug: "fluentcommunity-integration-with-fluentcrm"
 category: "integrations"
 order: 0

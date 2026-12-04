@@ -1,5 +1,6 @@
 ---
 title: "Content Blocks in Email Editor"
+description: "A tour of the text, media, design, conditional and integration blocks in the FluentCRM email editor, finished with an example email and its preview."
 slug: "content-blocks-in-fluentcrm-email-editor"
 category: "email-campaign"
 order: 0

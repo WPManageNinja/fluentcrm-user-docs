@@ -1,5 +1,6 @@
 ---
 title: "Dark Mode"
+description: "Switch the FluentCRM admin to the Light, Dark, or System theme from the header icon, and see how the per-browser setting affects charts and email previews."
 slug: "dark-mode"
 category: "miscellaneous"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Fluent Booking Integration with FluentCRM"
+description: "Connect FluentBooking to FluentCRM with a per-event feed, and trigger automations when a booking is confirmed, completed, canceled or rescheduled."
 slug: "fluent-booking-integration-with-fluentcrm"
 category: "integrations"
 order: 0

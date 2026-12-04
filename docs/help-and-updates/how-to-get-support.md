@@ -1,5 +1,6 @@
 ---
 title: "How to Get Support"
+description: "How to open a WPManageNinja support ticket for FluentCRM and what to include, such as steps to reproduce, screenshots, error messages and plugin versions."
 slug: "how-to-get-support"
 category: "help-and-updates"
 order: 0

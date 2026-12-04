@@ -1,5 +1,6 @@
 ---
 title: "Migrating into FluentCRM from Other Platforms"
+description: "Move contacts to FluentCRM from another CRM or email tool with CSV imports, bulk list export and import, or API migration from Mailchimp, Kit, and more."
 slug: "migrating-into-fluentcrm"
 category: "getting-started-with-audience"
 order: 0

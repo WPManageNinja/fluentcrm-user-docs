@@ -1,5 +1,6 @@
 ---
 title: "MCP for AI Agents"
+description: "Connect Claude Desktop, Claude Code, Cursor, or Codex to the built-in FluentCRM MCP server with an application password so AI agents can work in your CRM."
 slug: "mcp-for-ai-agents"
 category: "global-settings"
 order: 0

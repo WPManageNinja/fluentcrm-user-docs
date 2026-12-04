@@ -1,5 +1,6 @@
 ---
 title: "Capturing Leads Remotely from Fluent Forms"
+description: "Collect leads from Fluent Forms on another website by sending each submission through a Fluent Forms webhook feed to a FluentCRM incoming webhook URL."
 slug: "capturing-leads-through-fluent-forms-webhook"
 category: "forms"
 order: 0

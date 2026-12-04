@@ -1,5 +1,6 @@
 ---
 title: "Miscellaneous Actions"
+description: "Open a Fluent Support ticket for a contact straight from a FluentCRM automation using the Create Support Ticket action, with notes on each setting."
 slug: "miscellaneous-automation-actions"
 category: "automation-funnels"
 order: 0

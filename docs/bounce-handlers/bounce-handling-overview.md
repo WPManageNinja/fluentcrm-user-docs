@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling Overview"
+description: "How FluentCRM handles bounces, spam complaints and unsubscribes reported by your sending service, including the soft bounce limit and a guide per provider."
 slug: "bounce-handling-overview"
 category: "bounce-handlers"
 order: 0

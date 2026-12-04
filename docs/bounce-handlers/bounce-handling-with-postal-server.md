@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with Postal Server"
+description: "Create a webhook on your self-hosted Postal Server with the MessageDeliveryFailed and MessageBounced events so FluentCRM marks failed addresses as Bounced."
 slug: "bounce-handling-with-postal-server"
 category: "bounce-handlers"
 order: 0

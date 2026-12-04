@@ -1,5 +1,6 @@
 ---
 title: "Migrating into FluentCRM from MailChimp"
+description: "Generate a Mailchimp API key, choose the audience to import into FluentCRM, and map its tags and merge fields such as FNAME before running the import."
 slug: "migrating-into-fluentcrm-from-mailchimp"
 category: "migrating-from-other-platforms"
 order: 0

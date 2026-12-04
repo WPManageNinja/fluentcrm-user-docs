@@ -1,5 +1,6 @@
 ---
 title: "Cron Job: FluentCRM Cron with EasyCron"
+description: "EasyCron is another remote cron option for FluentCRM sites. Set the URL to call, run it every minute, match your WordPress timezone, and check the logs."
 slug: "fluentcrm-cron-with-easycron"
 category: "fluentcrm-essentials"
 order: 0

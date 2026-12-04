@@ -1,6 +1,6 @@
 ---
 title: "Messaging Reports"
-description: "Track SMS and WhatsApp volume and delivery in FluentCRM with the Messaging report: attempted, sent, delivered, failed, received, and opt-out counts plus outbound and engagement charts."
+description: "Check SMS and WhatsApp delivery in the FluentCRM Messaging report, with sent, delivered, failed, reply, and opt-out counts for any date range and channel."
 slug: "messaging-reports"
 category: "advanced-reports"
 order: 0

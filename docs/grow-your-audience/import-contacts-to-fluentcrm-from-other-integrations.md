@@ -1,5 +1,6 @@
 ---
 title: "Import from Other Plugins & Integrations"
+description: "Bring existing customers, students and members into FluentCRM from WooCommerce, EDD, LearnDash, MemberPress, BuddyBoss and other plugins with tag mapping."
 slug: "import-contacts-to-fluentcrm-from-other-integrations"
 category: "grow-your-audience"
 order: 0

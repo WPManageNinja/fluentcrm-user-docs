@@ -1,5 +1,6 @@
 ---
 title: "Global Search"
+description: "Press the / key to open FluentCRM Global Search and find contacts, email campaigns, automations, companies, or notes, using scope chips to narrow results."
 slug: "global-search"
 category: "miscellaneous"
 order: 0

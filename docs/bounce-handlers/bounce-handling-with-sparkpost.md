@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with SparkPost"
+description: "Which SparkPost events to send to FluentCRM (Bounce, Spam Complaint, Link Unsubscribe) and how hard and soft bounces affect a contact's status differently."
 slug: "bounce-handling-with-sparkpost"
 category: "bounce-handlers"
 order: 0

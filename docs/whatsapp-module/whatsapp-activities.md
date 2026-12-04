@@ -1,5 +1,6 @@
 ---
 title: "WhatsApp Activities"
+description: "Track which WhatsApp messages were delivered, read, or failed in the FluentCRM Activities log, retry failures, and learn how STOP replies opt people out."
 slug: "whatsapp-activities"
 category: "whatsapp-module"
 order: 6

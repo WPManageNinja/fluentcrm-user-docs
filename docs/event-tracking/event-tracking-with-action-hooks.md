@@ -1,5 +1,6 @@
 ---
 title: "Event Tracking with Action Hooks"
+description: "Record custom events on a contact with the fluent_crm/track_event_activity hook in a code snippet, then fetch them from the FluentCRM REST API."
 slug: "event-tracking-with-action-hooks"
 category: "event-tracking"
 order: 0

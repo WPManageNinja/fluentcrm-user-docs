@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with SMTP2GO"
+description: "Add a webhook in SMTP2GO for Bounce, Spam and Unsubscribe events, then use its Test button to confirm that FluentCRM receives the bounce data."
 slug: "bounce-handling-with-smtp2go"
 category: "bounce-handlers"
 order: 0

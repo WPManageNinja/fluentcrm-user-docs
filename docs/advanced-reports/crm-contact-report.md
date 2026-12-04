@@ -1,6 +1,6 @@
 ---
 title: "CRM Contact Report"
-description: "Analyze your FluentCRM contact database with the CRM Contact Report — track contact statuses, growth trends, geographic distribution, and top tags and lists for smarter marketing decisions."
+description: "Use the FluentCRM Contacts report to check status breakdowns, contact growth over time, a country heatmap, and which tags and lists are growing fastest."
 slug: "crm-contact-report"
 category: "advanced-reports"
 order: 0

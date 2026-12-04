@@ -1,5 +1,6 @@
 ---
 title: "SureCart Automation With FluentCRM"
+description: "Use the SureCart New Order Success and Order Revoked triggers in FluentCRM for upsell, thank-you and win-back emails, with optional target products."
 slug: "surecart-automation-with-fluentcrm"
 category: "integrations"
 order: 0

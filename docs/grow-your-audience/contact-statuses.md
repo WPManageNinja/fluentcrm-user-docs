@@ -1,5 +1,6 @@
 ---
 title: "Contact Statuses"
+description: "Reference for the seven FluentCRM contact statuses, from Subscribed and Pending to Bounced and Spammed, and how to change status for contacts in bulk."
 slug: "contact-statuses"
 category: "grow-your-audience"
 order: 0

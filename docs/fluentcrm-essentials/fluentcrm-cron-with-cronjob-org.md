@@ -1,5 +1,6 @@
 ---
 title: "Cron Job: FluentCRM Cron with Cron-job.org"
+description: "When your host offers no shell access, use the free cron-job.org service to call your wp-cron.php URL and check its job history to confirm FluentCRM runs."
 slug: "fluentcrm-cron-with-cronjob-org"
 category: "fluentcrm-essentials"
 order: 0

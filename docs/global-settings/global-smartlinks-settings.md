@@ -1,5 +1,6 @@
 ---
 title: "Smart Links"
+description: "Create FluentCRM Smart Links that redirect to a target URL while adding or removing tags and lists, track who clicked, and log contacts in automatically."
 slug: "global-smartlinks-settings"
 category: "global-settings"
 order: 0

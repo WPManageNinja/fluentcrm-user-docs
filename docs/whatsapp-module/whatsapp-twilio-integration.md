@@ -1,5 +1,6 @@
 ---
 title: "Twilio WhatsApp Integration with FluentCRM"
+description: "Send WhatsApp messages from FluentCRM through Twilio, testing first with the Twilio Sandbox and then registering your own sender before you go live."
 slug: "whatsapp-twilio-integration"
 category: "whatsapp-module"
 order: 3

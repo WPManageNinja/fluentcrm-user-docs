@@ -1,5 +1,6 @@
 ---
 title: "Introduction to FluentCRM Automation"
+description: "Start here for FluentCRM automation basics: how triggers, actions, and goals fit together, plus a tour of the Automations dashboard and activity log."
 slug: "introduction-to-fluentcrm-automation"
 category: "automation-funnels"
 order: 0

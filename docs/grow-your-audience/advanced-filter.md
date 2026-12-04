@@ -1,5 +1,6 @@
 ---
 title: "Advanced Filter"
+description: "Build contact filters in FluentCRM Pro with the Advanced Filter, combining contact, activity and integration properties using AND and OR conditions."
 slug: "advanced-filter"
 category: "grow-your-audience"
 order: 0

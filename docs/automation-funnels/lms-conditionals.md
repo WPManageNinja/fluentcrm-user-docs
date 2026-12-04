@@ -1,5 +1,6 @@
 ---
 title: "LMS Conditionals"
+description: "Split FluentCRM automation paths by course and membership status in LifterLMS, LearnDash, and TutorLMS using the LMS conditionals described on this page."
 slug: "lms-conditionals"
 category: "automation-funnels"
 order: 0

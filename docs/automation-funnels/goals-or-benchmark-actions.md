@@ -1,5 +1,6 @@
 ---
 title: "Goals or Benchmark Actions"
+description: "Add goals to a FluentCRM automation, set each as an optional or required point, and track link clicks, tag or list changes, and store orders as benchmarks."
 slug: "goals-or-benchmark-actions"
 category: "automation-funnels"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Contact Overview"
+description: "Walk through a single FluentCRM contact profile, from the header, lists and tags to the Overview and Emails tabs that log every message sent."
 slug: "contact-overview"
 category: "grow-your-audience"
 order: 0

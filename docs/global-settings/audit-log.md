@@ -1,5 +1,6 @@
 ---
 title: "Audit Log"
+description: "Turn on the FluentCRM Audit Log to see which manager changed what and when, then search, export, and delete old entries to keep the log manageable."
 slug: "audit-log"
 category: "global-settings"
 order: 0

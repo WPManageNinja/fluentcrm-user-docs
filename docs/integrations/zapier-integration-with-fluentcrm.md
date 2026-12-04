@@ -1,5 +1,6 @@
 ---
 title: "Zapier Integration with FluentCRM"
+description: "Pass contacts between FluentCRM and apps like Google Sheets through Zapier, using an incoming webhook URL and an outgoing webhook automation action."
 slug: "zapier-integration-with-fluentcrm"
 category: "integrations"
 order: 0

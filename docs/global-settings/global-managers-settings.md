@@ -1,5 +1,6 @@
 ---
 title: "Managers"
+description: "Give WordPress users FluentCRM manager access and pick each one's permissions, from viewing or deleting contacts to sending emails and editing automations."
 slug: "global-managers-settings"
 category: "global-settings"
 order: 0

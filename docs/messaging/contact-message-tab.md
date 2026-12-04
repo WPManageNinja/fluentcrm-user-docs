@@ -1,5 +1,6 @@
 ---
 title: "Contact Message Tab"
+description: "Use the Message tab on a FluentCRM contact profile to read SMS and WhatsApp history, change channel consent status, and send a reply or approved template."
 slug: "contact-message-tab"
 category: "messaging"
 order: 2

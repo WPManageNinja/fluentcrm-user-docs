@@ -1,5 +1,6 @@
 ---
 title: "Kadence Memberships Integration with FluentCRM"
+description: "Automate emails for Kadence Memberships (formerly Restrict Content Pro) in FluentCRM when a membership is first enrolled, canceled or expires, by level."
 slug: "restrict-content-pro-integration-with-fluentcrm"
 category: "integrations"
 order: 0

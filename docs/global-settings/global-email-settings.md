@@ -1,5 +1,6 @@
 ---
 title: "Email Settings"
+description: "Set the default From name, email, and reply-to for FluentCRM, edit the email footer, pick an unsubscribe redirect, and configure the email preference form."
 slug: "global-email-settings"
 category: "global-settings"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Action Hooks"
+description: "A reference of FluentCRM action hooks for contact events such as creation, updates, list and tag changes, status changes, bulk imports and deletion."
 slug: "action-hooks"
 category: "devloper"
 order: 0

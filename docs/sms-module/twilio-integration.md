@@ -1,5 +1,6 @@
 ---
 title: "Twilio SMS Integration"
+description: "Connect Twilio to FluentCRM for SMS with your Account SID, Auth Token, and From Number, then add the incoming webhook URL so contact replies get captured."
 slug: "twilio-integration"
 category: "sms-module"
 order: 2

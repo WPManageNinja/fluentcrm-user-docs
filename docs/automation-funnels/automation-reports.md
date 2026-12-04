@@ -1,5 +1,6 @@
 ---
 title: "Automation Reports"
+description: "Open the reports for any FluentCRM automation to read its chart, step completion counts, email analytics, and each contact's progress through the funnel."
 slug: "automation-reports"
 category: "automation-funnels"
 order: 0

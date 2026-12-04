@@ -1,5 +1,6 @@
 ---
 title: "Abandoned Cart Settings"
+description: "Configure FluentCRM abandoned cart tracking for WooCommerce and FluentCart, including drivers, cart timing, GDPR consent, and user roles to exclude."
 slug: "abandoned-cart-settings"
 category: "global-settings"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Incoming Webhooks"
+description: "Create a FluentCRM incoming webhook so external apps and forms can add or update contacts, with a default list, tags, company, and status for each request."
 slug: "global-incoming-webhooks"
 category: "global-settings"
 order: 0

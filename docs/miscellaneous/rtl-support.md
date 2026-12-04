@@ -1,5 +1,6 @@
 ---
 title: "RTL Support"
+description: "FluentCRM loads a right-to-left layout on its own when your site language is Arabic, Hebrew, Persian, or Urdu. See what gets mirrored and the known limits."
 slug: "rtl-support"
 category: "miscellaneous"
 order: 0

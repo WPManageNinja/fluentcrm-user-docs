@@ -1,5 +1,6 @@
 ---
 title: "FluentBoards integration with FluentCRM"
+description: "Start FluentCRM automations when a contact is added to a FluentBoards task or a task changes stage, and create tasks or boards from templates as actions."
 slug: "fluentboards-integration-with-fluentcrm"
 category: "integrations"
 order: 0

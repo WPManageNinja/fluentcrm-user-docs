@@ -1,5 +1,6 @@
 ---
 title: "Migrating into FluentCRM from MailerLite"
+description: "MailerLite subscribers can move to FluentCRM through a direct API import, with MailerLite groups and tags arriving as FluentCRM tags you can auto-create."
 slug: "migrating-into-fluentcrm-from-mailerlite"
 category: "migrating-from-other-platforms"
 order: 0

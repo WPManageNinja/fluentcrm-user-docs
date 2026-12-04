@@ -1,5 +1,6 @@
 ---
 title: "Cron Job: FluentCRM Cron With xCloud"
+description: "Switch your xCloud site from WP-Cron to the server-level xCloud-Cron at an Every Minute interval, then confirm FluentCRM tasks in the Cron Job Monitor."
 slug: "fluentcrm-cron-with-xcloud"
 category: "fluentcrm-essentials"
 order: 0

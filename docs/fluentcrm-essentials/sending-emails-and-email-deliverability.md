@@ -1,5 +1,6 @@
 ---
 title: "Email Delivery of FluentCRM"
+description: "Why FluentCRM recommends FluentSMTP for delivery, which email providers it supports, and how campaign scheduling and background email processing work."
 slug: "sending-emails-and-email-deliverability"
 category: "fluentcrm-essentials"
 order: 0

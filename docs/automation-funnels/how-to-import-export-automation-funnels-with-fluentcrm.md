@@ -1,5 +1,6 @@
 ---
 title: "Export-Import Automations"
+description: "Export a FluentCRM automation funnel as a JSON file and import it on another site, for example to move a tested workflow from staging to live."
 slug: "how-to-import-export-automation-funnels-with-fluentcrm"
 category: "automation-funnels"
 order: 0

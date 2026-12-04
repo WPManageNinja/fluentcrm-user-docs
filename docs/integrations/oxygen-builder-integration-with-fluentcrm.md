@@ -1,5 +1,6 @@
 ---
 title: "Oxygen Builder Integration With FluentCRM"
+description: "Show or hide Oxygen Builder sections with FluentCRM conditions based on a logged-in user's contact tag, contact status, or whether a contact exists at all."
 slug: "oxygen-builder-integration-with-fluentcrm"
 category: "integrations"
 order: 0

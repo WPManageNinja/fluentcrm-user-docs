@@ -1,5 +1,6 @@
 ---
 title: "Paid Memberships Pro Integration with FluentCRM"
+description: "Create FluentCRM automations for Paid Memberships Pro that run when a member enrolls in a level, or when a membership level expires or gets canceled."
 slug: "paid-memberships-pro-integration-with-fluentcrm"
 category: "integrations"
 order: 0

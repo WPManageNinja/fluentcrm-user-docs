@@ -1,5 +1,6 @@
 ---
 title: "Membership Conditionals"
+description: "Check a contact's membership level in Paid Memberships Pro, Wishlist Member, or Kadence Memberships and route them down a separate FluentCRM path."
 slug: "membership-conditionals"
 category: "automation-funnels"
 order: 0

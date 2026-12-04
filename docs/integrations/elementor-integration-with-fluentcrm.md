@@ -1,5 +1,6 @@
 ---
 title: "Elementor Integration with FluentCRM"
+description: "Add FluentCRM as an Actions After Submit step in an Elementor form, map fields to contact fields, assign lists and tags, and turn on double opt-in."
 slug: "elementor-integration-with-fluentcrm"
 category: "integrations"
 order: 0

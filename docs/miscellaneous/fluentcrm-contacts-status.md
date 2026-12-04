@@ -1,5 +1,6 @@
 ---
 title: "FluentCRM Contacts Status"
+description: "A reference of the seven FluentCRM contact statuses, from Subscribed and Pending to Bounced, Complained, and Spammed, and which emails each can receive."
 slug: "fluentcrm-contacts-status"
 category: "miscellaneous"
 order: 0

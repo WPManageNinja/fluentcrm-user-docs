@@ -1,5 +1,6 @@
 ---
 title: "SMS Campaign Report"
+description: "Open the report for a sent SMS campaign in FluentCRM to check per-recipient delivery status, resend failed messages, and tag or untag contacts by result."
 slug: "sms-campaign-report"
 category: "sms-module"
 order: 5

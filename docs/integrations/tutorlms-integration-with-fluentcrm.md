@@ -1,5 +1,6 @@
 ---
 title: "TutorLMS Integration with FluentCRM"
+description: "Sync TutorLMS students to FluentCRM with default lists, tags and status, re-sync or use WP CLI for big sites, and automate on course and lesson events."
 slug: "tutorlms-integration-with-fluentcrm"
 category: "integrations"
 order: 0

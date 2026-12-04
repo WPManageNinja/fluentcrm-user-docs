@@ -1,5 +1,6 @@
 ---
 title: "Easy Digital Downloads Integration with FluentCRM"
+description: "Set up an EDD New Order Success automation in FluentCRM, target products and first or repeat purchases, and view Easy Digital Downloads data on contacts."
 slug: "easy-digital-downloads-integration-with-fluentcrm"
 category: "integrations"
 order: 0

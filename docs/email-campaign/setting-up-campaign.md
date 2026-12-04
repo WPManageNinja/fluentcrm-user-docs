@@ -1,5 +1,6 @@
 ---
 title: "Email Campaigns"
+description: "Create and send a FluentCRM email campaign step by step: compose the email, A/B test the subject, add UTM tags, choose recipients, and send or schedule it."
 slug: "setting-up-campaign"
 category: "email-campaign"
 order: 0

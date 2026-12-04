@@ -1,5 +1,6 @@
 ---
 title: "WhatsApp Campaign"
+description: "Build a WhatsApp campaign in FluentCRM in three steps: pick an approved template, map its variables with fallbacks, then choose recipients and send it."
 slug: "whatsapp-campaign"
 category: "whatsapp-module"
 order: 5

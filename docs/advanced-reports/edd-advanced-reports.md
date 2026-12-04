@@ -1,5 +1,6 @@
 ---
 title: "EDD - Advanced Reports"
+description: "See Easy Digital Downloads revenue, orders, AOV, active subscriptions, and license activations inside FluentCRM, then compare periods and export the data."
 slug: "edd-advanced-reports"
 category: "advanced-reports"
 order: 0

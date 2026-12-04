@@ -1,5 +1,6 @@
 ---
 title: "FluentCRM Glossary"
+description: "Plain-language definitions of FluentCRM terms, from contacts, tags, and dynamic segments to automations, SMS, deliverability, integrations, and licensing."
 slug: "fluentcrm-glossary"
 category: "fluentcrm-essentials"
 order: 0

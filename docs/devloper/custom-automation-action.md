@@ -1,5 +1,6 @@
 ---
 title: "Custom Automation Action"
+description: "Register a custom FluentCRM automation action with the fluentcrm_funnel_blocks filter, give it settings fields, and run your code when a funnel reaches it."
 slug: "custom-automation-action"
 category: "devloper"
 order: 0

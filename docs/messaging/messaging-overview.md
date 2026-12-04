@@ -1,5 +1,6 @@
 ---
 title: "Messaging Overview"
+description: "A tour of the FluentCRM Messaging module: how to enable it, which SMS and WhatsApp providers it supports, and what its campaigns, templates, and logs do."
 slug: "messaging-overview"
 category: "messaging"
 order: 0

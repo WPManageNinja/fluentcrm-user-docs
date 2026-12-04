@@ -1,5 +1,6 @@
 ---
 title: "Custom Contact Fields"
+description: "Create custom contact fields in FluentCRM, choose from text, number, select, date, and other types, reorder them, and bulk-update values for contacts."
 slug: "global-custom-contact-fields"
 category: "global-settings"
 order: 0

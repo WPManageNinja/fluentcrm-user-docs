@@ -1,5 +1,6 @@
 ---
 title: "Labels for Automations"
+description: "Create colored labels in FluentCRM, apply them to automations, and filter the Automations list by label so related funnels are easy to find and manage."
 slug: "labels-for-automations"
 category: "automation-funnels"
 order: 0

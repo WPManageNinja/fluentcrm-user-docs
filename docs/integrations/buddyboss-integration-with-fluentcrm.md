@@ -1,5 +1,6 @@
 ---
 title: "BuddyBoss integration with FluentCRM"
+description: "Import BuddyBoss members into FluentCRM by member type or group, and tag users automatically when they get a profile type or join or leave a group."
 slug: "buddyboss-integration-with-fluentcrm"
 category: "integrations"
 order: 0

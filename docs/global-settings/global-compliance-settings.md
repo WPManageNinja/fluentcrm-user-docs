@@ -1,5 +1,6 @@
 ---
 title: "Compliance"
+description: "FluentCRM privacy and GDPR options, including IP anonymization, deleting contacts with their WordPress user, one-click unsubscribe, Gravatar, and tracking."
 slug: "global-compliance-settings"
 category: "global-settings"
 order: 0

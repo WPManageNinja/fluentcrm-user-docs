@@ -1,5 +1,6 @@
 ---
 title: "Primary Automation Triggers"
+description: "Every primary trigger that can start a FluentCRM automation, from list and tag changes and birthdays to Fluent Forms submissions and WordPress sign-ups."
 slug: "fluentcrm-automation-triggers"
 category: "automation-funnels"
 order: 0

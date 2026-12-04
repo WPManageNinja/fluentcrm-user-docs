@@ -1,5 +1,6 @@
 ---
 title: "FluentCart Checkout Subscription"
+description: "Show a newsletter opt-in checkbox on the FluentCart checkout page and choose its label, list, tags, auto-check behavior, and double opt-in in FluentCRM."
 slug: "fluentcart-checkout-subscription"
 category: "global-settings"
 order: 0

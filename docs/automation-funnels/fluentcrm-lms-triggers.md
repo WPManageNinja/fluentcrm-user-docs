@@ -1,5 +1,6 @@
 ---
 title: "LMS Triggers"
+description: "Trigger FluentCRM funnels when students enroll, complete lessons, or finish courses in LearnDash, LifterLMS, TutorLMS, or FluentCommunity."
 slug: "fluentcrm-lms-triggers"
 category: "automation-funnels"
 order: 0

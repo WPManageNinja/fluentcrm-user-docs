@@ -1,5 +1,6 @@
 ---
 title: "Add and Manage All Contacts"
+description: "Add contacts to FluentCRM by hand, assign or create a company inline, and use the floating bulk bar to change tags, lists and status for many contacts."
 slug: "manage-contacts"
 category: "grow-your-audience"
 order: 0

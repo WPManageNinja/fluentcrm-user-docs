@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with PostMark"
+description: "Connect Postmark's Default Transactional Stream to FluentCRM with a Bounce and Spam Complaint webhook, and leave the message content option unchecked."
 slug: "bounce-handling-with-postmark"
 category: "bounce-handlers"
 order: 0

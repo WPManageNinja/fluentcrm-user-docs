@@ -1,5 +1,6 @@
 ---
 title: "Configure SMS Module"
+description: "Turn on the FluentCRM SMS module, choose Twilio or Amazon End User Messaging, then create SMS campaigns, track SMS activities, and text contacts directly."
 slug: "configure-sms-module"
 category: "sms-module"
 order: 1

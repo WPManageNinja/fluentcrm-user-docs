@@ -1,5 +1,6 @@
 ---
 title: "Event Tracking Record"
+description: "Start a FluentCRM automation with the Tracking Event Recorded trigger, set a minimum occurrence count, and branch contacts with event tracking conditions."
 slug: "event-tracking-record"
 category: "event-tracking"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Configure WhatsApp Module"
+description: "Enable WhatsApp in FluentCRM's Messaging settings, choose Meta Cloud API or Twilio WhatsApp as the provider, fill in its fields, and connect the webhook."
 slug: "configure-whatsapp-module"
 category: "whatsapp-module"
 order: 1

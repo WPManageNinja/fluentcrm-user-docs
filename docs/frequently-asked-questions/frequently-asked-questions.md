@@ -1,5 +1,6 @@
 ---
 title: "General Questions"
+description: "Answers to common FluentCRM questions on scheduled emails not sending, double opt-in with Fluent Forms, custom field mapping, and smart code fallbacks."
 slug: "frequently-asked-questions"
 category: "frequently-asked-questions"
 order: 0

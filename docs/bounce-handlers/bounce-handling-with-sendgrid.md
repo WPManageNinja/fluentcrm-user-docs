@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with SendGrid"
+description: "SendGrid setup for FluentCRM bounce handling: an Event Webhook in Mail Settings that posts Dropped, Bounced, Unsubscribed and Spam Report events."
 slug: "bounce-handling-with-sendgrid"
 category: "bounce-handlers"
 order: 0

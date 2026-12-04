@@ -1,5 +1,6 @@
 ---
 title: "LearnPress integration with FluentCRM"
+description: "Import LearnPress students into FluentCRM by course, tag them on enrollment, course or lesson completion, and filter contacts by completed lessons."
 slug: "learpress-integration-with-fluentcrm"
 category: "integrations"
 order: 0

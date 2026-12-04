@@ -1,5 +1,6 @@
 ---
 title: "Email Sequence"
+description: "Build a FluentCRM email sequence, set a delay and allowed days for each email, manage the contacts in it, and start it from an automation funnel."
 slug: "email-sequence"
 category: "email-campaign"
 order: 0

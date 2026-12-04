@@ -1,5 +1,6 @@
 ---
 title: "Cron Job: FluentCRM Cron With Cloudways"
+description: "Cloudways users can schedule wp-cron.php to run every minute from the Advanced tab of Cron Job Management, keeping FluentCRM email sending on schedule."
 slug: "fluentcrm-cron-with-cloudways"
 category: "fluentcrm-essentials"
 order: 0
