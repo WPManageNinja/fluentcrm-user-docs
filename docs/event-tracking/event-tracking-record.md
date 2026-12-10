@@ -25,15 +25,16 @@ Here you’ll add your Automation name. You can also edit it.
  * **Target Event Key:** Select or type the event key that starts this automation.
  * **Internal description:** Enter a Description of the description of your event.
  * **Minimum number of occurrences of the selected event:** Enter how many times the event must be recorded before the automation starts. By default, the count is 1.
+ * **Run the automation actions even if the contact status is not subscribed:** By default, this trigger starts only for contacts with the **Subscribed** status. Check this option to start it for contacts with any status.
  * **Advanced Event Tracking Conditions:** Optionally add conditions that check all tracking events for the contact.
  * **Allow this event to restart the automation for the same contact:** Off by default. A contact who is still active in the automation doesn't restart.
 
 After that click the **save setting** button to store your Tracking Events Record.
 
 >[!Note]
-> This trigger only starts if the contact has the **Subscribed** status. Otherwise, the automation is skipped.
+> Emails still go only to contacts with the **Subscribed** or **Transactional** status. With the option checked, an unsubscribed contact runs through the other actions, but email actions skip them.
 
-<!-- TODO(screenshots): tracking-event-recorded-2.webp is outdated: it shows the old "Minimum Occurrence Count" label and a "Run the automation actions even if the contact status is not subscribed" checkbox that 3.3.5 no longer has. Retake. Update later. -->
+<!-- TODO(screenshots): tracking-event-recorded-2.webp is outdated: it shows the old "Minimum Occurrence Count" label. Retake on 3.3.7, which shows a status note above the "Run the automation actions even if the contact status is not subscribed" checkbox. -->
 ![Tracking Event Recorded](/event-tracking/event-tracking-record/tracking-event-recorded-2.webp)
 
 Add an action by clicking the **Add Action/Goal** button. 

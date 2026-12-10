@@ -9,6 +9,52 @@ order: 0
 
 Stay updated with the latest improvements, new features, bug fixes, and performance enhancements in FluentCRM.
 
+## FluentCRM v3.3.7
+
+_Released on December 9, 2026_
+
+::: code-group
+
+```markdown [🚀 Improvements]
+• Counts Smart Link clicks more accurately, and stops email security scanners from running Smart Link and Link Click actions (Pro)
+• Applies the Added and Has purchase history filters to contact exports (Pro)
+• Lets the Contact Created, Contact's Birthday, and Tracking Event Recorded triggers start for unsubscribed contacts when "Run the automation actions even if the contact status is not subscribed" is checked (Pro)
+• Adds an SNS Topic ARN field to Amazon End User Messaging for signed inbound SMS (Pro)
+• Improves email editing, previews, subscription links, company and campaign saves, and translations
+• Verified compatibility with WordPress 7.2
+```
+
+```markdown [🐞 Bug fixes]
+• Fixes unsubscribe and manage subscription links written as {{crm.unsubscribe_url}} or {{crm.manage_subscription_url}} in a link
+```
+
+```markdown [🔒 Security]
+• Fixes security issues in WordPress account linking, Smart Links, campaign previews, form prefills, and access controls
+• Requires a valid provider signature on incoming SMS and WhatsApp webhooks (Pro)
+• Stops Smart Link auto-login for FluentCRM managers (Pro)
+```
+
+:::
+
+## FluentCRM v3.3.6
+
+_Released on December 7, 2026_
+
+::: code-group
+
+```markdown [🐞 Bug fixes]
+• Fixes email editor autosave and custom email previews
+• Fixes Smart Link click counts and automation triggers from email scanner visits
+• Fixes contact export filters and automation settings for unsubscribed contacts
+• Fixes saving companies and draft campaigns with empty dates
+```
+
+```markdown [🚀 Improvements]
+• Security updates and translation refinements
+```
+
+:::
+
 ## FluentCRM v3.3.5
 
 _Released on November 20, 2026_

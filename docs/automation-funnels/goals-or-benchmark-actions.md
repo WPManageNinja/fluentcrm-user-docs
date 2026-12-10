@@ -137,6 +137,9 @@ Here are the Settings of the Link Click action:
 
 -   **Redirect To**: Place the destination URL where you want the user to be redirected after clicking the link.
 
+>[!Note]
+> Email security scanners that open links before the reader does can't complete this goal. Now and then, a reader sees a short page with a **Continue** button before the redirect. One click on it completes the goal. See [Clicks from Email Security Scanners](/global-smartlinks-settings#clicks-from-email-security-scanners).
+
 >  To learn the use of all the other settings mentioned in the screenshot below, read this [**Section**](/goals-or-benchmark-actions/#settings-of-the-contact-added-to-list-action).
 
 Once you are done, click the **Save Settings** button to save all your changes.

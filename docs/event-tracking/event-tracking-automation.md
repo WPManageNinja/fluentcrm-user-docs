@@ -41,7 +41,7 @@ If you want the automation to restart for a contact who has already been through
 
 Now Click the **Save Settings** button to save it.
 
-<!-- TODO(screenshots): tags-4.webp is outdated: it shows the old Run When labels and a "Run the automation actions even if the contact status is not subscribed" checkbox that 3.3.5 no longer has. Retake. Update later. -->
+<!-- TODO(screenshots): tags-4.webp is outdated: it shows the old Run When labels. Retake. Update later. (The "Run the automation actions even if the contact status is not subscribed" checkbox is still on every trigger in 3.3.7.) -->
 ![Tags](/event-tracking/event-tracking-automation/tags-4.webp)
 
 ## Event Tracking Action

@@ -58,7 +58,7 @@ Once you select this trigger, a tab will appear on the right-hand side with opti
 
 -   **Run When**: Select whether the contact needs to belong to one list or all of the lists you’ve selected.
 
--   **Run the automation actions even if the contact status is not subscribed**: Check this option if you want to run the automation even when the contact's status is not subscribed. Every trigger has this checkbox.
+-   **Run the automation actions even if the contact status is not subscribed**: Check this option if you want to run the automation even when the contact's status is not subscribed. Every trigger has this checkbox. Emails still go only to contacts with the **Subscribed** or **Transactional** status, so email actions skip the others while the rest of the actions run.
 
 Below the trigger fields, a **Conditions** heading holds one more option:
 
@@ -103,11 +103,11 @@ Once you are done, click the **Save Settings** button to save all your changes.
 
 This automation funnel will be initiated on the day of the contact's birthday. With this funnel, you can send each of your subscribed contacts a custom birthday email or promotional offer on their birthday. Additionally, birthday marketing is a powerful technique to enhance customer experience and increase revenue.
 
-This trigger has no fields to set, only a note that it runs only for contacts with the **Subscribed** status. It always removes the contact from the automation and starts it again, so the contact runs through it every year.
+By default, this trigger runs only for contacts with the **Subscribed** status. To run it for contacts with any status, check **Run the automation actions even if the contact status is not subscribed** in the trigger settings. It always removes the contact from the automation and starts it again, so the contact runs through it every year.
 
 ### Contact Created
 
-This automation funnel will start once a new contact will be added. To learn the detailed process of adding contacts, read this [Documentation](/manage-contacts/#Add-New-Contact). It starts only for contacts whose status is **subscribed** or **pending**.
+This automation funnel will start once a new contact will be added. To learn the detailed process of adding contacts, read this [Documentation](/manage-contacts/#adding-new-contacts). By default, it starts only for contacts whose status is **subscribed** or **pending**. To start it for contacts with any status, check **Run the automation actions even if the contact status is not subscribed** in the trigger settings.
 
 Once you select this trigger, a tab will appear on the right-hand side with options to set your trigger.
 
