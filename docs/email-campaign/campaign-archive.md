@@ -1,5 +1,6 @@
 ---
 title: "Campaign Archive"
+description: "Publish past FluentCRM email campaigns on your site as a link list or card grid with the Campaign Archive block or shortcode, and pick which ones appear."
 slug: "campaign-archive"
 category: "email-campaign"
 order: 0

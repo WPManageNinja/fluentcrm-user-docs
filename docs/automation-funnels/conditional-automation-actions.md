@@ -1,5 +1,6 @@
 ---
 title: "Primary Conditionals"
+description: "Branch a FluentCRM automation with the Check Condition block, using AND/OR groups on contact fields, segments, activities, and custom fields."
 slug: "conditional-automation-actions"
 category: "automation-funnels"
 order: 0

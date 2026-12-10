@@ -1,5 +1,6 @@
 ---
 title: "Overview of Emails from FluentCRM"
+description: "An overview of the ways to send email with FluentCRM, from one-off campaigns and sequences to recurring sends, templates, patterns and automation emails."
 slug: "overview-of-emails-from-fluentcrm"
 category: "email-campaign"
 order: 0

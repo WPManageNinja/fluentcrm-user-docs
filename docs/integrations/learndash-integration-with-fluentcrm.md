@@ -1,5 +1,6 @@
 ---
 title: "Learndash Integration with FluentCRM"
+description: "Sync LearnDash students into FluentCRM, tag on enrollment or completion, and automate on triggers like Course Left or Topic Completed."
 slug: "learndash-integration-with-fluentcrm"
 category: "integrations"
 order: 0

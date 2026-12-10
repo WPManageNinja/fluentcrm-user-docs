@@ -1,5 +1,6 @@
 ---
 title: "Cron Job: Replace with a Server-side Cron Job (cPanel)"
+description: "Replace the visitor-triggered WordPress cron with a per-minute cPanel cron job that calls wp-cron.php, so FluentCRM campaigns and automations fire on time."
 slug: "replace-wordpress-cron-with-a-real-cron-job"
 category: "fluentcrm-essentials"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "FluentCRM Integrations Overview"
+description: "An overview of the plugins FluentCRM connects with, grouped into forms and e-commerce, LMS, membership, community, and page builder integrations."
 slug: "fluentcrm-integrations"
 category: "integrations"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Cloudflare or Security Plugin Compatibility"
+description: "Stop Cloudflare, Wordfence, WP Rocket, or LiteSpeed from blocking FluentCRM by excluding its REST API path, tracking URLs, and background AJAX actions."
 slug: "cloudflare-or-security-plugin-compatibility"
 category: "miscellaneous"
 order: 0

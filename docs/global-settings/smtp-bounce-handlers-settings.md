@@ -1,5 +1,6 @@
 ---
 title: "SMTP/Email & Bounce Handlers"
+description: "How FluentCRM sends mail through wp_mail and SMTP plugins like FluentSMTP, plus links to bounce handler guides for Amazon SES, Mailgun, SendGrid, and more."
 slug: "smtp-bounce-handlers-settings"
 category: "global-settings"
 order: 0

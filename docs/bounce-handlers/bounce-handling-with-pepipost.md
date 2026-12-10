@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with Pepipost"
+description: "Enter the FluentCRM webhook in Pepipost's Custom API settings for Unsubscribes, Bounces, Spam Reports and Invalids, and learn why Drops can be skipped."
 slug: "bounce-handling-with-pepipost"
 category: "bounce-handlers"
 order: 0

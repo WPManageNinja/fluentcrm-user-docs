@@ -1,5 +1,6 @@
 ---
 title: "Fluent Forms Advanced Configuration"
+description: "Add extra fields, tune Fluent Forms double opt-in and validation, and set up the FluentCRM feed with field mapping, dynamic tags, and force subscribe."
 slug: "opt-in-forms-advanced-configuration"
 category: "forms"
 order: 0

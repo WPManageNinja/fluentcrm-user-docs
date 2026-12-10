@@ -1,5 +1,6 @@
 ---
 title: "Abandoned Cart Report"
+description: "Measure cart recovery in FluentCRM with the Abandoned Carts report: recovered, lost, draft, and opt-out revenue, the recovery rate, and per-cart filters."
 slug: "abandoned-cart-report"
 category: "advanced-reports"
 order: 0

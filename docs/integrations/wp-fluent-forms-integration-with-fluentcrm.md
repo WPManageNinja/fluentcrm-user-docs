@@ -1,5 +1,6 @@
 ---
 title: "Fluent Forms integration with FluentCRM"
+description: "Configure a FluentCRM feed in Fluent Forms to map form fields to contacts, apply lists, dynamic tags and companies, and run only on payment events."
 slug: "wp-fluent-forms-integration-with-fluentcrm"
 category: "integrations"
 order: 0

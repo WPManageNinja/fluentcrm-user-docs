@@ -1,5 +1,6 @@
 ---
 title: "FluentSupport integration with FluentCRM"
+description: "Sync FluentSupport customers into FluentCRM, edit their tags and lists from a ticket, list tickets on the contact, and open tickets from automations."
 slug: "fluentsupport-integration-with-fluentcrm"
 category: "integrations"
 order: 0

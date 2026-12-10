@@ -1,5 +1,6 @@
 ---
 title: "System Admin Tools"
+description: "Use FluentCRM System Admin Tools to check REST API and cron status, review and export system logs, repair database indexes, or reset and clean up CRM data."
 slug: "fluentcrm-tools-settings"
 category: "global-settings"
 order: 0

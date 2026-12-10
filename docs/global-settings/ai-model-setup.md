@@ -1,5 +1,6 @@
 ---
 title: "AI Model Setup"
+description: "Connect OpenAI, Claude, Gemini, or OpenRouter to FluentCRM with your own API key, test the connection, and use AI to write emails and summarize contacts."
 slug: "ai-model-setup"
 category: "global-settings"
 order: 0

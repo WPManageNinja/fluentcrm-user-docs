@@ -1,5 +1,6 @@
 ---
 title: "Unified Inbox"
+description: "Read and answer every SMS and WhatsApp conversation from one FluentCRM screen, filter by channel or unread, and message contacts or unknown numbers."
 slug: "unified-inbox"
 category: "messaging"
 order: 1

@@ -1,6 +1,6 @@
 ---
 title: "FluentCRM Onboarding Wizard"
-description: "Step through the FluentCRM setup wizard to configure your business profile, create contact segment lists and tags, and complete your installation in just four quick steps."
+description: "Walk through the FluentCRM setup wizard to add your business details and logo, create your first contact lists and tags, and pick recommended plugins."
 slug: "fluentcrm-onboarding-wizard"
 category: "getting-started-with-audience"
 order: 1

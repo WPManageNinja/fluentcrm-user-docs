@@ -1,5 +1,6 @@
 ---
 title: "Conditional Sections in Email Editor"
+description: "Show or hide part of a FluentCRM email based on a contact's tags with the Conditional Section block, using the 'show if in' or 'show if not in' tag rules."
 slug: "conditional-sections-in-fluentcrm-email-editor"
 category: "email-campaign"
 order: 0

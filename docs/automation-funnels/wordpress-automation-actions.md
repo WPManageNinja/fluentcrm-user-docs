@@ -1,5 +1,6 @@
 ---
 title: "WordPress Actions"
+description: "Create WordPress users, update user meta, and add or remove user roles from a FluentCRM automation with these WordPress actions and their settings."
 slug: "wordpress-automation-actions"
 category: "automation-funnels"
 order: 0

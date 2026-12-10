@@ -1,5 +1,6 @@
 ---
 title: "Merge Codes / Smart Codes usage"
+description: "How FluentCRM merge codes (smart codes) use fallback values and transformers, how to insert them with @ or the { } menu, and a list of common codes."
 slug: "merge-codes-smart-codes-usage"
 category: "miscellaneous"
 order: 0

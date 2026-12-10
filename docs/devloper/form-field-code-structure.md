@@ -1,5 +1,6 @@
 ---
 title: "Form Field Code Structure"
+description: "PHP array field definitions for FluentCRM automation builder settings, covering shared keys like label and dependency plus code for each field type."
 slug: "form-field-code-structure"
 category: "devloper"
 order: 0

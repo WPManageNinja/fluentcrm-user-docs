@@ -1,5 +1,6 @@
 ---
 title: "Company Module"
+description: "Enable the FluentCRM Company Module to group contacts under company records, fetch logos from a website URL, and import or export companies by CSV."
 slug: "company-module"
 category: "grow-your-audience"
 order: 0

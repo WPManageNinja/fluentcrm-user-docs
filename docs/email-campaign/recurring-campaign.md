@@ -1,5 +1,6 @@
 ---
 title: "Recurring Campaign"
+description: "Send a recurring FluentCRM campaign daily, weekly or monthly with your latest posts or products, set send conditions, and pick recipients."
 slug: "recurring-campaign"
 category: "email-campaign"
 order: 0

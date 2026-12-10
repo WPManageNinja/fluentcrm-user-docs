@@ -1,6 +1,6 @@
 ---
 title: "Emails Report"
-description: "Track FluentCRM email marketing performance with the Emails Report — monitor sent, delivered, opened, clicked, and bounced metrics, performance charts, and recent campaign engagement in one dashboard."
+description: "The FluentCRM Emails report sums up sent, opened, clicked, and bounced counts across campaigns and automations, with charts and a recent campaigns list."
 slug: "emails-report"
 category: "advanced-reports"
 order: 1

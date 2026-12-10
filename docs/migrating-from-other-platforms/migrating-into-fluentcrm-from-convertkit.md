@@ -1,5 +1,6 @@
 ---
 title: "Migrating into FluentCRM from ConvertKit"
+description: "Bring your Kit (formerly ConvertKit) subscribers and tags into FluentCRM with the V3 API key and secret, then auto-create the tags during field mapping."
 slug: "migrating-into-fluentcrm-from-convertkit"
 category: "migrating-from-other-platforms"
 order: 0

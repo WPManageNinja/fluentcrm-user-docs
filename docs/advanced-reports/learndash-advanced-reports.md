@@ -1,5 +1,6 @@
 ---
 title: "LearnDash - Advanced Reports"
+description: "Track LearnDash students, course enrollments, and membership enrollments in FluentCRM, compare two date ranges, and find your top courses by enrollment."
 slug: "learndash-advanced-reports"
 category: "advanced-reports"
 order: 0

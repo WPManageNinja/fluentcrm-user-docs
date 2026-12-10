@@ -1,5 +1,6 @@
 ---
 title: "Migrating into FluentCRM from Drip"
+description: "Find your Drip API token and account ID, connect them to the FluentCRM importer, and map Drip tags and custom fields such as User_ID before you import."
 slug: "migrating-into-fluentcrm-from-drip"
 category: "migrating-from-other-platforms"
 order: 0

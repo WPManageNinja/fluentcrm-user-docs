@@ -1,5 +1,6 @@
 ---
 title: "Auto-Fill Fluent Forms Fields with FluentCRM Data"
+description: "Pre-fill Fluent Forms fields for logged-in visitors by placing the FluentCRM Data smartcode, including custom field keys, in each field's default value."
 slug: "auto-fill-fluent-forms-fields-with-fluentcrm-data"
 category: "miscellaneous"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Membership Triggers"
+description: "Membership triggers that start FluentCRM automations when members enroll, expire, or cancel in MemberPress, Paid Memberships Pro, Kadence, or Wishlist."
 slug: "fluentcrm-membership-triggers"
 category: "automation-funnels"
 order: 0

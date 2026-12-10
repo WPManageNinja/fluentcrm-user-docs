@@ -1,5 +1,6 @@
 ---
 title: "MemberPress integration with FluentCRM"
+description: "Use the Membership Enrolled and Subscription Expired triggers or the MemberPress upsell template in FluentCRM, and see member status in a contact widget."
 slug: "memberpress-integration-with-fluentcrm"
 category: "integrations"
 order: 0

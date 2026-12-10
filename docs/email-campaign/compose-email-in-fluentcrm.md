@@ -1,5 +1,6 @@
 ---
 title: "Compose Email in FluentCRM"
+description: "Walk through the FluentCRM block email editor: subject and preview text, typography, SmartCodes, content blocks, Raw HTML mode and sending a test email."
 slug: "compose-email-in-fluentcrm"
 category: "email-campaign"
 order: 0

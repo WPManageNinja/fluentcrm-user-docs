@@ -1,5 +1,6 @@
 ---
 title: "Labels for Email Campaigns"
+description: "Color-code FluentCRM email campaigns with labels: create and edit them in the Manage Labels panel, apply them to campaigns, and filter the list by label."
 slug: "labels-for-email-campaigns"
 category: "email-campaign"
 order: 0

@@ -1,6 +1,7 @@
 ---
 layout: home
 title: FluentCRM Documentation
+description: "Official FluentCRM documentation with guides to installing the plugin, managing contacts, sending email campaigns, building automations, and reports."
 titleTemplate: Marketing Automation for WordPress
 hero:
   name: FluentCRM

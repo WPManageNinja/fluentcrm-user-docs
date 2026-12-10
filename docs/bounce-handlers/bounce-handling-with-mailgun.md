@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with Mailgun"
+description: "Mailgun bounce handling for FluentCRM uses two webhooks, Spam Complaints and Permanent Failure, plus optional ones for Unsubscribes and temporary failures."
 slug: "bounce-handling-with-mailgun"
 category: "bounce-handlers"
 order: 0

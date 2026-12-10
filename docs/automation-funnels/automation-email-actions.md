@@ -1,5 +1,6 @@
 ---
 title: "Email Actions"
+description: "Configure FluentCRM email actions in automations to send a custom email, start or cancel sequence emails, schedule a campaign email, or set a From name."
 slug: "automation-email-actions"
 category: "automation-funnels"
 order: 0

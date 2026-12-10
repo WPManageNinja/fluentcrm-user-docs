@@ -1,5 +1,6 @@
 ---
 title: "Transfer License from one Domain to another"
+description: "To move FluentCRM Pro to a new site, deactivate the license from WordPress or your WPManageNinja account, then activate the same key on the new domain."
 slug: "transfer-license-from-one-domain-to-another"
 category: "getting-started-with-audience"
 order: 0

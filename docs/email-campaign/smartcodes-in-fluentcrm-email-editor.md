@@ -1,5 +1,6 @@
 ---
 title: "SmartCodes in the FluentCRM Email Editor"
+description: "Every SmartCode you can use in FluentCRM email subjects and content, from contact and general tokens to WP User, custom field and integration codes."
 slug: "smartcodes-in-fluentcrm-email-editor"
 category: "email-campaign"
 order: 0

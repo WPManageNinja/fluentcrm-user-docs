@@ -1,5 +1,6 @@
 ---
 title: "Ecommerce Conditionals"
+description: "A reference of FluentCRM ecommerce conditionals for WooCommerce, EDD, and FluentCart, such as total order count, purchased products, and used coupons."
 slug: "ecommerce-conditionals"
 category: "automation-funnels"
 order: 0

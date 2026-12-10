@@ -1,5 +1,6 @@
 ---
 title: "FluentCRM Global Settings"
+description: "Where to find FluentCRM Settings in your WordPress admin, with a map of every settings category from business setup and email to integrations and tools."
 slug: "fluentcrm-global-settings"
 category: "global-settings"
 order: 0

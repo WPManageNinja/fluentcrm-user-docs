@@ -1,5 +1,6 @@
 ---
 title: "General & Dynamic Segments"
+description: "Organize FluentCRM contacts with lists, tags and companies, and use Pro dynamic segments that update automatically, such as WooCommerce customers."
 slug: "segment-your-audience"
 category: "grow-your-audience"
 order: 0

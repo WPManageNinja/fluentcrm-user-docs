@@ -1,5 +1,6 @@
 ---
 title: "Contact PHP API"
+description: "Use the FluentCRM Contact PHP API to get contacts by email, ID or WordPress user, attach tags and lists, call createOrUpdate(), and filter by status."
 slug: "contact-php-api"
 category: "devloper"
 order: 0

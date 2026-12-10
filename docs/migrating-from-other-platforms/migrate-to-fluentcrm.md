@@ -1,5 +1,6 @@
 ---
 title: "Migrate to FluentCRM"
+description: "Compare the five API-based importers for switching to FluentCRM from ActiveCampaign, Kit, Drip, Mailchimp, or MailerLite, and see which data carries over."
 slug: "migrate-to-fluentcrm"
 category: "migrating-from-other-platforms"
 order: 0

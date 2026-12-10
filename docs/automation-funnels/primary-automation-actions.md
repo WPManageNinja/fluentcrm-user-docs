@@ -1,5 +1,6 @@
 ---
 title: "Primary Actions"
+description: "Reference for FluentCRM primary actions: wait timers, adding or removing tags, lists, and companies, contact property updates, webhooks, and A/B splits."
 slug: "primary-automation-actions"
 category: "automation-funnels"
 order: 0

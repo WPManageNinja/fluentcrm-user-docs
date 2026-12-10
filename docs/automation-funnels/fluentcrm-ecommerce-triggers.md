@@ -1,5 +1,6 @@
 ---
 title: "Ecommerce Triggers"
+description: "Start FluentCRM automations from store events in WooCommerce, FluentCart, SureCart, and EDD, such as new orders, refunds, renewals, and expired licenses."
 slug: "fluentcrm-ecommerce-triggers"
 category: "automation-funnels"
 order: 0

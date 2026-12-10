@@ -1,5 +1,6 @@
 ---
 title: "Cron Job: Basics & Checklist"
+description: "Read FluentCRM's Cron Job Monitor, see how often each scheduled task should run, and safely disable WP-Cron in wp-config.php before adding a real cron job."
 slug: "fluentcrm-cron-job-basics-and-checklist"
 category: "fluentcrm-essentials"
 order: 0

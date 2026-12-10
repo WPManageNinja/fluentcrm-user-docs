@@ -1,5 +1,6 @@
 ---
 title: "WooCommerce Subscription Triggers"
+description: "Set up the five WooCommerce Subscriptions triggers in FluentCRM Pro to act when a subscription activates, renews, fails to renew, is cancelled, or expires."
 slug: "woocommerce-subscription-triggers"
 category: "automation-funnels"
 order: 0

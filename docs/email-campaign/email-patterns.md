@@ -1,5 +1,6 @@
 ---
 title: "Email Patterns"
+description: "Save reusable email sections as Patterns in FluentCRM, insert them into any email, update or delete them, and know when a pattern beats a template."
 slug: "email-patterns"
 category: "email-campaign"
 order: 0

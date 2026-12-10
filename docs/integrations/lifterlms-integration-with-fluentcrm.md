@@ -1,5 +1,6 @@
 ---
 title: "LifterLMS Integration with FluentCRM"
+description: "Tag LifterLMS students in FluentCRM on course enrollment and completion, then automate on Course Enrolled, Joined Membership or Lesson Completed."
 slug: "lifterlms-integration-with-fluentcrm"
 category: "integrations"
 order: 0

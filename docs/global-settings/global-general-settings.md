@@ -1,5 +1,6 @@
 ---
 title: "General Settings"
+description: "Control date format, WordPress user and contact sync, signup opt-in, role-based tag mapping, and comment and WooCommerce checkout opt-ins in FluentCRM."
 slug: "global-general-settings"
 category: "global-settings"
 order: 0

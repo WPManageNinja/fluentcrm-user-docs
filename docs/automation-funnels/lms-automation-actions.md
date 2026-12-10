@@ -1,5 +1,6 @@
 ---
 title: "LMS Actions"
+description: "Automatically enroll contacts in courses and memberships, or remove them, using FluentCRM automation actions for LifterLMS, LearnDash, and TutorLMS."
 slug: "lms-automation-actions"
 category: "automation-funnels"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "LifterLMS - Advanced Reports"
+description: "Read the FluentCRM LifterLMS report to follow student and enrollment growth, filter by enrollment type, compare periods, and export course enrollment data."
 slug: "lifterlms-advanced-reports"
 category: "advanced-reports"
 order: 0

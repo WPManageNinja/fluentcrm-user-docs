@@ -1,5 +1,6 @@
 ---
 title: "Migrating into FluentCRM from ActiveCampaign"
+description: "Import ActiveCampaign contacts, lists, and custom fields into FluentCRM using your API URL and key, with an option to bring over only active subscribers."
 slug: "migrating-into-fluentcrm-from-activecampaign"
 category: "migrating-from-other-platforms"
 order: 0

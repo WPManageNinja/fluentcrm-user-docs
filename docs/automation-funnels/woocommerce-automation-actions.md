@@ -1,5 +1,6 @@
 ---
 title: "WooCommerce Automation Actions"
+description: "Use FluentCRM automation actions to change a WooCommerce order status, add an order note, or generate a coupon from scratch or from an existing template."
 slug: "woocommerce-automation-actions"
 category: "automation-funnels"
 order: 0

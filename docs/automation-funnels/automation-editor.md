@@ -1,5 +1,6 @@
 ---
 title: "Creating Automation and Its Editor"
+description: "Create a new FluentCRM automation funnel and use the Automation Editor to set its trigger, add actions and conditions, and arrange the steps in order."
 slug: "automation-editor"
 category: "automation-funnels"
 order: 0

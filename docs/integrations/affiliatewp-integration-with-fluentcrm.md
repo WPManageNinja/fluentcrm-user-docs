@@ -1,5 +1,6 @@
 ---
 title: "AffiliateWP integration with FluentCRM"
+description: "With FluentCRM Pro and AffiliateWP, start automations on New Affiliate Joined and filter contacts by referrals, earnings and affiliate status."
 slug: "affiliatewp-integration-with-fluentcrm"
 category: "integrations"
 order: 0

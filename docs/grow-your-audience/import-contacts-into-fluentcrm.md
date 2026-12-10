@@ -1,5 +1,6 @@
 ---
 title: "Import Contacts into FluentCRM"
+description: "Import contacts into FluentCRM from a CSV file or WordPress users, with field mapping, delimiter choice, date and country format rules and status options."
 slug: "import-contacts-into-fluentcrm"
 category: "grow-your-audience"
 order: 0

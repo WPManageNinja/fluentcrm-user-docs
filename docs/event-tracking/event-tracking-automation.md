@@ -1,5 +1,6 @@
 ---
 title: "Event Tracking Automation"
+description: "Enable the FluentCRM Event Tracking module, then build a Tag Applied automation that uses the Add Event Tracking action to log custom events on contacts."
 slug: "event-tracking-automation"
 category: "event-tracking"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Troubleshoot: Guidelines on WordPress Error"
+description: "Diagnose compatibility, database, file permission, and caching errors on your site with step-by-step checks before you contact FluentCRM support."
 slug: "troubleshoot-guidelines-on-wordpress-error"
 category: "fluentcrm-essentials"
 order: 0

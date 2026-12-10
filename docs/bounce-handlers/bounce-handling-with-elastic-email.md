@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with Elastic Email"
+description: "Paste your FluentCRM webhook URL into Elastic Email's Manage Webhooks screen and select only the Unsubscribed, Complaints and Bounce/Error events."
 slug: "bounce-handling-with-elastic-email"
 category: "bounce-handlers"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with Amazon SES"
+description: "Route Amazon SES bounce and complaint notifications through an SNS topic to the FluentCRM webhook URL, for both your verified domain and email identity."
 slug: "bounce-handler-with-amazon-ses"
 category: "bounce-handlers"
 order: 0

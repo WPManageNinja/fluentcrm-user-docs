@@ -1,5 +1,6 @@
 ---
 title: "Export Contacts from FluentCRM"
+description: "Export FluentCRM contacts to a CSV file with the fields you choose, using export limit and offset, or export only selected or filtered contacts (Pro)."
 slug: "export-contacts-from-fluentcrm"
 category: "grow-your-audience"
 order: 0

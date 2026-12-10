@@ -1,5 +1,6 @@
 ---
 title: "Lists and Tags PHP API"
+description: "PHP examples for reading FluentCRM lists and tags through the API and checking whether a contact has any tag from a given set, for use in your own code."
 slug: "lists-and-tags-php-api"
 category: "devloper"
 order: 0

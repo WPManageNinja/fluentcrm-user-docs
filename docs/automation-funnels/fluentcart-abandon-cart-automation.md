@@ -1,5 +1,6 @@
 ---
 title: "FluentCart Abandon Cart Automation"
+description: "Recover lost FluentCart sales with the FluentCRM Cart Abandoned trigger, including tracking settings, the recovery flow, and differences from WooCommerce."
 slug: "fluentcart-abandon-cart-automation"
 category: "automation-funnels"
 order: 0

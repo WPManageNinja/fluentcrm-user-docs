@@ -1,5 +1,6 @@
 ---
 title: "Custom Automation Trigger"
+description: "Start FluentCRM automation funnels from your plugin's own events by registering a custom trigger with fluentcrm_funnel_triggers and a settings schema."
 slug: "custom-automation-trigger"
 category: "devloper"
 order: 0

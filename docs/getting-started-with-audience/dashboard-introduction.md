@@ -1,5 +1,6 @@
 ---
 title: "Introduction to FluentCRM Dashboard"
+description: "A tour of the FluentCRM dashboard covering the stat cards, Contact Growth chart, sales and email performance widgets, quick links, and recent activity."
 slug: "dashboard-introduction"
 category: "getting-started-with-audience"
 order: 0

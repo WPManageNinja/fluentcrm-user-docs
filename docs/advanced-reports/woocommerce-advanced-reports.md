@@ -1,5 +1,6 @@
 ---
 title: "WooCommerce - Advanced Reports"
+description: "Follow WooCommerce revenue, orders, customer growth, and AOV in FluentCRM reports, compare two date ranges, and see which products sell best."
 slug: "woocommerce-advanced-reports"
 category: "advanced-reports"
 order: 0

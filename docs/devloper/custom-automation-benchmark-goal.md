@@ -1,5 +1,6 @@
 ---
 title: "Custom Automation Benchmark/Goal"
+description: "Developer guide to building a custom FluentCRM benchmark or goal that moves contacts forward in a funnel when an event from your own plugin takes place."
 slug: "custom-automation-benchmark-goal"
 category: "devloper"
 order: 0

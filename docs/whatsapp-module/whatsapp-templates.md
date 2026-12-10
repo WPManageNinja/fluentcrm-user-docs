@@ -1,5 +1,6 @@
 ---
 title: "WhatsApp Templates"
+description: "Sync, create, and submit WhatsApp templates for Meta or Twilio approval in FluentCRM, the only message type allowed outside WhatsApp's 24-hour window."
 slug: "whatsapp-templates"
 category: "whatsapp-module"
 order: 4

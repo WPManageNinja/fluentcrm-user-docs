@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with Brevo"
+description: "Add the FluentCRM bounce webhook in Brevo from the Contacts/Campaigns or Transactional settings, then pick the hard bounce, soft bounce and spam triggers."
 slug: "bounce-handling-with-brevo"
 category: "bounce-handlers"
 order: 0

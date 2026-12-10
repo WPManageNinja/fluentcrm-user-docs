@@ -1,5 +1,6 @@
 ---
 title: "Integration Settings"
+description: "See which plugins FluentCRM integrates with, what each status label means, and how to open deep integration settings to sync data with lists and tags."
 slug: "global-integration-settings"
 category: "global-settings"
 order: 0

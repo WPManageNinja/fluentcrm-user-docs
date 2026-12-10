@@ -1,5 +1,6 @@
 ---
 title: "Advanced Reports Overview"
+description: "A tour of the FluentCRM Reports dashboard, covering contact and email reports plus WooCommerce, EDD, LearnDash, and LifterLMS revenue and enrollment data."
 slug: "advanced-reports-overview"
 category: "advanced-reports"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Useful Code Snippets"
+description: "Copy-ready FluentCRM PHP snippets that disable email open tracking and link click tracking, or add a custom contact status and a custom contact type."
 slug: "useful-code-snippets"
 category: "devloper"
 order: 0

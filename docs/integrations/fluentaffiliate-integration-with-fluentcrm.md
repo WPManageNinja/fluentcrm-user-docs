@@ -1,5 +1,6 @@
 ---
 title: "FluentAffiliate Integration with FluentCRM"
+description: "FluentCRM automation triggers for FluentAffiliate, such as Affiliate Account Approved and Affiliate Payout Sent, plus the Create Affiliate Account action."
 slug: "fluentaffiliate-integration-with-fluentcrm"
 category: "integrations"
 order: 0

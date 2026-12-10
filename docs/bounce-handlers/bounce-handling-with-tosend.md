@@ -1,5 +1,6 @@
 ---
 title: "Bounce Handling with toSend"
+description: "Forward toSend bounce and spam complaint events to the FluentCRM REST webhook, test it on a contact, and see which toSend events FluentCRM ignores."
 slug: "bounce-handling-with-tosend"
 category: "bounce-handlers"
 order: 0

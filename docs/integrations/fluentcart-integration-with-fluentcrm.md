@@ -1,5 +1,6 @@
 ---
 title: "FluentCart Integration with FluentCRM"
+description: "The FluentCart triggers for FluentCRM automations, covering paid, shipped or refunded orders, subscription renewals or cancellations, and abandoned carts."
 slug: "fluentcart-integration-with-fluentcrm"
 category: "integrations"
 order: 0

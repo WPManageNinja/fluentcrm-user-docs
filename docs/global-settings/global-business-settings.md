@@ -1,5 +1,6 @@
 ---
 title: "Business Settings"
+description: "Enter your business name, logo, address, and admin emails once in FluentCRM, then reuse them in email footers and unsubscribe pages through smart codes."
 slug: "global-business-settings"
 category: "global-settings"
 order: 0

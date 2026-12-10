@@ -1,5 +1,6 @@
 ---
 title: "Double Opt-in Settings"
+description: "Customize the FluentCRM double opt-in email subject, preview text, and body, then decide what happens after confirmation, including redirect by tag."
 slug: "global-double-opt-in-settings"
 category: "global-settings"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Migrate FluentCRM to a New Site"
+description: "Export contacts, companies, segments, campaigns, and sequences from one FluentCRM site and import them on another, or follow the full site migration steps."
 slug: "migrate-fluentcrm-to-a-new-site"
 category: "migrating-from-other-platforms"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "FluentCRM Visual Builder"
+description: "Design emails in the FluentCRM Visual Builder with columns, buttons, menus and tables, set global styles, and add stock or AI-generated images."
 slug: "fluentcrm-visual-builder"
 category: "email-campaign"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Custom Automation Condition"
+description: "Add your own condition group to the FluentCRM automation condition builder, then decide per contact whether it matches using a custom assess filter."
 slug: "custom-automation-condition"
 category: "devloper"
 order: 0

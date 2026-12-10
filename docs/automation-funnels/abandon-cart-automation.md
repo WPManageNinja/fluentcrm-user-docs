@@ -1,5 +1,6 @@
 ---
 title: "Abandon Cart Automation"
+description: "Build a WooCommerce abandoned cart recovery funnel in FluentCRM Pro, from enabling cart tracking to trigger settings and fixing funnels that don't start."
 slug: "abandon-cart-automation"
 category: "automation-funnels"
 order: 0

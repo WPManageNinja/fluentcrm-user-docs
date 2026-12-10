@@ -1,5 +1,6 @@
 ---
 title: "Cron Job: Set up on a VPS (SSH & Crontab)"
+description: "On a VPS with no control panel, add a per-minute crontab entry over SSH that runs WordPress cron through wget, curl, or WP-CLI so FluentCRM sends on time."
 slug: "fluentcrm-cron-on-a-vps"
 category: "fluentcrm-essentials"
 order: 0

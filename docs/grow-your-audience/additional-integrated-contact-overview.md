@@ -1,5 +1,6 @@
 ---
 title: "Integrated Contact Overview"
+description: "See WooCommerce, FluentCart and Paymattic purchase history on a FluentCRM contact profile, including lifetime value, order tables and order previews."
 slug: "additional-integrated-contact-overview"
 category: "grow-your-audience"
 order: 0

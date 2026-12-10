@@ -1,5 +1,6 @@
 ---
 title: "Changelog"
+description: "Release notes for every FluentCRM version from v1.0.0 to the latest update, listing the new features, improvements and bug fixes shipped in each release."
 slug: "change-log"
 category: "change-log"
 order: 0

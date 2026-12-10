@@ -1,5 +1,6 @@
 ---
 title: "Install, Upgrade and Activate FluentCRM License"
+description: "Install the free FluentCRM plugin, upload FluentCRM Pro, activate your license key under License Management, and keep both versions updated and renewed."
 slug: "how-to-install-upgrade-and-activate-license"
 category: "getting-started-with-audience"
 order: 0

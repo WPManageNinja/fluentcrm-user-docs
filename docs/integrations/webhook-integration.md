@@ -1,5 +1,6 @@
 ---
 title: "Webhook Integration"
+description: "Create a FluentCRM incoming webhook URL that adds contacts from external services, and send contact data out with the Outgoing Webhook automation action."
 slug: "webhook-integration"
 category: "integrations"
 order: 0

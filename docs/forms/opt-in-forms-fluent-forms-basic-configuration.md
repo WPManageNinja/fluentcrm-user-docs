@@ -1,5 +1,6 @@
 ---
 title: "Opt-in Forms (Fluent Forms) Basic Configuration"
+description: "Activate Fluent Forms from the FluentCRM Forms screen, build a subscription form from a template, assign lists and tags, embed it, and check entries."
 slug: "opt-in-forms-fluent-forms-basic-configuration"
 category: "forms"
 order: 0

@@ -1,6 +1,6 @@
 ---
 title: "Amazon End User Messaging SMS Integration"
-description: "Connect FluentCRM with Amazon End User Messaging (formerly SNS) to send reliable SMS campaigns and automation messages using AWS credentials and region settings."
+description: "Create an AWS IAM user and access keys, get an originator number, and connect Amazon End User Messaging to FluentCRM to send SMS campaigns and automations."
 slug: "amazon-end-user-messaging"
 category: "sms-module"
 order: 4

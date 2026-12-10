@@ -1,5 +1,6 @@
 ---
 title: "WooCommerce Automation with FluentCRM"
+description: "Add a FluentCRM opt-in checkbox to WooCommerce checkout, tag buyers per product or refund, and automate on New Order, Order Completed or Order Refunded."
 slug: "woocommerce-automation-with-fluentcrm"
 category: "integrations"
 order: 0

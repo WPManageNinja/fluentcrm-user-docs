@@ -1,5 +1,6 @@
 ---
 title: "Contacts Dashboard"
+description: "Find your way around the FluentCRM Contacts dashboard, including list and tag filters, the filters popover, field search with /, columns and bulk actions."
 slug: "contacts-dashboard"
 category: "grow-your-audience"
 order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Email Templates"
+description: "Create reusable designs under Emails > Email Templates in FluentCRM, send a test email, and import an external HTML template to use in campaigns."
 slug: "email-templates"
 category: "email-campaign"
 order: 0
