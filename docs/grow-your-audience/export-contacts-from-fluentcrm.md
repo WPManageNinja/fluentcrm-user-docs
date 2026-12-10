@@ -25,6 +25,8 @@ This will open a modal with numerous data fields to choose from and you will be 
 
 After providing/selecting all the values, just click on the **Export contacts** button and your contacts will be exported into a CSV (**Comma Separated Values**) file.
 
-The above method will be applied to all of the contacts of the FluentCRM. Now if you want to export only specific contacts from specific criteria then please follow the [**Basic Filtering**](/contacts-dashboard/#Basic-Filters-Pagination) and **[Advanced Filtering](/advanced-filter)** guidelines and filter them out first, then you can follow the exact above method to export the filtered contacts into a CSV file.
+The above method will be applied to all of the contacts of the FluentCRM. Now if you want to export only specific contacts from specific criteria then please follow the [**Basic Filtering**](/contacts-dashboard/#basic-filters-pagination) and **[Advanced Filtering](/advanced-filter)** guidelines and filter them out first, then you can follow the exact above method to export the filtered contacts into a CSV file.
+
+The export uses every filter from the [Filters Popover](/contacts-dashboard#filters-popover) too, including **Added** and **Has purchase history**, so the CSV holds the same contacts as your filtered list.
 
 You can also select contacts on the Contacts page and click **Export** in the floating bulk bar. The dialog is then titled **Export Selected Contacts (n)**, or **Export All Filtered Contacts** when you select every match. In both cases the limit and offset fields are disabled.

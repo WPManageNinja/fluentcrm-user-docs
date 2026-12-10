@@ -62,4 +62,4 @@ In WordPress, go to **FluentCRM → Settings → Messaging**.
 
 After saving, copy the **Webhook URL** from the bottom of the WhatsApp tab and paste it into your Twilio WhatsApp sender's incoming message webhook field.
 
-Without it, messages still send, but contact replies never make it back to FluentCRM. The Twilio WhatsApp webhook handles incoming messages only: FluentCRM doesn't request delivery status callbacks from Twilio, so delivered and read updates aren't recorded for this provider. Meta Cloud API is the provider that reports them.
+Without it, messages still send, but contact replies never make it back to FluentCRM. FluentCRM checks Twilio's signature on each incoming message with the **Twilio Auth Token** you saved, so if you rotate the token in Twilio, update it here too. Otherwise Twilio gets a **403** error and replies stop arriving. The Twilio WhatsApp webhook handles incoming messages only: FluentCRM doesn't request delivery status callbacks from Twilio, so delivered and read updates aren't recorded for this provider. Meta Cloud API is the provider that reports them.

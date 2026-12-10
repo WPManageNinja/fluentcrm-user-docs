@@ -45,11 +45,20 @@ You can revisit the Smart Links Dashboard at any time to manage your links. From
 
 ![settings fluentcrm link copy 1](/global-settings/global-smartlinks-settings/Settings-FluentCRM-link-copy-1.webp)
 
+## Clicks from Email Security Scanners
+
+Many inboxes, Microsoft 365 and Outlook among them, run every link in a new email through a security scanner before the reader sees it. Since FluentCRM 3.3.7, a scanner's visit doesn't apply or remove tags and lists, and doesn't log anyone in. Only a real reader's click runs the link's actions.
+
+Most readers notice nothing: they land on the target URL as before. FluentCRM checks the visitor first, and when the visit looks like it may come from a scanner, the reader sees a short page with a **Continue** button. One click on **Continue** runs the actions and opens the target URL. This can happen, for example, when someone clicks two links in the same email within a few seconds.
+
+>[!Note]
+> A scanner's visit still counts as a click and an open in your reports, like any other tracked link. It just can't change the contact.
+
 ## Auto Login with Smart Links
 
 The **Enable Auto Login** option is a powerful way to streamline the user experience. When enabled, clicking a **Smart Link** from an email will automatically log the user into their WordPress account before redirecting them. To ensure security and privacy, please note:
 
- * **Permissions:** Users with high-level permissions (those with publish_posts capabilities, like Admins or Editors) will not be auto-logged in.
+ * **Permissions:** Users with high-level permissions (those with publish_posts capabilities, like Admins or Editors) will not be auto-logged in. Since FluentCRM 3.3.7, this also applies to anyone with FluentCRM manager permissions, whatever their WordPress role, so a forwarded email can't sign someone into a CRM manager's account.
  * **Email Specific:** For auto-login to work, the link must be clicked from a FluentCRM email campaign, as each link is uniquely signed for that specific contact.
 
 ![settings fluentcrm auto login](/global-settings/global-smartlinks-settings/Settings-FluentCRM-Auto-Login.webp)

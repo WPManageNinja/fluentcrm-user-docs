@@ -190,6 +190,7 @@ Fill in the following fields:
 | **AWS Secret Access Key** | The Secret Access Key you copied in [Step 2](#step-2-create-access-keys) |
 | **AWS Region** | Pick the region where your End User Messaging phone number is configured from the dropdown (e.g., **Asia Pacific (Singapore)**). It defaults to **US East (N. Virginia)** |
 | **Origination Identity** *(Required)* | The phone number, sender ID or pool to send from, as its ID or ARN in AWS End User Messaging. AWS requires it. Use the number from [Step 3](#step-3-set-up-a-phone-number-in-aws-end-user-messaging) or a Sender ID from [Step 3b](#step-3b-sender-ids-optional) |
+| **SNS Topic ARN** *(Optional)* | Leave it blank unless custom code on your site handles inbound SMS that AWS delivers through an Amazon SNS topic. See [4.3 SMS Incoming Webhook](#_4-3-sms-incoming-webhook) |
 
 > **Region must match exactly.** The AWS Region you enter in FluentCRM must be the same region where your phone number is active in AWS End User Messaging. A mismatch will cause message delivery failures.
 
@@ -198,6 +199,8 @@ Click **Save** at the top right of the page.
 ### 4.3 SMS Incoming Webhook
 
 After saving, FluentCRM generates a unique **SMS Incoming Webhook URL** at the bottom of the page. FluentCRM doesn't process AWS callbacks: requests to this URL aren't stored as inbound messages or delivery statuses. You don't need to add it to AWS for sending to work.
+
+Since FluentCRM 3.3.7, this URL accepts only signed Amazon SNS messages from the topic in the **SNS Topic ARN** field. With the field empty, it refuses AWS requests with a **403** error unless custom code verifies them. A verified message is passed on to custom code on your site; FluentCRM itself still doesn't store it.
 
 >[!Note]
 > Replies from contacts and delivery receipts don't appear in FluentCRM for this provider. Twilio is the SMS provider that supports inbound replies.

@@ -78,6 +78,9 @@ To configure the incoming webhook inside your Twilio Console, follow these steps
 
 ![Configure incoming webhook](/sms-module/twilio-integration/messaging-configuration-5.webp)
 
+>[!Warning]
+> Since FluentCRM 3.3.7, every incoming message must carry Twilio's signature, which Twilio makes with your **Auth Token**. If the Auth Token saved in FluentCRM is missing or out of date, for example after you rotate it in Twilio, FluentCRM refuses the request. Twilio's error log then shows a **403** error, and replies and STOP or START messages stop arriving. Paste the current Auth Token into the SMS settings to fix it.
+
 Your **Twilio integration** is now complete. You are ready to start creating and sending SMS campaigns or utilising SMS in your [automation funnels](/sms-automation).
 
 If you want to learn how to create an SMS campaign, read [Configure SMS Module](/configure-sms-module).
